@@ -1,4 +1,4 @@
-"""Telifsiz, sözsüz, sakin müzik üretici. Stiller: gitar, piyano_yayli, lofi, sinematik.
+"""Telifsiz, sözsüz, sakin müzik üretici. Stiller: gitar, piyano_yayli, lofi, sinematik, enerjik.
 Kullanım: python3 -I muzik.py <stil> <süre_sn> <çıktı.wav> [tohum]"""
 import sys, wave, numpy as np
 style, dur, outp = sys.argv[1], float(sys.argv[2]), sys.argv[3]
@@ -113,6 +113,46 @@ elif style == 'sinematik':
             for k in (0, 2): add(soft_kick(0.5), tm + k * beat, 0, 0.55)
             for k in (1, 3): add(brush(0.25) * 1.4, tm + k * beat, 0.1, 0.6)
             for k in range(8): add(brush(0.05) * 0.5, tm + k * beat / 2 + beat / 4, -0.2, 0.4)
+        tm += bar; b += 1
+elif style == 'enerjik':
+    # Re majör, 122 BPM: dörtlük kick, el çırpma, offbeat hi-hat, sekizlik bas, pluck arpej ve akor vuruşları (hareketli, sözsüz)
+    bpm = 122; beat = 60 / bpm; bar = 4 * beat
+    prog = [[38, 62, 66, 69, 74], [45, 61, 64, 69, 73], [47, 62, 66, 71, 74], [43, 62, 67, 71, 74]]  # D A Bm G
+    def synth(f, length, decay=8.0, harm=8):
+        tt = np.arange(int(length * sr)) / sr
+        sig = sum(np.sin(2 * np.pi * f * (1 + d) * k * tt) / k for k in range(1, harm) for d in (-0.003, 0.003))
+        return sig * np.exp(-tt * decay) * np.minimum(1, tt / 0.003) / 2
+    def kick(length=0.35):
+        tt = np.arange(int(length * sr)) / sr
+        f = 150 * np.exp(-tt * 30) + 48
+        return np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-tt * 8)
+    def clap(length=0.2):
+        tt = np.arange(int(length * sr)) / sr
+        x = rng.uniform(-1, 1, len(tt)) * np.exp(-tt * 22)
+        return np.diff(x, prepend=0) * 0.8
+    def hat(length=0.08, dec=60):
+        tt = np.arange(int(length * sr)) / sr
+        x = rng.uniform(-1, 1, len(tt)); x = np.diff(x, prepend=0)
+        return x * np.exp(-tt * dec) * 0.5
+    b = 0; tm = 0
+    while tm < dur:
+        ch = prog[b % 4]
+        full = tm > 2 * bar - 0.1
+        for k in range(8):  # sekizlik bas
+            add(synth(hz(ch[0]), beat / 2, 7, 5), tm + k * beat / 2, 0, 0.30 if full else 0.18)
+        arp = [ch[1], ch[2], ch[3], ch[4], ch[3], ch[2], ch[3], ch[4]] * 2
+        for k, m in enumerate(arp):  # onaltılık pluck arpej
+            add(synth(hz(m + 12), 0.25, 14, 6), tm + k * beat / 4, 0.35 if k % 2 else -0.35, 0.10)
+        if full:
+            for k in (0, 1.5, 3, 3.5 if b % 2 else 2.5):  # senkoplu akor vuruşları
+                for m in ch[1:]:
+                    add(synth(hz(m), 0.4, 6, 8), tm + k * beat, rng.uniform(-0.3, 0.3), 0.05)
+            for k in range(4): add(kick(), tm + k * beat, 0, 0.75)
+            for k in (1, 3): add(clap(), tm + k * beat, 0.05, 0.55)
+            for k in range(4): add(hat(0.12, 30), tm + k * beat + beat / 2, 0.25, 0.35)
+            for k in range(16): add(hat(), tm + k * beat / 4, -0.25, 0.12)
+        elif tm > bar - 0.1:
+            for k in range(4): add(kick(), tm + k * beat, 0, 0.5)
         tm += bar; b += 1
 else:
     raise SystemExit('bilinmeyen stil')
