@@ -1,4 +1,4 @@
-"""Telifsiz, sözsüz, sakin müzik üretici. Stiller: gitar, piyano_yayli, lofi.
+"""Telifsiz, sözsüz, sakin müzik üretici. Stiller: gitar, piyano_yayli, lofi, sinematik.
 Kullanım: python3 -I muzik.py <stil> <süre_sn> <çıktı.wav> [tohum]"""
 import sys, wave, numpy as np
 style, dur, outp = sys.argv[1], float(sys.argv[2]), sys.argv[3]
@@ -89,6 +89,30 @@ elif style == 'lofi':
             for k in (0, 2.5): add(soft_kick(), tm + k * beat, 0, 0.35)
             for k in (1, 3): add(brush(), tm + k * beat, 0.2, 0.5)
             for k in range(8): add(brush(0.06) * 0.4, tm + k * beat / 2 + beat / 4, -0.3, 0.35)
+        tm += bar; b += 1
+elif style == 'sinematik':
+    # La minör, 100 BPM: nabız gibi atan synth, yükselen arpej, pad ve hafif davul (dikkat çekici, sözsüz)
+    bpm = 100; beat = 60 / bpm; bar = 4 * beat
+    prog = [[45, 57, 60, 64, 69], [41, 53, 57, 60, 65], [36, 48, 52, 55, 60], [43, 55, 59, 62, 67]]  # Am F C G
+    b = 0; tm = 0
+    def pulse(f, length):
+        tt = np.arange(int(length * sr)) / sr
+        saw = sum(np.sin(2 * np.pi * f * k * tt) / k for k in range(1, 7))
+        return saw * np.exp(-tt * 6) * np.minimum(1, tt / 0.004)
+    while tm < dur:
+        ch = prog[b % 4]
+        for m in ch[1:]:
+            add(strings(hz(m), bar + 1.0), tm, rng.uniform(-0.5, 0.5), 0.08)
+        for k in range(8):
+            add(pulse(hz(ch[0]), beat / 2), tm + k * beat / 2, 0, 0.16 if tm > bar - 0.1 else 0.10)
+        if tm > 2 * bar - 0.1:
+            arp = [ch[1] + 12, ch[2] + 12, ch[3] + 12, ch[4] + 12] * 4
+            for k, m in enumerate(arp):
+                add(epiano(hz(m), 0.9), tm + k * beat / 4, 0.35 if k % 2 else -0.35, 0.10)
+        if tm > bar - 0.1:
+            for k in (0, 2): add(soft_kick(0.5), tm + k * beat, 0, 0.55)
+            for k in (1, 3): add(brush(0.25) * 1.4, tm + k * beat, 0.1, 0.6)
+            for k in range(8): add(brush(0.05) * 0.5, tm + k * beat / 2 + beat / 4, -0.2, 0.4)
         tm += bar; b += 1
 else:
     raise SystemExit('bilinmeyen stil')
