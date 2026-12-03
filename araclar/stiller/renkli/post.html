@@ -1,0 +1,58 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../base.css">
+<script src="../sahne.js"></script>
+<style>
+body{margin:0}
+.c{width:1080px;height:1350px;background:#fbf7ef;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.top{position:relative;height:700px;overflow:hidden}
+.bar{position:absolute;top:44px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center;z-index:2}
+.logo{background:#252526;color:#beaf87;font:700 28px "Space Grotesk";letter-spacing:.08em;padding:12px 20px;border-radius:12px}
+.chip{background:rgba(255,255,255,.85);color:#252526;font:600 24px Inter;padding:10px 18px;border-radius:999px}
+.txt{position:absolute;left:64px;top:150px;z-index:2;max-width:560px}
+.kick{display:inline-block;background:#beaf87;color:#252526;font:700 24px Inter;padding:8px 16px;border-radius:10px}
+.big{font:700 170px/.9 "Space Grotesk";letter-spacing:-.045em;color:#1e3a4c;margin-top:18px;text-shadow:0 2px 0 rgba(255,255,255,.6)}
+.lead{font:600 36px/1.22 "Space Grotesk";color:#1e3a4c;margin-top:16px;background:rgba(255,255,255,.72);padding:16px 20px;border-radius:16px}
+.lead b{color:#a8452f}
+.arch{position:absolute;right:60px;bottom:0;width:330px;height:480px;border-radius:165px 165px 0 0;overflow:hidden;background:#f3f1ec;border:8px solid #beaf87;border-bottom:0;z-index:2;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:52% 12%}
+.goldline{height:10px;background:linear-gradient(90deg,#beaf87,#e6d6a8,#beaf87)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:28px 64px 0}
+.st{border-radius:22px;padding:24px 28px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:center}
+.st svg{grid-row:span 2;width:58px;height:58px}
+.st .v{font:700 62px/1 "Space Grotesk";letter-spacing:-.03em}
+.st .l{font:500 23px/1.3 Inter;color:#4b5560;grid-column:1/-1;margin-top:8px}
+.g1{background:#e3f2e8}.g1 .v{color:#2f7a4f}
+.g2{background:#fdecd7}.g2 .v{color:#b5602f}
+.q{padding:26px 64px 0;font:700 40px/1.1 "Space Grotesk";letter-spacing:-.02em;color:#1e3a4c}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:18px 64px 0}
+.two div{border-radius:18px;padding:20px 22px;font:400 25px/1.38 Inter;color:#2b2f33}
+.two .a{background:#e4f1f6}.two .b{background:#f6efe0}
+.two b{display:block;font:700 29px "Space Grotesk";margin-bottom:4px}
+.two .a b{color:#1b6f8f}.two .b b{color:#8a6f35}
+.foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding:22px 64px 34px}
+.name{font:700 34px "Space Grotesk";color:#252526}
+.role{font:500 22px Inter;color:#6b675e;margin-top:2px}
+.handle{font:600 24px Inter;color:#1b6f8f;margin-top:4px}
+.src{font:400 19px/1.35 Inter;color:#7b776d;text-align:right}
+</style>
+<div class="c">
+ <div class="top" id="top">
+  <div class="bar"><div class="logo">CENTURY 21</div><div class="chip">3 Aralık 2026</div></div>
+  <div class="txt"><span class="kick">Günün emlak gündemi</span><div class="big">+%24,8</div><div class="lead">İstanbul'da konut fiyatları bir yılda arttı. Türkiye'nin <b>en yüksek</b> artışı İstanbul'da.</div></div>
+  <div class="arch"><img src="../varlik/anil.jpg"></div>
+ </div>
+ <div class="goldline"></div>
+ <div class="stats">
+  <div class="st g1"><svg viewBox="0 0 58 58"><circle cx="29" cy="29" r="29" fill="#ffffff"/><path d="M29 42V18M19 27l10-10 10 10" stroke="#2f7a4f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="v">%21,1</div><div class="l">Türkiye geneli konut fiyatı, yıllık artış (Ekim)</div></div>
+  <div class="st g2"><svg viewBox="0 0 58 58"><circle cx="29" cy="29" r="29" fill="#ffffff"/><path d="M29 42V18M19 27l10-10 10 10" stroke="#b5602f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="v">%31,0</div><div class="l">İstanbul yeni kiracı kirası, yıllık artış (Ekim)</div></div>
+ </div>
+ <div class="q">Bu sizin için ne anlama geliyor?</div>
+ <div class="two">
+  <div class="a"><b>Kiradaysanız</b>Kiralar fiyatlardan hızlı artıyor. Ev sahibi olma hesabını birlikte yapalım.</div>
+  <div class="b"><b>Satıyorsanız</b>İstanbul en çok değer kazanan bölge. Doğru fiyatla değerinizi alın.</div>
+ </div>
+ <div class="foot">
+  <div><div class="name">Anıl Yalçın</div><div class="role">Gayrimenkul Danışmanı · Century 21 Nokta</div><div class="handle">@anilyalcin_c21</div></div>
+  <div class="src">Kaynak: TCMB Konut Fiyat ve<br>Yeni Kiracı Kira Endeksi, Ekim 2026</div>
+ </div>
+</div>
+<script>document.getElementById('top').insertAdjacentHTML('afterbegin',istanbulSahne(1080,700,{sea:.86,sunX:.5,sunY:.16}));</script>

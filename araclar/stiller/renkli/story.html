@@ -1,0 +1,42 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../base.css">
+<script src="../sahne.js"></script>
+<style>
+body{margin:0}
+.c{width:1080px;height:1920px;position:relative;overflow:hidden;background:#fbf7ef}
+.scene{position:absolute;left:0;top:0;width:1080px;height:1000px}
+.head{position:absolute;left:72px;right:72px;top:360px;z-index:2}
+.head h1{font:700 80px/1.02 "Space Grotesk";letter-spacing:-.03em;color:#1e3a4c;margin:20px 0 0;text-shadow:0 2px 0 rgba(255,255,255,.7)}
+.head .k{background:#beaf87;color:#252526}
+.bar{position:absolute;top:250px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;z-index:2}
+.logo{background:#252526;color:#beaf87;font:700 30px "Space Grotesk";letter-spacing:.08em;padding:12px 22px;border-radius:12px}
+.chip{background:rgba(255,255,255,.85);color:#252526;font:600 26px Inter;padding:10px 20px;border-radius:999px}
+.card{position:absolute;left:48px;right:48px;top:790px;bottom:200px;overflow:hidden;display:flex;flex-direction:column;background:#ffffff;border-radius:44px;box-shadow:0 20px 60px rgba(30,58,76,.18);padding:56px 56px 0;z-index:2}
+.k{display:inline-block;background:#e4f1f6;color:#1b6f8f;font:700 28px Inter;padding:10px 18px;border-radius:12px}
+h1{font:700 76px/1.02 "Space Grotesk";letter-spacing:-.03em;color:#1e3a4c;margin:22px 0 0}
+.num{font:700 200px/.85 "Space Grotesk";letter-spacing:-.05em;color:#c8763a}
+.sub{font:500 38px/1.28 "Space Grotesk";color:#2b2f33;margin-top:22px}
+.sub b{color:#c8763a}
+.rate{margin-top:30px;background:#fdf3e2;border-left:10px solid #beaf87;border-radius:0 20px 20px 0;padding:24px 28px;font:400 30px/1.4 Inter;color:#4b4535}
+.rate b{color:#1e3a4c}
+.bottom{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.cta{font:700 48px/1.1 "Space Grotesk";letter-spacing:-.02em;color:#1e3a4c;max-width:520px;padding-bottom:20px}
+.cta span{color:#1b6f8f}
+.me{font:500 24px Inter;color:#6b675e;margin-top:22px;padding-bottom:34px}
+.me b{display:block;font:700 34px "Space Grotesk";color:#252526}
+.arch{width:290px;height:360px;border-radius:145px 145px 0 0;overflow:hidden;border:8px solid #beaf87;border-bottom:0;background:#f3f1ec;flex:none}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:52% 10%}
+.src{position:absolute;left:72px;right:72px;bottom:120px;z-index:3;font:400 22px Inter;color:#6b675e}
+</style>
+<div class="c">
+ <div class="scene" id="scene"></div>
+ <div class="bar"><div class="logo">CENTURY 21</div><div class="chip">3 Aralık 2026</div></div>
+ <div class="head"><span class="k">Günün emlak gündemi</span><h1>İkinci ev alacaklara kredi kolaylığı</h1></div>
+ <div class="card">
+  <div class="num">%75</div>
+  <div class="sub">Tek konutu olanların ikinci konut alımında uygulanan <b>%75</b> kredi azaltımı kaldırıldı.</div>
+  <div class="rate">Yatırım ya da aile için <b>ikinci ev</b> planlayanlar için önemli bir değişiklik.</div>
+  <div class="bottom"><div><div class="cta">İkinci ev planı?<br><span>Kredi hesabını birlikte yapalım.</span></div><div class="me"><b>Anıl Yalçın</b>Gayrimenkul Danışmanı · Century 21 Nokta · DM'den yazın</div></div><div class="arch"><img src="../varlik/anil.jpg"></div></div>
+ </div>
+ <div class="src">Kaynak: BDDK Kurul Kararı, Kasım 2026</div>
+</div>
+<script>document.getElementById('scene').innerHTML=istanbulSahne(1080,1000,{sea:.84,sunX:.82,sunY:.2});</script>

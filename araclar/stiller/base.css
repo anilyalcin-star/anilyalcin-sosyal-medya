@@ -1,0 +1,16 @@
+@import url(../fonts/fontsource-space-grotesk-5.0.18/package/500.css);
+@import url(../fonts/fontsource-space-grotesk-5.0.18/package/700.css);
+@import url(../fonts/fontsource-inter-5.0.18/package/400.css);
+@import url(../fonts/fontsource-inter-5.0.18/package/500.css);
+@import url(../fonts/fontsource-inter-5.0.18/package/600.css);
+/* Century 21 kurumsal renkleri: Relentless Gold #BEAF87, Obsessed Grey #252526, beyaz */
+:root{--gold:#beaf87;--goldl:#d9cfb0;--grey:#252526;--grey2:#323234;--grey3:#45454a;--paper:#f7f5f0;--ink:#252526;--mute:#6b675e;--red:#b5452f;--green:#3a7d55}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;color:var(--ink)}
+.disp{font-family:"Space Grotesk",sans-serif;letter-spacing:-.025em}
+/* logo ve fotoğraf yuvaları: dosya yoksa gizlenir */
+.logo img{display:block;height:100%;width:auto}
+.logo.yok img{display:none}.logo.yok .yedek{display:block}.logo .yedek{display:none;font:700 30px "Space Grotesk";letter-spacing:.08em;color:var(--gold);white-space:nowrap}
+.foto{border-radius:50%;overflow:hidden;border:5px solid var(--gold);background:var(--grey3);flex:none}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.foto.yok{display:none}

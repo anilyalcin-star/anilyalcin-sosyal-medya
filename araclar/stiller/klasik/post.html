@@ -1,0 +1,56 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../base.css">
+<style>
+.c{width:1080px;height:1350px;background:var(--paper);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.top{background:var(--grey);color:#fff;padding:60px 72px 0;position:relative;height:640px}
+.sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:230px;color:var(--grey2)}
+.bar{display:flex;justify-content:space-between;align-items:center;height:56px;position:relative}
+.logo{height:56px}
+.date{font:500 24px Inter;color:#b9b4a8}
+.kick{font:600 26px Inter;color:var(--gold);margin-top:46px;position:relative}
+.big{font:700 176px/0.9 "Space Grotesk";color:var(--gold);letter-spacing:-.045em;margin-top:12px;position:relative}
+.lead{font:500 38px/1.22 "Space Grotesk";margin-top:22px;max-width:560px;position:relative}
+.arch{position:absolute;right:64px;bottom:0;width:330px;height:470px;border-radius:165px 165px 0 0;overflow:hidden;background:#f3f1ec;border:6px solid var(--gold);border-bottom:0}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:52% 12%;display:block;transform:scale(1.02)}
+.lead b{color:var(--gold)}
+.goldline{height:10px;background:var(--gold)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:38px 72px 0}
+.st{background:#fff;border-radius:20px;padding:26px 28px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:center;box-shadow:0 0 0 2px #ebe6da inset}
+.st svg{grid-row:span 2;width:58px;height:58px}
+.st .v{font:700 64px/1 "Space Grotesk";letter-spacing:-.03em}
+.st .l{font:500 23px/1.3 Inter;color:var(--mute);grid-column:1/-1;margin-top:8px}
+.down{color:var(--red)}.up{color:var(--green)}
+.q{padding:36px 72px 0;font:700 40px/1.1 "Space Grotesk";letter-spacing:-.02em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:18px 72px 0}
+.two div{border-left:6px solid var(--gold);padding:2px 0 2px 20px;font:400 26px/1.38 Inter}
+.two b{display:block;font:700 29px "Space Grotesk";margin-bottom:4px}
+.foot{margin-top:auto;display:flex;align-items:center;gap:22px;padding:0 72px 50px}
+.foot .foto{width:112px;height:112px}
+.name{font:700 34px "Space Grotesk"}
+.role{font:500 22px Inter;color:var(--mute);margin-top:2px}
+.handle{font:600 24px Inter;margin-top:6px}
+.src{margin-left:auto;font:400 19px/1.35 Inter;color:var(--mute);text-align:right}
+</style>
+<div class="c">
+ <div class="top"><svg class="sky" viewBox="0 0 1080 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="currentColor"><rect x="0" y="230" width="1080" height="30"/><rect x="20" y="170" width="70" height="60"/><rect x="95" y="140" width="46" height="90"/><rect x="146" y="185" width="60" height="45"/><path d="M230 230V170h20v-12l50-30 50 30v12h20v60z"/><path d="M262 140a38 38 0 0 1 76 0z"/><rect x="214" y="60" width="9" height="170"/><path d="M212 62l6.5-26 6.5 26z"/><rect x="377" y="60" width="9" height="170"/><path d="M375 62l6.5-26 6.5 26z"/><rect x="410" y="190" width="80" height="40"/><path d="M520 230V120h34v110z"/><path d="M516 122l21-46 21 46z"/><rect x="514" y="118" width="46" height="8"/><rect x="580" y="176" width="66" height="54"/><path d="M660 230V185h18v-10l58-36 58 36v10h18v45z"/><path d="M693 150a43 43 0 0 1 86 0z"/><rect x="642" y="48" width="10" height="182"/><path d="M640 50l7-30 7 30z"/><rect x="822" y="48" width="10" height="182"/><path d="M820 50l7-30 7 30z"/><rect x="850" y="160" width="54" height="70"/><rect x="910" y="120" width="38" height="110"/><rect x="954" y="178" width="60" height="52"/><rect x="1020" y="150" width="60" height="80"/></g></svg>
+  <div class="bar"><div class="logo" id="logo"><img src="../varlik/logo-beyaz.png" onerror="this.parentNode.classList.add('yok')"><span class="yedek">CENTURY 21</span></div><div class="date">3 Aralık 2026</div></div>
+  <div class="arch"><img src="../varlik/anil.jpg"></div>
+  <div class="kick">Günün emlak gündemi</div>
+  <div class="big">+%24,8</div>
+  <div class="lead">İstanbul'da konut fiyatları bir yılda arttı. Türkiye'nin <b>en yüksek</b> artışı İstanbul'da.</div>
+ </div>
+ <div class="goldline"></div>
+ <div class="stats">
+  <div class="st"><svg viewBox="0 0 58 58"><circle cx="29" cy="29" r="29" fill="#e0efe5"/><path d="M29 42V18M19 27l10-10 10 10" stroke="#3a7d55" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="v up">%21,1</div><div class="l">Türkiye geneli konut fiyatı, yıllık artış (Ekim)</div></div>
+  <div class="st"><svg viewBox="0 0 58 58"><circle cx="29" cy="29" r="29" fill="#f1ead6"/><path d="M29 42V18M19 27l10-10 10 10" stroke="#8a7a4e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="v" style="color:#8a7a4e">%31,0</div><div class="l">İstanbul yeni kiracı kirası, yıllık artış (Ekim)</div></div>
+ </div>
+ <div class="q">Bu sizin için ne anlama geliyor?</div>
+ <div class="two">
+  <div><b>Kiradaysanız</b>Kiralar fiyatlardan hızlı artıyor. Ev sahibi olma hesabını birlikte yapalım.</div>
+  <div><b>Satıyorsanız</b>İstanbul en çok değer kazanan bölge. Doğru fiyatla değerinizi alın.</div>
+ </div>
+ <div class="foot">
+  <div class="foto yok" id="foto"><img src="../varlik/anil.jpg" onerror="this.parentNode.classList.add('yok')"></div>
+  <div><div class="name">Anıl Yalçın</div><div class="role">Gayrimenkul Danışmanı · Century 21</div><div class="handle">@anilyalcin_c21</div></div>
+  <div class="src">Kaynak: TCMB Konut Fiyat ve<br>Yeni Kiracı Kira Endeksi, Ekim 2026</div>
+ </div>
+</div>
