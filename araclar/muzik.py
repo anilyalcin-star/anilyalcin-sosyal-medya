@@ -1,4 +1,4 @@
-"""Telifsiz, sözsüz, sakin müzik üretici. Stiller: gitar, piyano_yayli, lofi, sinematik, enerjik.
+"""Telifsiz, sözsüz, sakin müzik üretici. Stiller: gitar, piyano_yayli, lofi, sinematik, enerjik, funk.
 Kullanım: python3 -I muzik.py <stil> <süre_sn> <çıktı.wav> [tohum]"""
 import sys, wave, numpy as np
 style, dur, outp = sys.argv[1], float(sys.argv[2]), sys.argv[3]
@@ -153,6 +153,46 @@ elif style == 'enerjik':
             for k in range(16): add(hat(), tm + k * beat / 4, -0.25, 0.12)
         elif tm > bar - 0.1:
             for k in range(4): add(kick(), tm + k * beat, 0, 0.5)
+        tm += bar; b += 1
+elif style == 'funk':
+    # Mi minör dorian, 112 BPM: slap bas, klavinet vuruşları, disko hi-hat, bakır (brass) vuruşları ve akılda kalan melodi (eğlenceli, sözsüz)
+    bpm = 112; beat = 60 / bpm; bar = 4 * beat; s16 = beat / 4
+    prog = [(40, [64, 67, 71, 74]), (45, [64, 69, 72, 76]), (40, [64, 67, 71, 74]), (47, [66, 69, 71, 75])]  # Em9 A9 Em9 B7
+    def tone(f, length, dec, harm=6, bright=1.0):
+        tt = np.arange(int(length * sr)) / sr
+        sig = sum(np.sin(2 * np.pi * f * k * tt) * (bright ** (k - 1)) / k for k in range(1, harm + 1))
+        return sig * np.exp(-tt * dec) * np.minimum(1, tt / 0.002)
+    def kick():
+        tt = np.arange(int(0.3 * sr)) / sr; f = 130 * np.exp(-tt * 28) + 50
+        return np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-tt * 9)
+    def snare():
+        tt = np.arange(int(0.22 * sr)) / sr
+        return (rng.uniform(-1, 1, len(tt)) * 0.7 + np.sin(2 * np.pi * 190 * tt) * 0.5) * np.exp(-tt * 18)
+    def hat(open_=False):
+        L = 0.18 if open_ else 0.05; tt = np.arange(int(L * sr)) / sr
+        x = np.diff(rng.uniform(-1, 1, len(tt)), prepend=0); return x * np.exp(-tt * (14 if open_ else 70))
+    bassline = [0, None, 12, 0, None, 0, 10, None, 0, None, 12, None, 7, None, 10, 12]  # onaltılık slap deseni
+    hook = [(0, 76), (3, 74), (6, 71), (8, 74), (10, 76), (12, 79), (14, 76)]
+    b = 0; tm = 0
+    while tm < dur:
+        root, ch = prog[b % 4]; full = tm > bar - 0.1
+        for k, iv in enumerate(bassline):
+            if iv is None: continue
+            add(tone(hz(root + iv), s16 * 1.6, 9, 7, 0.75), tm + k * s16, 0, 0.42)
+        for k in (2, 6, 10, 14):  # klavinet: offbeat vuruşlar
+            for m in ch: add(tone(hz(m), 0.12, 25, 8, 0.85), tm + k * s16, 0.3, 0.05)
+        if full:
+            for k in range(4): add(kick(), tm + k * beat, 0, 0.8)
+            for k in (1, 3): add(snare(), tm + k * beat, 0.05, 0.45)
+            for k in range(4): add(hat(True), tm + k * beat + beat / 2, 0.25, 0.3)
+            for k in range(16):
+                if k % 2: add(hat(), tm + k * s16, -0.25, 0.14)
+            if b % 2 == 0:  # bakır vuruşları
+                for m in ch[:3]: add(tone(hz(m), 0.35, 5, 9, 0.9), tm, rng.uniform(-0.2, 0.2), 0.06)
+                for m in ch[:3]: add(tone(hz(m), 0.25, 7, 9, 0.9), tm + 1.5 * beat, rng.uniform(-0.2, 0.2), 0.05)
+        if tm > 2 * bar - 0.1:
+            shift = 0 if b % 4 != 1 else 2
+            for k, m in hook: add(tone(hz(m + shift), s16 * 1.8, 6, 4, 0.6), tm + k * s16, -0.1, 0.16)
         tm += bar; b += 1
 else:
     raise SystemExit('bilinmeyen stil')
