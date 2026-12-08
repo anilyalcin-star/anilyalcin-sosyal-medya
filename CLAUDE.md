@@ -49,6 +49,7 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
 - Zamanlanmış görevler:
   - "Anıl Yalçın Ofisi" (07:47, trig_01KScS1GrRBVyPDiCALEDHgd): Bülten ve içerik hazırlar. Bağlantıları yok; görselleri kendi oturumunda üretir.
   - "Borsa Takipçisi – Piyasa Bülteni" (hafta içi 10:17/13:17/18:17, trig_01NaYthom6Lq2oQPqMLomsiy).
+  - "Anıl Yalçın Ofisi – İstanbul hava durumu" (her gün 06:13–23:13 saatlik, trig_01WgXqCxRhbwYEmS2khZL2jy, bildirim yok).
 
 ## 3B sanal ofis (artifact)
 - https://claude.ai/artifact/8cX9AGSpk43ZrDKqVW5w47 (sabitlenmiş).
@@ -58,6 +59,9 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
   - 2. kat: Yönetim & Strateji (Yönetici, Sosyal Medya Trend Analisti, İlan Analisti; Gold Stars kupası).
 - Sokak: çalışan isimleri yalnızca tıklanınca görünür. Yeşillik, billboard'lar, çevre binalar, trafik, motor, bisiklet, yayalar, köpek, kedi, kuş var.
 - Her dakika "CENTURY 21 NOKTA" afişli uçak geçer. Hiçbir nesne iç içe geçmemeli.
+- Canlı İstanbul hava durumu: Open-Meteo (api.open-meteo.com, ücretsiz, anahtarsız). Ofis sayfası açılışta ve 15 dk'da bir veriyi çeker; ayrıca artifact db'sindeki hava/istanbul belgesini okur.
+  - Görünen modlar: güneşli, parçalı, kapalı, sisli, yağmurlu, karlı, fırtına ve gece.
+  - "Anıl Yalçın Ofisi – İstanbul hava durumu" görevi (trig_01WgXqCxRhbwYEmS2khZL2jy) her gün 06:13–23:13 arasında saatte bir belgeyi günceller.
 - Ekip: Gündem Takipçisi, Emlak Haberleri Takipçisi, Borsa Takipçisi, Finansör, Sosyal Medya Trend Analisti, İlan Analisti, Analist, Piyasa Araştırmacısı, İçerik Stratejisti, Metin Yazarı, Yayın Sorumlusu, Yönetici, Çaycı, Güvenlik.
 
 ## Ekip görevleri (raporlar)
