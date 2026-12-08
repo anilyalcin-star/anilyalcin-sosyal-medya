@@ -1,4 +1,4 @@
-# Sanal Ajans Ofisi – Kalıcı Hafıza (Anıl Yalçın)
+# Anıl Yalçın Ofisi (eski adı: Sanal Ajans Ofisi) – Kalıcı Hafıza
 
 Bu dosya, Anıl Yalçın ile yapılan konuşmalardan çıkan kalıcı kuralları, tercihleri ve iş akışlarını tutar.
 Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğrenildiğinde bu dosyaya eklenir.
@@ -47,7 +47,7 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
 - Facebook + TikTok: Metricool (blogId 8483015). Ücretsiz plan limiti 8 Aralık 2026'da doldu.
   Alternatif: Windsor'a facebook_organic ve tiktok_organic_v2 bağlanırsa doğrudan paylaşılır.
 - Zamanlanmış görevler:
-  - "Sanal Ajans Ofisi" (07:47, trig_01KScS1GrRBVyPDiCALEDHgd): Bülten ve içerik hazırlar. Bağlantıları yok; görselleri kendi oturumunda üretir.
+  - "Anıl Yalçın Ofisi" (07:47, trig_01KScS1GrRBVyPDiCALEDHgd): Bülten ve içerik hazırlar. Bağlantıları yok; görselleri kendi oturumunda üretir.
   - "Borsa Takipçisi – Piyasa Bülteni" (hafta içi 10:17/13:17/18:17, trig_01NaYthom6Lq2oQPqMLomsiy).
 
 ## 3B sanal ofis (artifact)

@@ -91,3 +91,6 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Sabah görevine Metricool ve Windsor bağlantılarını eklemek (claude.ai › Scheduled tasks).
 - 10 Aralık 14:00 TCMB faiz kararı için hızlı içerik hazırlamak (önerildi).
 - Önerilen eklentiler kurulursa kontrol edip kullanmak.
+
+## 8 Aralık 2026 (devam)
+- Ofisin adı "Sanal Ajans Ofisi"nden "Anıl Yalçın Ofisi" olarak değiştirildi (3B ofis, duvar ekranı, sabah görevi adı).
