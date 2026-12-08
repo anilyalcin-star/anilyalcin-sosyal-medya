@@ -31,14 +31,20 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
 - Siyah zemin istemiyor; renkli olsun. Century 21 renkleri: altın #beaf87, antrasit #252526, beyaz.
 - Gerçek Century 21 logosu: araclar/varlik/c21.svg (altın), c21-koyu.svg, c21-beyaz.svg.
 - Fotoğrafı her görselde: araclar/varlik/anil.jpg
-- Her gün farklı stil; aynı tarzı tekrar etme. Stiller: araclar/stiller/{renkli,blok,manset,gundem,klasik}.
+- Her gün farklı stil; aynı tarzı tekrar etme. Stiller: araclar/stiller/{kapak,gundem,renkli,blok,manset,klasik}.
+- ÇEŞİTLİLİK KURALI (Anıl 9 Aralık'ta "hep aynı renk, aynı yazı, aynı stil" diye haklı olarak uyardı):
+  - Son 7 günde kullanılan renk paleti, yazı tipi ikilisi ve yerleşim tekrar edilmez.
+  - Her gün en az ikisi değişmeli: palet, font, yerleşim, fotoğraf kullanımı (kesik/çerçeve/kolaj), video kurgusu.
+  - Paletler: elektrik mavi-turkuaz, mercan-pembe, mor-lila, zümrüt-limon, gün batımı turuncu-mor, krem-kiremit, Century 21 altın-antrasit. Hepsinde altın vurgu olur.
+  - Fontlar (fonts/ içinde npm pack @fontsource/...): Anton+Manrope, Playfair+Inter, Space Grotesk+Inter; yenileri de denenir (Bebas Neue, DM Serif, Syne, Unbounded…).
+  - "kapak" stili: arka planı silinmiş fotoğraf (araclar/varlik/anil_kesik.png), dev rakam ve fotoğrafın arkasındaki yazı, cam kartlar. Hareketli video için kinetik.html kullanılır: ritme göre kesilen kelimeler, renk patlamaları, flaş geçişler.
 - İçerik GÜNDEM HABERLERİNE bağlı olmalı. Ayrıca Anıl'ı tanıtan bir bölüm olsun.
 - Gönderi 1080x1350 (4:5), story 1080x1920.
 - Hareketli video (CSS animasyonu + kare kare kayıt) tercih ediliyor.
 
 ## Müzik
 - Sözsüz, telifsiz, her seferinde farklı. TTS/robot seslendirme kesinlikle yok.
-- araclar/muzik.py stilleri: gitar, piyano_yayli, lofi, sinematik, enerjik, funk, tropikal.
+- araclar/muzik.py stilleri: gitar, piyano_yayli, lofi, sinematik, enerjik, funk, tropikal, trap.
 - Anıl "hep aynı müzik" demeyi sevmiyor; değiştir, eğlenceli olanları da kullan.
 
 ## Paylaşım altyapısı

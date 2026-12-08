@@ -1,4 +1,4 @@
-"""Telifsiz, sözsüz, sakin müzik üretici. Stiller: gitar, piyano_yayli, lofi, sinematik, enerjik, funk, tropikal.
+"""Telifsiz, sözsüz, sakin müzik üretici. Stiller: gitar, piyano_yayli, lofi, sinematik, enerjik, funk, tropikal, trap.
 Kullanım: python3 -I muzik.py <stil> <süre_sn> <çıktı.wav> [tohum]"""
 import sys, wave, numpy as np
 style, dur, outp = sys.argv[1], float(sys.argv[2]), sys.argv[3]
@@ -224,6 +224,35 @@ elif style == 'tropikal':
             for k in range(4): add(kick(), tm + k * beat, 0, 0.6)
             for k in (1, 3): add(snap(), tm + k * beat, 0.1, 0.25)
             for k in range(16): add(shaker(), tm + k * s16, -0.35, 0.10 if k % 2 else 0.05)
+        tm += bar; b += 1
+elif style == 'trap':
+    # Fa minör, 140 BPM (yarım tempo hissi): 808 bas kaymaları, hi-hat rulolar, sert snare, karanlık-parlak synth (modern, kinetik videolar için)
+    bpm = 140; beat = 60 / bpm; bar = 4 * beat; s16 = beat / 4
+    prog = [(41, [65, 68, 72]), (37, [65, 68, 73]), (44, [63, 68, 72]), (39, [63, 67, 70])]  # Fm Db Ab Eb
+    def k808(f, length):
+        tt = np.arange(int(length * sr)) / sr; fr = f * (1 + 1.5 * np.exp(-tt * 40))
+        sig = np.tanh(2.2 * np.sin(2 * np.pi * np.cumsum(fr) / sr)); return sig * np.exp(-tt * 1.8) * np.minimum(1, tt / 0.003)
+    def snare():
+        tt = np.arange(int(0.25 * sr)) / sr
+        return (rng.uniform(-1, 1, len(tt)) * 0.8 + np.sin(2 * np.pi * 200 * tt) * 0.4) * np.exp(-tt * 14)
+    def hat(L=0.04):
+        tt = np.arange(int(L * sr)) / sr; return np.diff(rng.uniform(-1, 1, len(tt)), prepend=0) * np.exp(-tt * 80)
+    def bell(f, length=0.6):
+        tt = np.arange(int(length * sr)) / sr
+        return (np.sin(2 * np.pi * f * tt) + 0.5 * np.sin(2 * np.pi * f * 2.76 * tt) * np.exp(-tt * 6)) * np.exp(-tt * 4) * np.minimum(1, tt / 0.002)
+    mel = [0, 2, 1, 2, 0, 1, 2, 1]
+    b = 0; tm = 0
+    while tm < dur:
+        root, ch = prog[b % 4]; full = tm > bar - 0.1
+        for m in ch: add(strings(hz(m), bar + .4), tm, rng.uniform(-.4, .4), 0.05)
+        for k, iv in enumerate(mel): add(bell(hz(ch[iv] + 12)), tm + k * beat / 2, 0.3 if k % 2 else -0.3, 0.12)
+        if full:
+            for k, L in ((0, 1.2), (1.75, .5), (2.5, 1.0)): add(k808(hz(root - 12 if root > 40 else root), L), tm + k * beat, 0, 0.55)
+            add(snare(), tm + 2 * beat, 0.05, 0.5)
+            for k in range(16):
+                if b % 2 == 1 and k >= 12:
+                    for r in range(3): add(hat(0.03), tm + k * s16 + r * s16 / 3, -0.2, 0.18)
+                else: add(hat(), tm + k * s16, -0.2, 0.2 if k % 2 == 0 else 0.12)
         tm += bar; b += 1
 else:
     raise SystemExit('bilinmeyen stil')

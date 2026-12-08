@@ -96,3 +96,10 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Ofisin adı "Sanal Ajans Ofisi"nden "Anıl Yalçın Ofisi" olarak değiştirildi (3B ofis, duvar ekranı, sabah görevi adı).
 - 3B bina 3 katlı yapıldı; kiremit çatı ve tüten baca eklendi; çalışanlar katlara bölündü (zemin: haber & finans, 1. kat: analiz/içerik/yayın/çay, 2. kat: yönetim & strateji).
 - 3B ofis İstanbul'un canlı hava durumuna bağlandı (Open-Meteo): yağmur, kar, sis, kapalı, güneşli, fırtına ve gece görünümü; saatlik güncelleme görevi kuruldu.
+
+## 9 Aralık 2026
+- Anıl tasarımların birbirine benzediğini söyledi. Bunun üzerine:
+  - Yeni "kapak" stili hazırlandı: arka planı silinmiş fotoğraf, Anton+Manrope fontları, elektrik mavi-turkuaz palet.
+  - Kinetik yazılı video ve yeni trap müzik üretildi.
+  - CLAUDE.md'ye çeşitlilik kuralı eklendi.
+- Günün konusu: TÜİK kasım konut grubu yıllık %39,82 (genel %30,08), faiz kararı 10 Aralık.

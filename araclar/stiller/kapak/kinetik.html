@@ -1,0 +1,45 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../../fonts/fontsource-anton-5.0.18/package/400.css"><link rel="stylesheet" href="../../fonts/fontsource-manrope-5.0.18/package/700.css"><link rel="stylesheet" href="../../fonts/fontsource-manrope-5.0.18/package/800.css">
+<style>
+body{margin:0}
+.c{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:Manrope;background:#2b5cff}
+.sc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;animation:win var(--d) var(--s) linear both}
+@keyframes win{0%{opacity:0}1%{opacity:1}99%{opacity:1}100%{opacity:0}}
+.w{font:400 260px/0.9 Anton;color:#fff;text-transform:uppercase;letter-spacing:.01em;animation:punch .35s var(--s) cubic-bezier(.2,1.6,.4,1) both}
+@keyframes punch{from{transform:scale(1.9) rotate(-4deg);filter:blur(6px)}to{transform:scale(1) rotate(0);filter:blur(0)}}
+@keyframes shake{0%,100%{translate:0 0}20%{translate:-14px 6px}40%{translate:12px -8px}60%{translate:-8px 4px}80%{translate:6px -2px}}
+@keyframes zoomin{from{transform:scale(.4)}to{transform:scale(1)}}
+@keyframes up{from{translate:0 120px;opacity:0}to{translate:0 0;opacity:1}}
+@keyframes inl{from{translate:-1100px 0}to{translate:0 0}}
+@keyframes inr{from{translate:1100px 0}to{translate:0 0}}
+@keyframes slowzoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+.s1{--s:0s;--d:.43s;background:#2b5cff}.s2{--s:.43s;--d:.43s;background:#00c2a8}.s3{--s:.86s;--d:.43s;background:#ffe08a}.s3 .w{color:#1b3fbf}
+.s4{--s:1.29s;--d:2.2s;background:linear-gradient(165deg,#2b5cff,#1f8bff 50%,#00c2a8)}
+.s4 .big{font:400 360px/1 Anton;color:#fff;animation:zoomin .5s 1.29s cubic-bezier(.2,1.4,.4,1) both,shake .4s 1.8s both}
+.s4 .big small{font-size:180px;color:#ffe08a;vertical-align:top}
+.s4 .cap{font:800 40px Manrope;color:#fff;letter-spacing:.18em;margin-top:20px;animation:up .4s 1.9s both}
+.s5{--s:3.49s;--d:2.6s;background:#fff;color:#1b1b1d;gap:40px}
+.s5 .row{width:900px;border-radius:36px;padding:40px 46px;display:flex;justify-content:space-between;align-items:center}
+.s5 .r1{background:#2b5cff;color:#fff;animation:inl .45s 3.55s cubic-bezier(.2,1.2,.4,1) both}.s5 .r2{background:#00c2a8;color:#fff;animation:inr .45s 3.95s cubic-bezier(.2,1.2,.4,1) both}.s5 .r3{background:#ffe08a;color:#1b3fbf;animation:inl .45s 4.35s cubic-bezier(.2,1.2,.4,1) both}
+.s5 b{font:400 120px/1 Anton}.s5 span{font:800 36px/1.2 Manrope;text-align:right;max-width:430px}
+.s6{--s:6.09s;--d:3.2s;background:linear-gradient(165deg,#1f8bff,#00c2a8);justify-content:flex-end}
+.s6 .bgw{position:absolute;top:330px;left:0;right:0;text-align:center;font:400 330px/1 Anton;color:rgba(255,255,255,.22);letter-spacing:.02em}
+.s6 img{height:1250px;animation:up .6s 6.1s cubic-bezier(.2,1.1,.4,1) both,slowzoom 3s 6.1s linear both;transform-origin:50% 100%;filter:drop-shadow(0 30px 40px rgba(0,0,40,.35))}
+.s6 .cap{position:absolute;left:60px;right:60px;bottom:230px;background:#fff;border-radius:30px;padding:30px 36px;font:800 48px/1.15 Manrope;color:#1b1b1d;animation:up .45s 6.9s both}
+.s6 .cap span{color:#1b3fbf}
+.s7{--s:9.29s;--d:2.71s;background:#252526;background:linear-gradient(165deg,#2b5cff,#1b3fbf);gap:26px}
+.s7 img{height:56px;animation:up .4s 9.35s both}.s7 small{font:800 22px Manrope;letter-spacing:.45em;color:#e9dcb5;animation:up .4s 9.45s both}
+.s7 .t{font:400 104px/1.02 Anton;color:#fff;text-align:center;text-transform:uppercase;margin-top:30px;animation:up .45s 9.6s both}.s7 .t span{color:#ffe08a}
+.s7 .ph{margin-top:30px;background:#ffe08a;color:#1b3fbf;font:400 76px/1 Anton;padding:22px 40px;border-radius:26px;animation:punch .4s 10.1s cubic-bezier(.2,1.6,.4,1) both}
+.s7 .n{font:800 34px Manrope;color:#fff;animation:up .4s 10.3s both}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;animation:fl .25s var(--s) both}@keyframes fl{0%{opacity:0}2%{opacity:.85}100%{opacity:0}}
+</style>
+<div class="c">
+ <div class="sc s1"><div class="w" style="--s:0s">Konut</div></div>
+ <div class="sc s2"><div class="w" style="--s:.43s;font-size:178px">Harcamaları</div></div>
+ <div class="sc s3"><div class="w" style="--s:.86s">1 yılda</div></div>
+ <div class="sc s4"><div class="big"><small>%</small>39,82</div><div class="cap">TÜİK · KASIM 2026</div></div>
+ <div class="sc s5"><div class="row r1"><b>%30,08</b><span>Genel enflasyon</span></div><div class="row r2"><b>%31,13</b><span>Aralık kira artış tavanı</span></div><div class="row r3"><b>10 ARA</b><span>Faiz kararı, 14:00</span></div></div>
+ <div class="sc s6"><div class="bgw">ŞEFFAF</div><img src="../varlik/anil_kesik.png"><div class="cap">Kira mı, kendi eviniz mi?<br><span>Hesabı birlikte, şeffafça yapalım.</span></div></div>
+ <div class="sc s7"><img src="../varlik/c21-beyaz.svg"><small>NOKTA GAYRİMENKUL</small><div class="t">Kiradaysanız kendi evinize,<br><span>ev sahibiyseniz doğru fiyata</span></div><div class="ph">0536 321 29 96</div><div class="n">Anıl Yalçın · DM'den yazın</div></div>
+ <div class="flash" style="--s:1.29s"></div><div class="flash" style="--s:3.49s"></div><div class="flash" style="--s:6.09s"></div><div class="flash" style="--s:9.29s"></div>
+</div>
