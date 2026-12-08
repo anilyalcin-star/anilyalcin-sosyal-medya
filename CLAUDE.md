@@ -1,0 +1,67 @@
+# Sanal Ajans Ofisi – Kalıcı Hafıza (Anıl Yalçın)
+
+Bu dosya, Anıl Yalçın ile yapılan konuşmalardan çıkan kalıcı kuralları, tercihleri ve iş akışlarını tutar.
+Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğrenildiğinde bu dosyaya eklenir.
+
+## Kim
+- Anıl Yalçın, Century 21 Nokta Gayrimenkul, gayrimenkul danışmanı, İstanbul Anadolu yakası.
+- Uzmanlık bölgesi: Bostancı / Şenesenevler ve çevresi (Kadıköy, Maltepe, Ataşehir).
+- Cep: 0536 321 29 96 · Ofis: 0216 565 10 75
+- Instagram @anilyalcin_c21 · TikTok @anilyalcinnn · Facebook sayfası (Metricool brand 8483015)
+- 7 Aralık 2026: Century 21 Türkiye-KKTC geneli "Günün Ciro Şampiyonu" 1.'si.
+- Portföy: Altıntepe Mah., Kevser Sk. No 16 D:2 Kat 1, Maltepe – ilan 1350918324, 11.550.000 TL. Mülk sahibi içeride ama kısa sürede teslim; "boş" ya da "hemen teslim" yazılmaz.
+
+## Çalışma kuralları (Anıl'ın talimatları)
+- Hiçbir şeyi onaysız paylaşma. Önce görseli/videoyu ve metni gönder, "paylaş / onaylıyorum" gelince yayınla.
+- Paylaşınca linkleri kontrol edip bildir.
+- Her istek için gereken eklenti/araç varsa (tercihen ücretsiz) bul ve öner; Anıl kurar. Sonra işi bitirip sonucu ver.
+- Instagram kurallarına aykırı otomasyon yok (başka hesapları otomatik beğenme/takip etme yapılmaz).
+- Telifli müzik videoya gömülmez. İşletme hesabı olduğu için Instagram'ın popüler şarkıları kullanılamıyor.
+
+## Metin tonu (kayıtlı ilke)
+- Kısa ve net. HASHTAG YOK, EMOJİ YOK, KAYNAK SATIRI YOK.
+- Olumlu, cesaret veren, harekete geçiren. Korku/baskı dili yok.
+- Her metinde şeffaflık sözü (fiyat, süreç, masraflar açıkça konuşulur) ve net çağrı (DM / telefon / ofise kahve).
+- Alıcıyı ve satıcıyı birlikte düşün; insanları ev almaya ve satmaya yönlendir.
+- Uydurma rakam, garanti, fiyat tahmini, yatırım tavsiyesi yok. Rakamlar en az iki kaynakla doğrulanır.
+- Sabit kapanış: "Anıl Yalçın | Century 21 Nokta | 0 536 321 29 96"
+
+## Görsel tarzı
+- Siyah zemin istemiyor; renkli olsun. Century 21 renkleri: altın #beaf87, antrasit #252526, beyaz.
+- Gerçek Century 21 logosu: araclar/varlik/c21.svg (altın), c21-koyu.svg, c21-beyaz.svg.
+- Fotoğrafı her görselde: araclar/varlik/anil.jpg
+- Her gün farklı stil; aynı tarzı tekrar etme. Stiller: araclar/stiller/{renkli,blok,manset,gundem,klasik}.
+- İçerik GÜNDEM HABERLERİNE bağlı olmalı. Ayrıca Anıl'ı tanıtan bir bölüm olsun.
+- Gönderi 1080x1350 (4:5), story 1080x1920.
+- Hareketli video (CSS animasyonu + kare kare kayıt) tercih ediliyor.
+
+## Müzik
+- Sözsüz, telifsiz, her seferinde farklı. TTS/robot seslendirme kesinlikle yok.
+- araclar/muzik.py stilleri: gitar, piyano_yayli, lofi, sinematik, enerjik, funk, tropikal.
+- Anıl "hep aynı müzik" demeyi sevmiyor; değiştir, eğlenceli olanları da kullan.
+
+## Paylaşım altyapısı
+- Görselleri herkese açık yapmak için: bu depo (public) gorseller/YYYY-AA-GG/ → raw.githubusercontent.com bağlantısı. Commit: user.name "Anıl Yalçın", email noreply@users.noreply.github.com; push: `git -c push.negotiate=true push origin main`.
+- Instagram: Windsor.ai (connector instagram, hesap 17841455464696629): create_image_post, create_story (görsel ya da video), create_video_post (Reels, share_to_feed true).
+- Facebook + TikTok: Metricool (blogId 8483015). Ücretsiz plan limiti 8 Aralık 2026'da doldu.
+  Alternatif: Windsor'a facebook_organic ve tiktok_organic_v2 bağlanırsa doğrudan paylaşılır.
+- Zamanlanmış görevler:
+  - "Sanal Ajans Ofisi" (07:47, trig_01KScS1GrRBVyPDiCALEDHgd): Bülten ve içerik hazırlar. Bağlantıları yok; görselleri kendi oturumunda üretir.
+  - "Borsa Takipçisi – Piyasa Bülteni" (hafta içi 10:17/13:17/18:17, trig_01NaYthom6Lq2oQPqMLomsiy).
+
+## 3B sanal ofis (artifact)
+- https://claude.ai/artifact/8cX9AGSpk43ZrDKqVW5w47 (sabitlenmiş).
+- Bina: 2 kat, "CENTURY 21 NOKTA" tabelası. Zemin katta Haber, Finans & Analiz Merkezi; üst katta 5 bölüm ve çay ocağı.
+- Sokak: çalışan isimleri yalnızca tıklanınca görünür. Yeşillik, billboard'lar, çevre binalar, trafik, motor, bisiklet, yayalar, köpek, kedi, kuş var.
+- Her dakika "CENTURY 21 NOKTA" afişli uçak geçer. Hiçbir nesne iç içe geçmemeli.
+- Ekip: Gündem Takipçisi, Emlak Haberleri Takipçisi, Borsa Takipçisi, Finansör, Sosyal Medya Trend Analisti, İlan Analisti, Analist, Piyasa Araştırmacısı, İçerik Stratejisti, Metin Yazarı, Yayın Sorumlusu, Yönetici, Çaycı, Güvenlik.
+
+## Ekip görevleri (raporlar)
+- Her gün: Türkiye emlak haberleri + gündem bülteni (kaynak linkli).
+- Pazartesi: Sosyal medya trend raporu (başarılı emlakçı gönderi türleri ve nedenleri).
+- Perşembe: İstanbul satılık/kiralık ilan analizi. Gerçek satış süresi yayınlanmaz; "ilanın yayında kalma süresi" olarak belirt.
+- Borsa: BIST 100/30, GYO, döviz, altın, petrol, dünya borsaları, kripto. Anlık değil, günde 3 bülten. Yatırım tavsiyesi yok.
+- sahibinden.com otomatik erişime kapalı; engeli aşmaya çalışma.
+
+## Diğer
+- FSBO arama koçluğu: Revy üzerinden sahibinden ilanlarını arıyor. Yetki almak için samimi, dürüst, uzmanlık vurgulu konuşma kalıpları.
