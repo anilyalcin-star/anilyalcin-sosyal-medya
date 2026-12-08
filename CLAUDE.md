@@ -73,3 +73,6 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
 
 ## Diğer
 - FSBO arama koçluğu: Revy üzerinden sahibinden ilanlarını arıyor. Yetki almak için samimi, dürüst, uzmanlık vurgulu konuşma kalıpları.
+
+## Özel komutlar (.claude/skills)
+/gunluk-icerik · /ilan-videosu · /ilan-gorseli · /piyasa-raporu <semt> · /drone <semt> · /basari · /nobetci · /paylas · /fsbo · /hafiza
