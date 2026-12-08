@@ -1,0 +1,93 @@
+# Konuşma Geçmişi – Anıl Yalçın · Sanal Ajans Ofisi
+
+Önceki konuşmaların tarih sırasıyla özeti. Yeni önemli konuşmalar sona eklenir.
+Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
+
+## 1 Aralık 2026 – Ofisin kuruluşu
+- Anıl "sanal ajans ofisi kur, sosyal medyalarımı yönetsin" dedi.
+  - Kararlar: içerik önce onaya sunulacak, her gün içerik üretilecek, odak İstanbul.
+- 3B sanal ofis kuruldu ve sabitlendi: https://claude.ai/artifact/8cX9AGSpk43ZrDKqVW5w47
+  - Önce çalışanlara isim verildi: Sibel Demirci, Didem Bilici, Ercüment Öneyli, Kemal Akkaya, Hüseyin Yetik.
+  - Sonra isimler kaldırıldı, yalnızca görev adları kaldı.
+  - Ofis bölümlere ayrıldı, aydınlık ve ferah hale getirildi.
+  - Çaycı eklendi; polis üniformalı, sabit duran bir güvenlik görevlisi eklendi; oda isimleri kaldırıldı.
+- Hedef: Anıl'ı güvenilir, iş bitiren, deneyimli ve dürüst biri olarak göstermek; insanları ev almaya, satmaya ve kiralamaya yönlendirmek.
+- Kurallar: açıklama kısa ve net olacak; kaynak satırı, hashtag ve emoji kullanılmayacak.
+- Görsellerde Century 21 logosu ve renkleriyle Anıl'ın fotoğrafı kullanılacak.
+- Paylaşım altyapısı kuruldu:
+  - Drive istenmedi; bunun yerine herkese açık GitHub deposu kullanıldı.
+  - Instagram Windsor.ai üzerinden, Facebook ve TikTok Metricool üzerinden paylaşılıyor.
+  - Her sabah çalışan zamanlanmış görev 07:47'ye kuruldu.
+- İlk paylaşım: TÜİK Ekim satışları (İstanbul 22.753) ile Instagram, Facebook ve TikTok'ta.
+- TikTok hesabı bağlandı (@anilyalcinnn).
+- Müzik kuralı: sözsüz, güven veren ve sakinleştirici.
+
+## 2 Aralık 2026 – Altıntepe ve videolar
+- Altıntepe ilanı (1350918324) analiz edildi.
+  - Adres: Kevser Sk. 16 D:2, Maltepe. Fiyat 11.550.000 TL olarak kalacak.
+  - Mülk sahibi içeride ama ev hızlıca teslim edilecek; "boş" ya da "hemen teslim" yazılmayacak.
+- sahibinden ve hepsiemlak otomatik erişime kapalı; engeli aşmaya çalışılmadı.
+- Motivasyon videosu hazırlandı. Robot (TTS) seslendirme beğenilmedi ve kaldırıldı; artık yalnızca müzik kullanılıyor.
+- Altıntepe ilan videosunun üç müzik seçeneği (gitar, piyano-yaylı, lo-fi) hazırlandı; lo-fi olan paylaşıldı.
+- Anıl "hep aynı müziği kullanıyorsun" dedi; müzikler her seferinde değiştirilecek.
+
+## 3 Aralık 2026
+- Revy üzerinden yaptığı FSBO aramaları için konuşma koçluğu verildi.
+- Anıl "ne paylaşacaksan önce bana at" dedi.
+- Siyah arka plan yerine renkli tasarım istendi; stiller her gün dönüşümlü olacak (renkli, blok, manşet).
+- Renk bloğu stilindeki paylaşım üç platformda yapıldı.
+- Bostancı için piyasa verileri ve sanal drone uçuşu hazırlandı (OpenStreetMap ile 3B).
+  - Gerçekçi drone uçuşu ve slayt sunumu istendi.
+  - Platform isimleri yazılmadı; veriler birleştirilerek verildi ve video renkli yapıldı.
+  - m² ortalaması ~153 bin TL; 2+1 ~15 milyon TL, 3+1 ~17 milyon TL.
+
+## 4 Aralık 2026
+- Sokak isimleri yola düz yazıldı ve müzik hareketli yapıldı.
+- Drone uçuşu Şenesenevler'e ve E-5'e kadar uzatıldı; video üç platformda paylaşıldı.
+
+## 5 Aralık 2026
+- Paylaşım: Aralık kira artış tavanı %31,13 (manşet stili).
+- Altıntepe sunum videosu Anıl'ın kendi çekiminden hazırlandı (4K, ışık ayarı, marka katmanı) ve üç platformda paylaşıldı.
+
+## 6 Aralık 2026
+- Paylaşım: Emlak Konut'un %5 peşinat / 120 ay kampanyası, saat 10:00'da (renkli stil).
+
+## 7 Aralık 2026
+- Paylaşım: Ekim konut satışları −%23,3 (mercan renkli blok stili).
+- "Günün nöbetçi danışmanı" story'si: nöbetçi tabelalı hareketli video, yalnızca Instagram story'de paylaşıldı.
+- Anıl başka hesapları otomatik beğenmemizi istedi. Instagram kurallarına aykırı olduğu için yapılmadı; Anıl kabul etti.
+- Ekip fotoğrafı hazırlandı (ışık ayarı ve C21 logosu). Anıl 4:5 gönderiyi kendisi paylaşacak.
+  - İşletme hesabı olduğu için Instagram'ın popüler şarkıları kullanılamıyor.
+- Ofis değişiklikleri:
+  - Ofis iki katlı bir binaya taşındı; tabelada "CENTURY 21 NOKTA" yazıyor.
+  - Çalışan etiketleri yalnızca tıklanınca görünüyor.
+  - Yeni çalışanlar: Gündem Takipçisi, Emlak Haberleri Takipçisi, Finansör, Borsa Takipçisi, Sosyal Medya Trend Analisti, İlan Analisti.
+- Görevler genişletildi:
+  - Her gün haber bülteni hazırlanıyor.
+  - Pazartesi trend raporu, perşembe ilan analizi.
+  - Borsa bülteni hafta içi günde üç kez (10:17, 13:17, 18:17).
+- Kayıtlı metin ilkesi: olumlu, cesaret veren, en şeffaf şekilde yardım sözü.
+
+## 8 Aralık 2026
+- Sabah görevi günlük bülten üretti: tapu masrafı, kredi faizleri, 2027 emlak vergisi %27,83, TOKİ, faiz kararı 10 Aralık.
+- Anıl "hep aynı tarz, gündemle bağlantılı değil" dedi. Yeni "Gündem" stili hazırlandı:
+  - Gerçek Century 21 logosu, altın zemin ve Anıl'ı tanıtan bölüm.
+  - "Bu hafta evinizi ilgilendiren 3 gelişme": faiz kararı, emlak vergisi, TOKİ.
+  - Yeni tropikal müzikli hareketli video.
+  - Instagram'da gönderi, story ve Reels olarak paylaşıldı.
+- Metricool ücretsiz plan limiti doldu; Facebook ve TikTok paylaşımları yapılamadı.
+  - Çözüm: Windsor'a facebook_organic ve tiktok_organic_v2 bağlanmalı (bekleniyor).
+- Günün ciro şampiyonu görseli (7 Aralık, Türkiye-KKTC 1.'si) Instagram'da gönderi ve story olarak paylaşıldı.
+  - Açıklama birinci ağızdan yazıldı: "bu işi sadece para için değil, insan kazanmak için yapıyorum".
+- Ofise eklenenler: daha çok yeşillik, billboard'lar, şehir binaları, kafe, otobüs, motorlar, bisikletler, köpekler, kediler, kuşlar, güneş ve bulutlar.
+  - Her dakika "CENTURY 21 NOKTA" afişli bir uçak geçiyor.
+  - Nesneler birbirinin içinden geçmiyor; uçak binaların içinden geçmiyor.
+- Anıl "her iş için gereken eklentileri, tercihen ücretsiz, ekle; konuşmalarımızı hatırla" dedi.
+  - Eklenti önerileri: Marketing, Social Media Skills, Posty, instagram.
+  - Kalıcı hafıza dosyası CLAUDE.md ve bu geçmiş dosyası oluşturuldu.
+
+## Bekleyen işler
+- Windsor'a Facebook sayfası ve TikTok'u (paylaşım izniyle) bağlamak. Sonra 8 Aralık gündem ve ciro şampiyonu paylaşımlarını Facebook ve TikTok'ta yayınlamak.
+- Sabah görevine Metricool ve Windsor bağlantılarını eklemek (claude.ai › Scheduled tasks).
+- 10 Aralık 14:00 TCMB faiz kararı için hızlı içerik hazırlamak (önerildi).
+- Önerilen eklentiler kurulursa kontrol edip kullanmak.
