@@ -1,4 +1,4 @@
-"""Telifsiz, sözsüz, sakin müzik üretici. Stiller: gitar, piyano_yayli, lofi, sinematik, enerjik, funk.
+"""Telifsiz, sözsüz, sakin müzik üretici. Stiller: gitar, piyano_yayli, lofi, sinematik, enerjik, funk, tropikal.
 Kullanım: python3 -I muzik.py <stil> <süre_sn> <çıktı.wav> [tohum]"""
 import sys, wave, numpy as np
 style, dur, outp = sys.argv[1], float(sys.argv[2]), sys.argv[3]
@@ -193,6 +193,37 @@ elif style == 'funk':
         if tm > 2 * bar - 0.1:
             shift = 0 if b % 4 != 1 else 2
             for k, m in hook: add(tone(hz(m + shift), s16 * 1.8, 6, 4, 0.6), tm + k * s16, -0.1, 0.16)
+        tm += bar; b += 1
+elif style == 'tropikal':
+    # Sol majör, 104 BPM: marimba melodisi, yumuşak four-on-the-floor, shaker, sıcak bas ve pad (neşeli, yaz havası, sözsüz)
+    bpm = 104; beat = 60 / bpm; bar = 4 * beat; s16 = beat / 4
+    prog = [(43, [67, 71, 74]), (40, [64, 67, 71]), (36, [64, 67, 72]), (38, [66, 69, 74])]  # G Em C D
+    def marimba(f, length=0.5):
+        tt = np.arange(int(length * sr)) / sr
+        return (np.sin(2 * np.pi * f * tt) + 0.35 * np.sin(2 * np.pi * f * 4 * tt) * np.exp(-tt * 30)) * np.exp(-tt * 9) * np.minimum(1, tt / 0.002)
+    def kick():
+        tt = np.arange(int(0.3 * sr)) / sr; f = 110 * np.exp(-tt * 25) + 48
+        return np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-tt * 10)
+    def shaker():
+        tt = np.arange(int(0.07 * sr)) / sr; x = np.diff(rng.uniform(-1, 1, len(tt)), prepend=0)
+        return x * np.minimum(1, tt / 0.015) * np.exp(-tt * 45)
+    def snap():
+        tt = np.arange(int(0.12 * sr)) / sr; return rng.uniform(-1, 1, len(tt)) * np.exp(-tt * 40)
+    mel = [[0, 2, None, 1, None, 2, 0, None], [1, None, 2, None, 0, 1, None, 2]]
+    b = 0; tm = 0
+    while tm < dur:
+        root, ch = prog[b % 4]; full = tm > bar - 0.1
+        for m in ch: add(strings(hz(m), bar + .5), tm, rng.uniform(-.4, .4), 0.06)
+        for k in (0, 3, 6, 8, 11, 14): add(marimba(hz(root), 0.4) * 1.2, tm + k * s16, 0, 0.30)
+        pat = mel[b % 2]
+        for k in range(16):
+            iv = pat[(k // 2) % 8] if k % 2 == 0 else None
+            if iv is None: continue
+            add(marimba(hz(ch[iv] + 12)), tm + k * s16 + (0.012 if k % 4 == 2 else 0), 0.3 if k % 4 else -0.3, 0.22)
+        if full:
+            for k in range(4): add(kick(), tm + k * beat, 0, 0.6)
+            for k in (1, 3): add(snap(), tm + k * beat, 0.1, 0.25)
+            for k in range(16): add(shaker(), tm + k * s16, -0.35, 0.10 if k % 2 else 0.05)
         tm += bar; b += 1
 else:
     raise SystemExit('bilinmeyen stil')
