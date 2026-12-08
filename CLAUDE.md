@@ -52,7 +52,10 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
 
 ## 3B sanal ofis (artifact)
 - https://claude.ai/artifact/8cX9AGSpk43ZrDKqVW5w47 (sabitlenmiş).
-- Bina: 2 kat, "CENTURY 21 NOKTA" tabelası. Zemin katta Haber, Finans & Analiz Merkezi; üst katta 5 bölüm ve çay ocağı.
+- Bina: 3 kat, kiremit çatılı, tüten bacalı; "CENTURY 21 NOKTA" tabelası.
+  - Zemin kat: Haber & Finans Merkezi (Gündem, Emlak Haberleri, Finansör, Borsa).
+  - 1. kat: Analiz & Araştırma, İçerik Stüdyosu, Yayın Masası, Toplantı Odası, Çay Ocağı.
+  - 2. kat: Yönetim & Strateji (Yönetici, Sosyal Medya Trend Analisti, İlan Analisti; Gold Stars kupası).
 - Sokak: çalışan isimleri yalnızca tıklanınca görünür. Yeşillik, billboard'lar, çevre binalar, trafik, motor, bisiklet, yayalar, köpek, kedi, kuş var.
 - Her dakika "CENTURY 21 NOKTA" afişli uçak geçer. Hiçbir nesne iç içe geçmemeli.
 - Ekip: Gündem Takipçisi, Emlak Haberleri Takipçisi, Borsa Takipçisi, Finansör, Sosyal Medya Trend Analisti, İlan Analisti, Analist, Piyasa Araştırmacısı, İçerik Stratejisti, Metin Yazarı, Yayın Sorumlusu, Yönetici, Çaycı, Güvenlik.

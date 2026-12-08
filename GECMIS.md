@@ -94,3 +94,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 
 ## 8 Aralık 2026 (devam)
 - Ofisin adı "Sanal Ajans Ofisi"nden "Anıl Yalçın Ofisi" olarak değiştirildi (3B ofis, duvar ekranı, sabah görevi adı).
+- 3B bina 3 katlı yapıldı; kiremit çatı ve tüten baca eklendi; çalışanlar katlara bölündü (zemin: haber & finans, 1. kat: analiz/içerik/yayın/çay, 2. kat: yönetim & strateji).
