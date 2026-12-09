@@ -25,7 +25,7 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
 - Her metinde şeffaflık sözü (fiyat, süreç, masraflar açıkça konuşulur) ve net çağrı (DM / telefon / ofise kahve).
 - Alıcıyı ve satıcıyı birlikte düşün; insanları ev almaya ve satmaya yönlendir.
 - Uydurma rakam, garanti, fiyat tahmini, yatırım tavsiyesi yok. Rakamlar en az iki kaynakla doğrulanır.
-- Sabit kapanış: "Anıl Yalçın | Century 21 Nokta | 0 536 321 29 96"
+- Açıklamaların (caption) sonuna "Anıl Yalçın | Century 21 Nokta | 0 536 321 29 96" imza satırı YAZILMAZ (Anıl 9 Aralık'ta istedi). Bu bilgi yalnızca görselin üzerinde, alt bantta durur. Çağrı cümlesi ("DM'den yazın ya da arayın") kalır.
 
 ## Görsel tarzı
 - Siyah zemin istemiyor; renkli olsun. Century 21 renkleri: altın #beaf87, antrasit #252526, beyaz.
