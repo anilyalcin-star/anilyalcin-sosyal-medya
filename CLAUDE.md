@@ -70,6 +70,11 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
   - "Anıl Yalçın Ofisi – İstanbul hava durumu" görevi (trig_01WgXqCxRhbwYEmS2khZL2jy) her gün 06:13–23:13 arasında saatte bir belgeyi günceller.
 - Ekip: Gündem Takipçisi, Emlak Haberleri Takipçisi, Borsa Takipçisi, Finansör, Sosyal Medya Trend Analisti, İlan Analisti, Analist, Piyasa Araştırmacısı, İçerik Stratejisti, Metin Yazarı, Yayın Sorumlusu, Yönetici, Çaycı, Güvenlik.
 
+## İstanbul m² hesaplayıcı (artifact, sabitlenmiş)
+- https://claude.ai/artifact/XHRpCkZBMTVRJTn1zRNbZG : ilçe/mahalle seçip m², yaş, oda, salon, banyo, kat, site, asansör, otopark, eşya girilince satılık/kiralık m² fiyatı, değer, kira, amortisman verir.
+- Veri: Endeksa mahalle ortalamaları (emlakjet /emlak-piyasasi/{satilik|kiralik}-konut/istanbul-<ilce>-<mahalle>), 758 mahalle, Kasım 2026. Özellik etkileri 5.000+ emlakjet ilanından hedonik regresyon (sabit terim dahil; otopark ve salon eksi çıktığı için 0).
+- "m² tablosunu güncelle" denince veriyi yeniden çekip aynı sayfaya yayınla. Anıl Excel'e yazamadı; web aracı tercih ediliyor.
+
 ## Ekip görevleri (raporlar)
 - Her gün: Türkiye emlak haberleri + gündem bülteni (kaynak linkli).
 - Pazartesi: Sosyal medya trend raporu (başarılı emlakçı gönderi türleri ve nedenleri).
