@@ -104,3 +104,14 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
   - CLAUDE.md'ye çeşitlilik kuralı eklendi.
 - Günün konusu: TÜİK kasım konut grubu yıllık %39,82 (genel %30,08), faiz kararı 10 Aralık.
 - Kinetik konut videosu Instagram Reels'te yayınlandı (9 Aralık 11:23, saat 9 planlanmıştı; gecikme). Story zaman aşımı, durumu belirsiz. FB Reel ve TikTok: Metricool limit hatası, yayınlanmadı.
+
+## 9 Aralık 2026 (akşam)
+- Hüseyin Bey'i arama denemesi: toughtongue ücretsiz planda telefon yok; Twilio kuruldu ama giriş bilgisi "invalid username" verdi (Network secrets'taki kayıt düzeltilmeli). Arama yapılmadı.
+- İstanbul m² hesaplayıcı yapıldı (artifact XHRpCkZBMTVRJTn1zRNbZG, sabitlendi, fotoğraflı profil kartı var). Excel sürümü Anıl'da çalışmadı, web aracı tercih edildi.
+- Açıklamalarda imza satırı artık yazılmıyor (CLAUDE.md'ye eklendi).
+- Fed 9 Aralık: +25 bp, %4-4,25; altın karar sonrası düştü.
+
+## Bekleyen (10 Aralık)
+- 08:00: "Evimi o satsın." güven gönderisi + story (gorseller/2026-12-10/) Anıl'ın onayına sunulacak. Story bağlantı çıkartmasını Anıl uygulamadan ekleyebilir.
+- 08:15: "Altınınız var mı? Eviniz olabilir." görseli hazırlanacak (çerçeve onaylı, tahmin yok). 14:00 TCMB kararı eklenecek.
+- "Evinizin değerini veriyle hesaplıyorum" (zümrüt/Syne) duyurusu hazır, paylaşılmadı.
