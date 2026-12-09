@@ -103,3 +103,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
   - Kinetik yazılı video ve yeni trap müzik üretildi.
   - CLAUDE.md'ye çeşitlilik kuralı eklendi.
 - Günün konusu: TÜİK kasım konut grubu yıllık %39,82 (genel %30,08), faiz kararı 10 Aralık.
+- Kinetik konut videosu Instagram Reels'te yayınlandı (9 Aralık 11:23, saat 9 planlanmıştı; gecikme). Story zaman aşımı, durumu belirsiz. FB Reel ve TikTok: Metricool limit hatası, yayınlanmadı.
