@@ -1,4 +1,4 @@
-"""Telifsiz, sözsüz, sakin müzik üretici. Stiller: gitar, piyano_yayli, lofi, sinematik, enerjik, funk, tropikal, trap.
+"""Telifsiz, sözsüz müzik üretici. Stiller: gitar, piyano_yayli, lofi, sinematik, enerjik, funk, tropikal, trap, derin_house.
 Kullanım: python3 -I muzik.py <stil> <süre_sn> <çıktı.wav> [tohum]"""
 import sys, wave, numpy as np
 style, dur, outp = sys.argv[1], float(sys.argv[2]), sys.argv[3]
@@ -253,6 +253,44 @@ elif style == 'trap':
                 if b % 2 == 1 and k >= 12:
                     for r in range(3): add(hat(0.03), tm + k * s16 + r * s16 / 3, -0.2, 0.18)
                 else: add(hat(), tm + k * s16, -0.2, 0.2 if k % 2 == 0 else 0.12)
+        tm += bar; b += 1
+elif style == 'derin_house':
+    # 120 BPM derin house: ilk 4 ölçü pad + arpej (uzay girişi), sonra davul, bas ve akor vuruşları
+    bpm = 120; beat = 60 / bpm; bar = 4 * beat; s16 = beat / 4
+    prog = [[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 59], [55, 59, 62, 64]]  # Am7 Fmaj7 Cmaj7 G6
+    def hk():
+        tt = np.arange(int(0.32 * sr)) / sr
+        f = 110 * np.exp(-tt * 30) + 48
+        return np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-tt * 10)
+    def ohat():
+        tt = np.arange(int(0.12 * sr)) / sr
+        nz = rng.uniform(-1, 1, len(tt)); nz = np.diff(np.r_[0, nz])
+        return nz * np.exp(-tt * 28) * 0.5
+    def clap():
+        tt = np.arange(int(0.18 * sr)) / sr
+        nz = rng.uniform(-1, 1, len(tt))
+        env = sum(np.exp(-np.maximum(0, tt - d) * 40) * (tt >= d) for d in (0, 0.01, 0.02))
+        return nz * env * 0.35
+    def bassn(f, length):
+        tt = np.arange(int(length * sr)) / sr
+        env = np.minimum(1, tt / 0.005) * np.exp(-tt * 4)
+        return (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * 2 * f * tt)) * env
+    drop = 4 * bar; b = 0; tm = 0
+    while tm < dur:
+        ch = prog[b % 4]
+        for m in ch: add(strings(hz(m), bar + 0.3), tm, -0.2 + 0.13 * ch.index(m), 0.35 if tm < drop else 0.22)
+        for k in range(8):  # arpej
+            add(pluck(hz(ch[[0, 2, 1, 3, 2, 1, 3, 2][k]] + 12), 1.2, 0.7), tm + k * beat / 2, 0.35 if k % 2 else -0.35, 0.16)
+        if tm >= drop:
+            for q in range(4):
+                add(hk(), tm + q * beat, 0, 0.75)
+                add(ohat(), tm + q * beat + beat / 2, 0.25, 0.32)
+                if q in (1, 3): add(clap(), tm + q * beat, -0.1, 0.5)
+                add(bassn(hz(ch[0] - 24), beat * 0.45), tm + q * beat + beat / 2, 0, 0.55)
+            for st in (0, 1.5, 2.5):
+                for m in ch: add(epiano(hz(m), 0.4), tm + st * beat, 0.15, 0.13)
+        elif tm >= drop - bar:  # yükselen gerilim
+            for k in range(16): add(ohat(), tm + k * s16, 0, 0.05 + 0.25 * k / 16)
         tm += bar; b += 1
 else:
     raise SystemExit('bilinmeyen stil')
