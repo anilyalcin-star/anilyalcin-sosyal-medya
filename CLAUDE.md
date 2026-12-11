@@ -77,7 +77,8 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
 
 ## İstanbul m² hesaplayıcı (artifact, sabitlenmiş)
 - https://claude.ai/artifact/XHRpCkZBMTVRJTn1zRNbZG : ilçe/mahalle seçip m², yaş, oda, salon, banyo, kat, site, asansör, otopark, eşya girilince satılık/kiralık m² fiyatı, değer, kira, amortisman verir.
-- Veri: Endeksa mahalle ortalamaları (emlakjet /emlak-piyasasi/{satilik|kiralik}-konut/istanbul-<ilce>-<mahalle>), 758 mahalle, Kasım 2026. Özellik etkileri 5.000+ emlakjet ilanından hedonik regresyon (sabit terim dahil; otopark ve salon eksi çıktığı için 0).
+- Veri: sahibinden.com (BETAM sahibindex aylık İstanbul m² ortancası, betam.bahcesehir.edu.tr raporları) ile Endeksa birleşimi: mahalle ortalaması × (1 + sahibinden İstanbul / Endeksa İstanbul) / 2. Ekim 2026: sahibinden 68.889 / 460 TL, Endeksa 71.345 / 471 TL. sahibinden.com doğrudan çekilmez (kullanım koşulları, bot koruması); Anıl izin verse de aşılmaz.
+- Endeksa mahalle ortalamaları (emlakjet /emlak-piyasasi/{satilik|kiralik}-konut/istanbul-<ilce>-<mahalle>), 758 mahalle, Kasım 2026. Özellik etkileri 5.000+ emlakjet ilanından hedonik regresyon (sabit terim dahil; otopark ve salon eksi çıktığı için 0).
 - "m² tablosunu güncelle" denince veriyi yeniden çekip aynı sayfaya yayınla. Anıl Excel'e yazamadı; web aracı tercih ediliyor.
 
 ## Ekip görevleri (raporlar)
