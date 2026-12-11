@@ -53,7 +53,9 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
 ## Paylaşım altyapısı
 - Görselleri herkese açık yapmak için: bu depo (public) gorseller/YYYY-AA-GG/ → raw.githubusercontent.com bağlantısı. Commit: user.name "Anıl Yalçın", email noreply@users.noreply.github.com; push: `git -c push.negotiate=true push origin main`.
 - Instagram: Windsor.ai (connector instagram, hesap 17841455464696629): create_image_post, create_story (görsel ya da video), create_video_post (Reels, share_to_feed true).
+- HER ONAYLI İÇERİK HER ZAMAN ÜÇ PLATFORMDA: Instagram + Facebook + TikTok (Anıl 11 Aralık). Birinde paylaşılamazsa nedenini hemen bildir.
 - Facebook + TikTok: Metricool (blogId 8483015). Ücretsiz plan limiti 8 Aralık 2026'da doldu.
+  Buffer da bağlı (org 6b0e95a5acbf6aacdf5b11ea, ücretsiz: 3 kanal, 10 planlı gönderi) ama 11 Aralık itibarıyla kanal bağlanmamıştı.
   Alternatif: Windsor'a facebook_organic ve tiktok_organic_v2 bağlanırsa doğrudan paylaşılır.
 - Zamanlanmış görevler:
   - "Anıl Yalçın Ofisi" (07:47, trig_01KScS1GrRBVyPDiCALEDHgd): Bülten ve içerik hazırlar. Bağlantıları yok; görselleri kendi oturumunda üretir.
