@@ -24,6 +24,7 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
 - Olumlu, cesaret veren, harekete geçiren. Korku/baskı dili yok.
 - Her metinde şeffaflık sözü (fiyat, süreç, masraflar açıkça konuşulur) ve net çağrı (DM / telefon / ofise kahve).
 - Alıcıyı ve satıcıyı birlikte düşün; insanları ev almaya ve satmaya yönlendir.
+- HER PAYLAŞIMDA (Anıl 11 Aralık): Haberi doğru ver, ama mutlaka hem alıcıyı hem satıcıyı ayrı ayrı cesaretlendiren cümleler yaz ("Alıcıysanız…", "Satıcıysanız…"). Olumsuz veride bile fırsat tarafını göster; abartı, garanti ya da tahmin yok.
 - Uydurma rakam, garanti, fiyat tahmini, yatırım tavsiyesi yok. Rakamlar en az iki kaynakla doğrulanır.
 - Açıklamaların (caption) sonuna "Anıl Yalçın | Century 21 Nokta | 0 536 321 29 96" imza satırı YAZILMAZ (Anıl 9 Aralık'ta istedi). Bu bilgi yalnızca görselin üzerinde, alt bantta durur. Çağrı cümlesi ("DM'den yazın ya da arayın") kalır.
 
