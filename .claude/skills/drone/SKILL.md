@@ -1,6 +1,6 @@
 ---
 name: drone
-description: Bir semtin OpenStreetMap verisinden gerçek ölçekli 3B sanal drone uçuşu videosu üretir (sokak adları yolda düz yazılı, önemli noktalar işaretli, müzikli). "/drone <semt>" ile kullan.
+description: Bir semtin OpenStreetMap verisinden gerçek ölçekli 3B sanal drone uçuşu videosu üretir (sokak adları yolda düz yazılı, önemli noktalar işaretli, müziksiz). "/drone <semt>" ile kullan.
 ---
 # /drone
 1. Semtin sınır kutusunu belirle; api.openstreetmap.org/api/0.6/map.json?bbox=... ile bina, yol, park, kıyı verisini indir (büyükse parçalara böl).
