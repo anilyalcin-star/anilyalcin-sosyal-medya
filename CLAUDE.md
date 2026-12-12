@@ -84,7 +84,8 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
 
 ## Emlak CRM (artifact)
 - https://claude.ai/artifact/HKW6zy5wX2bZH1ZouiEMj5 : işlemler (satış/kiralama, aşama, müşteri), komisyon kazancı, giderler, aylık net. Yalnız Anıl okur/yazar (db rules admin).
-- db: ayarlar/oranlar {satisAlici, satisSatici, kiraAy, kdv, pay (danışman payı %), vergi}, islemler/<id>, giderler/<id>. Anıl oran verince ayarlar/oranlar'a yaz.
+- Oranlar (Anıl 12 Aralık): Century 21 isim hakkı %9 (brüt komisyondan önce düşülür), kalanın %55 danışman (Anıl), %45 ofis. Satış taraf başı %2, kira taraf başı 1 aylık, KDV %20.
+- db: ayarlar/oranlar {satisAlici, satisSatici, kiraAy, kdv, isim, pay, vergi}, islemler/<id>, giderler/<id>. Anıl oran verince ayarlar/oranlar'a yaz.
 
 ## Ekip görevleri (raporlar)
 - Her gün: Türkiye emlak haberleri + gündem bülteni (kaynak linkli).
