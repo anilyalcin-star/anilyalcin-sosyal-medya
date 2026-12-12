@@ -82,6 +82,10 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
 - Endeksa mahalle ortalamaları (emlakjet /emlak-piyasasi/{satilik|kiralik}-konut/istanbul-<ilce>-<mahalle>), 758 mahalle, Kasım 2026. Özellik etkileri 5.000+ emlakjet ilanından hedonik regresyon (sabit terim dahil; otopark ve salon eksi çıktığı için 0).
 - "m² tablosunu güncelle" denince veriyi yeniden çekip aynı sayfaya yayınla. Anıl Excel'e yazamadı; web aracı tercih ediliyor.
 
+## Emlak CRM (artifact)
+- https://claude.ai/artifact/HKW6zy5wX2bZH1ZouiEMj5 : işlemler (satış/kiralama, aşama, müşteri), komisyon kazancı, giderler, aylık net. Yalnız Anıl okur/yazar (db rules admin).
+- db: ayarlar/oranlar {satisAlici, satisSatici, kiraAy, kdv, pay (danışman payı %), vergi}, islemler/<id>, giderler/<id>. Anıl oran verince ayarlar/oranlar'a yaz.
+
 ## Ekip görevleri (raporlar)
 - Her gün: Türkiye emlak haberleri + gündem bülteni (kaynak linkli).
 - Pazartesi: Sosyal medya trend raporu (başarılı emlakçı gönderi türleri ve nedenleri).
