@@ -45,6 +45,7 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
 - Harita/uydu videolarında GERÇEK görüntü kullan; çizgi film/oyun (neon HUD, tarama çizgisi) havası yok (Anıl 10 Aralık). Kaynaklar: NASA GIBS Blue Marble (gibs.earthdata.nasa.gov) ve Sentinel-2 cloudless 2016 (tiles.maps.eox.at, CC BY 4.0, videoda küçük atıf yaz). Seçim efekti sade beyaz köşe çizgileriyle.
 
 ## Müzik
+- KENDİ ÜRETTİĞİN (araclar/muzik.py) MÜZİĞİ VİDEOLARA EKLEME (Anıl 12 Aralık: "bu tarz müzikleri eklememeni söylemiştim"). Videolar müziksiz hazırlanır; müziği ya Anıl uygulamadan ekler ya da gerçek, ticari kullanıma izinli telifsiz parça önerilip onayı alınır.
 - Sözsüz, telifsiz, her seferinde farklı. TTS/robot seslendirme kesinlikle yok.
 - araclar/muzik.py stilleri: gitar, piyano_yayli, lofi, sinematik, enerjik, funk, tropikal, trap, derin_house.
 - Kullanılanlar: 9 Aralık trap, 10 Aralık sinematik (beğenilmedi) → derin_house. Her videoda bir öncekinden farklı stil seç.
