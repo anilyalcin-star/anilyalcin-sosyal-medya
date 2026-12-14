@@ -1,0 +1,22 @@
+# İstanbul m² hesaplayıcı – güncelleme
+
+Sayfa: https://claude.ai/artifact/XHRpCkZBMTVRJTn1zRNbZG (sabitlenmiş; link değişmez)
+
+## Adımlar
+1. Mahalle ortalamaları (Endeksa, emlakjet emlak-piyasasi sayfaları, ~15 dk):
+   `python3 araclar/m2/piyasa.py <scratchpad>/piyasa.json`
+2. sahibinden (BETAM sahibindex) değerleri: en son raporu bul
+   `curl -s "https://betam.bahcesehir.edu.tr/wp-json/wp/v2/media?search=Konut-Piyasasi&per_page=4&orderby=date"`
+   Satılık ve Kiralık .docx raporlarından İstanbul m² ortancalarını oku (rapor adındaki ay = yayın ayı; veri bir önceki aya aittir, ör. "Kasım-2026" raporu = Ekim 2026 verisi).
+   Yeni rapor varsa `sah.json`'u güncelle: s (satılık TL/m²), k (kiralık TL/m²), donem (verinin ayı),
+   eS/eK = aynı dönemde Endeksa İstanbul ortalaması (piyasa.json içindeki "istanbul" değeri, ya da emlakjet İstanbul sayfasındaki o aya ait değer).
+   Rapor değişmediyse sah.json'a dokunma.
+3. `python3 araclar/m2/guncelle.py <scratchpad>/piyasa.json` → sablon.html içindeki veriyi yeniler.
+   Mahalle sayısı %10'dan fazla düşerse durur; o zaman yayınlama, nedenini bildir.
+4. Sayfayı aç (Playwright) ve bir örnek hesap yap (ör. Kadıköy / Bostancı, 100 m²); sonuç makul mü kontrol et.
+5. Artifact'i oku (action read, url yukarıda) ve araclar/m2/sablon.html ile aynı url'ye yayınla.
+6. sablon.html, sah.json değişikliklerini commit + push et (`git -c push.negotiate=true push origin main`).
+
+## Kurallar
+- sahibinden.com doğrudan çekilmez; yalnız BETAM raporları kullanılır.
+- Özellik katsayıları (mod) yeniden hesaplanmaz; guncelle.py eskisini korur.
