@@ -7,8 +7,7 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Anıl "sanal ajans ofisi kur, sosyal medyalarımı yönetsin" dedi.
   - Kararlar: içerik önce onaya sunulacak, her gün içerik üretilecek, odak İstanbul.
 - 3B sanal ofis kuruldu ve sabitlendi: https://claude.ai/artifact/8cX9AGSpk43ZrDKqVW5w47
-  - Önce çalışanlara isim verildi: Sibel Demirci, Didem Bilici, Ercüment Öneyli, Kemal Akkaya, Hüseyin Yetik.
-  - Sonra isimler kaldırıldı, yalnızca görev adları kaldı.
+  - Çalışanlarda yalnızca görev adları kullanılıyor.
   - Ofis bölümlere ayrıldı, aydınlık ve ferah hale getirildi.
   - Çaycı eklendi; polis üniformalı, sabit duran bir güvenlik görevlisi eklendi; oda isimleri kaldırıldı.
 - Hedef: Anıl'ı güvenilir, iş bitiren, deneyimli ve dürüst biri olarak göstermek; insanları ev almaya, satmaya ve kiralamaya yönlendirmek.
@@ -106,7 +105,6 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Kinetik konut videosu Instagram Reels'te yayınlandı (9 Aralık 11:23, saat 9 planlanmıştı; gecikme). Story zaman aşımı, durumu belirsiz. FB Reel ve TikTok: Metricool limit hatası, yayınlanmadı.
 
 ## 9 Aralık 2026 (akşam)
-- Hüseyin Bey'i arama denemesi: toughtongue ücretsiz planda telefon yok; Twilio kuruldu ama giriş bilgisi "invalid username" verdi (Network secrets'taki kayıt düzeltilmeli). Arama yapılmadı.
 - İstanbul m² hesaplayıcı yapıldı (artifact XHRpCkZBMTVRJTn1zRNbZG, sabitlendi, fotoğraflı profil kartı var). Excel sürümü Anıl'da çalışmadı, web aracı tercih edildi.
 - Açıklamalarda imza satırı artık yazılmıyor (CLAUDE.md'ye eklendi).
 - Fed 9 Aralık: +25 bp, %4-4,25; altın karar sonrası düştü.
@@ -115,3 +113,11 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - 08:00: "Evimi o satsın." güven gönderisi + story (gorseller/2026-12-10/) Anıl'ın onayına sunulacak. Story bağlantı çıkartmasını Anıl uygulamadan ekleyebilir.
 - 08:15: "Altınınız var mı? Eviniz olabilir." görseli hazırlanacak (çerçeve onaylı, tahmin yok). 14:00 TCMB kararı eklenecek.
 - "Evinizin değerini veriyle hesaplıyorum" (zümrüt/Syne) duyurusu hazır, paylaşılmadı.
+
+## 10–14 Aralık 2026
+- 10 Aralık: gerçek uydu görüntülü İstanbul videosu (NASA GIBS + Sentinel-2), FED/faiz kaydırmalı gönderisi.
+- 11 Aralık: Tapuda Güvenli Ödeme gönderisi. Kural: her paylaşımda alıcıyı ve satıcıyı ayrı ayrı cesaretlendir; her onaylı içerik üç platformda.
+- 12 Aralık: "Yıl bitmeden 3 gelişme". Üretilen müzik eklenmeyecek; Reels ve story müziksiz yeniden paylaşıldı. Emlak CRM kuruldu (sabitlendi).
+- 13 Aralık: masraf fişi gönderisi; fotoğraf kesilmeden, yazıyla yan yana.
+- 14 Aralık: TÜİK inşaat maliyeti %31,91 gönderisi ve sabit story Instagram'da (hareketli video istenmedi). m² hesaplayıcı için ayda iki kez çalışan otomatik güncelleme görevi kuruldu.
+- Facebook ve TikTok: Windsor bağlantısı yapılana kadar paylaşılamıyor.

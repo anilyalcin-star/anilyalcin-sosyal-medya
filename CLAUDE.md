@@ -3,6 +3,7 @@
 Bu dosya, Anıl Yalçın ile yapılan konuşmalardan çıkan kalıcı kuralları, tercihleri ve iş akışlarını tutar.
 Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğrenildiğinde bu dosyaya eklenir.
 Önceki konuşmaların tarih sıralı özeti: GECMIS.md (önemli her yeni konuşmadan sonra güncelle).
+HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 işi, Emlak CRM ve m² hesaplayıcı ile ilgili bilgiler yazılır. Kişisel konular, günlük sorular ve bunların dışındaki her şey hafızaya yazılmaz.
 
 ## Kim
 - Anıl Yalçın, Century 21 Nokta Gayrimenkul, gayrimenkul danışmanı, İstanbul Anadolu yakası.
