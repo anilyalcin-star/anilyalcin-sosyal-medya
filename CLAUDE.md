@@ -80,6 +80,7 @@ Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğren
 - https://claude.ai/artifact/XHRpCkZBMTVRJTn1zRNbZG : ilçe/mahalle seçip m², yaş, oda, salon, banyo, kat, site, asansör, otopark, eşya girilince satılık/kiralık m² fiyatı, değer, kira, amortisman verir.
 - Veri: sahibinden.com (BETAM sahibindex aylık İstanbul m² ortancası, betam.bahcesehir.edu.tr raporları) ile Endeksa birleşimi: mahalle ortalaması × (1 + sahibinden İstanbul / Endeksa İstanbul) / 2. Ekim 2026: sahibinden 68.889 / 460 TL, Endeksa 71.345 / 471 TL. sahibinden.com doğrudan çekilmez (kullanım koşulları, bot koruması); Anıl izin verse de aşılmaz.
 - Endeksa mahalle ortalamaları (emlakjet /emlak-piyasasi/{satilik|kiralik}-konut/istanbul-<ilce>-<mahalle>), 758 mahalle, Kasım 2026. Özellik etkileri 5.000+ emlakjet ilanından hedonik regresyon (sabit terim dahil; otopark ve salon eksi çıktığı için 0).
+- Otomatik güncelleme (Anıl 14 Aralık: "sürekli güncel tut"): "Anıl Yalçın Ofisi – m² hesaplayıcı güncelleme" görevi (trig_01KftxXtUQAmPZ6fSag6HSWA) her ayın 5'i ve 25'i 10:41'de çalışır; adımlar araclar/m2/OKU.md (piyasa.py, sah.json, guncelle.py, sablon.html). BETAM raporu ayın ~20-23'ünde çıkar.
 - "m² tablosunu güncelle" denince veriyi yeniden çekip aynı sayfaya yayınla. Anıl Excel'e yazamadı; web aracı tercih ediliyor.
 
 ## Emlak CRM (artifact)
