@@ -51,5 +51,5 @@ def ilcekira(ilce):
 with ThreadPoolExecutor(4) as ex: kr=dict(ex.map(ilcekira,ilceler))
 for ilce in ilceler: meta[ilce]['kiralik']=kr[ilce]
 IST={'satilik':parse(txt(ist)),'kiralik':parse(txt(get('https://www.emlakjet.com/emlak-piyasasi/kiralik-konut/istanbul')))}
-json.dump({'istanbul':IST,'ilce':meta,'mahalle':rows},open('sys.argv[1]','w'),ensure_ascii=False)
+json.dump({'istanbul':IST,'ilce':meta,'mahalle':rows},open(sys.argv[1],'w'),ensure_ascii=False)
 print('bitti',len(rows),file=sys.stderr)
