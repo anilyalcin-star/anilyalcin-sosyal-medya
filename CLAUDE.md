@@ -89,6 +89,11 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - Oranlar (Anıl 12 Aralık): Century 21 isim hakkı %9 (brüt komisyondan önce düşülür), kalanın %55 danışman (Anıl), %45 ofis. Satış taraf başı %2, kira taraf başı 1 aylık, KDV %20.
 - db: ayarlar/oranlar {satisAlici, satisSatici, kiraAy, kdv, isim, pay, vergi}, islemler/<id>, giderler/<id>. Anıl oran verince ayarlar/oranlar'a yaz.
 
+## Günlük iş planı (artifact, sabitlenmiş)
+- https://claude.ai/artifact/GdcybkDa7MXFN5mztRtPWn (Anıl 14 Aralık: "günlük yapmam gerekenler, başarıya ulaştıracak şeyler"). Yalnız Anıl okur/yazar.
+- Günlük hedefler: sahibinden satan ara 10, tanıdık ara 5, takip 5, bölge yürüyüşü 1, randevu 1, gösterim 1, portföy güncelle 1, içerik onayı 1; yetki ve teklif sayılır. Günün tamamlanma yüzdesi, 12 haftalık takvim, %70+ seri, haftalık huni, günün konuşma cümlesi.
+- db: gunler/<YYYY-AA-GG> {a:{fsbo,cevre,yuru,randevu,yetki,gosterim,takip,teklif,portfoy,icerik}, not}, kisiler/<id> {ad,tel,tip,durum,sonraki,tarih}.
+
 ## Ekip görevleri (raporlar)
 - Her gün: Türkiye emlak haberleri + gündem bülteni (kaynak linkli).
 - Pazartesi: Sosyal medya trend raporu (başarılı emlakçı gönderi türleri ve nedenleri).
