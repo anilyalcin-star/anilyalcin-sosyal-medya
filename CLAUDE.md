@@ -40,6 +40,8 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
   - Paletler: elektrik mavi-turkuaz, mercan-pembe, mor-lila, zümrüt-limon, gün batımı turuncu-mor, krem-kiremit, Century 21 altın-antrasit. Hepsinde altın vurgu olur.
   - Fontlar (fonts/ içinde npm pack @fontsource/...): Anton+Manrope, Playfair+Inter, Space Grotesk+Inter; yenileri de denenir (Bebas Neue, DM Serif, Syne, Unbounded…).
   - "kapak" stili: arka planı silinmiş fotoğraf (araclar/varlik/anil_kesik.png), dev rakam ve fotoğrafın arkasındaki yazı, cam kartlar. Hareketli video için kinetik.html kullanılır: ritme göre kesilen kelimeler, renk patlamaları, flaş geçişler.
+- ÇİZİM YOK, GERÇEK FOTOĞRAF (Anıl 15 Aralık: "resim çizme gerçek resim kullan", "aynı komutları kullanıyorsun kendini güncelle"). Arka plan/sahne için SVG/çizgi illüstrasyon yapılmaz; ticari kullanıma izinli gerçek fotoğraf kullanılır (Wikimedia Commons, Openverse: api.openverse.org + live.staticflickr.com; anonim kullanım günlük kotalı). CC BY ise görselde küçük atıf ("Fotoğraf: ad, CC BY"). Pexels/Unsplash için API anahtarı gerekir (Anıl'a önerildi).
+- Şablonu tekrarlama: her yeni görselde yerleşim de değişsin (tam ekran fotoğraf + koyu geçiş, kolaj, çerçeve vb.), sadece renk/font değiştirmek yetmez.
 - İçerik GÜNDEM HABERLERİNE bağlı olmalı. Ayrıca Anıl'ı tanıtan bir bölüm olsun.
 - Gönderi 1080x1350 (4:5), story 1080x1920.
 - HAREKETLİ VİDEO YAPMA (Anıl 14-15 Aralık: "Hareketli video olarak paylaşma", "Bunları video olarak yapmıyorsun değil mi?"). Günlük içerik yalnızca sabit gönderi (4:5) + sabit story (9:16). Video sadece Anıl açıkça isterse hazırlanır.
