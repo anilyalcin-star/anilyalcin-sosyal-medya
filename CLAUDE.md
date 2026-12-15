@@ -91,8 +91,9 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 
 ## Günlük iş planı (artifact, sabitlenmiş)
 - https://claude.ai/artifact/GdcybkDa7MXFN5mztRtPWn (Anıl 14 Aralık: "günlük yapmam gerekenler, başarıya ulaştıracak şeyler"). Yalnız Anıl okur/yazar.
+- FSBO aramaları üç grupta (Anıl 15 Aralık): yayından kalkmış 5 (fk), uzun süredir yayında/fiyat düşürmüş 4 (fu), yeni ilan 1 (fy); her grubun randevusu ayrı (rk, ru, ry). "FSBO: hangi grup kazandırıyor?" tablosu son 14 günün arama/randevu/oran/yetkisini gösterir; kişilerde kaynak alanı var.
 - Günlük hedefler: sahibinden satan ara 10, tanıdık ara 5, takip 5, bölge yürüyüşü 1, randevu 1, gösterim 1, portföy güncelle 1, içerik onayı 1; yetki ve teklif sayılır. Günün tamamlanma yüzdesi, 12 haftalık takvim, %70+ seri, haftalık huni, günün konuşma cümlesi.
-- db: gunler/<YYYY-AA-GG> {a:{fsbo,cevre,yuru,randevu,yetki,gosterim,takip,teklif,portfoy,icerik}, not}, kisiler/<id> {ad,tel,tip,durum,sonraki,tarih}.
+- db: gunler/<YYYY-AA-GG> {a:{fk,fu,fy,rk,ru,ry,fsbo(eski),cevre,yuru,randevu,yetki,gosterim,takip,teklif,portfoy,icerik}, not}, kisiler/<id> {ad,tel,tip,kaynak,durum,sonraki,tarih}.
 
 ## Ekip görevleri (raporlar)
 - Her gün: Türkiye emlak haberleri + gündem bülteni (kaynak linkli).
