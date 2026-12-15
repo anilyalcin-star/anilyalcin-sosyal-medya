@@ -42,7 +42,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
   - "kapak" stili: arka planı silinmiş fotoğraf (araclar/varlik/anil_kesik.png), dev rakam ve fotoğrafın arkasındaki yazı, cam kartlar. Hareketli video için kinetik.html kullanılır: ritme göre kesilen kelimeler, renk patlamaları, flaş geçişler.
 - İçerik GÜNDEM HABERLERİNE bağlı olmalı. Ayrıca Anıl'ı tanıtan bir bölüm olsun.
 - Gönderi 1080x1350 (4:5), story 1080x1920.
-- Hareketli video (CSS animasyonu + kare kare kayıt) tercih ediliyor.
+- HAREKETLİ VİDEO YAPMA (Anıl 14-15 Aralık: "Hareketli video olarak paylaşma", "Bunları video olarak yapmıyorsun değil mi?"). Günlük içerik yalnızca sabit gönderi (4:5) + sabit story (9:16). Video sadece Anıl açıkça isterse hazırlanır.
 - Harita/uydu videolarında GERÇEK görüntü kullan; çizgi film/oyun (neon HUD, tarama çizgisi) havası yok (Anıl 10 Aralık). Kaynaklar: NASA GIBS Blue Marble (gibs.earthdata.nasa.gov) ve Sentinel-2 cloudless 2016 (tiles.maps.eox.at, CC BY 4.0, videoda küçük atıf yaz). Seçim efekti sade beyaz köşe çizgileriyle.
 
 ## Müzik

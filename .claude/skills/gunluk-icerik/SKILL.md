@@ -2,6 +2,9 @@
 name: gunluk-icerik
 description: Günün emlak gündemine bağlı Instagram post + story + hareketli Reels/TikTok videosunu hazırlar ve Anıl'ın onayına sunar. "/gunluk-icerik" ya da "bugünkü içeriği hazırla" denince kullan.
 ---
+
+> KURAL (Anıl 15 Aralık): Hareketli video/Reels HAZIRLAMA. Yalnızca sabit gönderi + sabit story; video sadece açıkça istenirse.
+
 # /gunluk-icerik
 1. CLAUDE.md ve GECMIS.md'yi oku; son 3 günün konu ve stilini (gorseller/, git log) kontrol et, tekrarlama.
 2. WebSearch (extended) ile son 24-48 saatin Türkiye/İstanbul emlak ve ekonomi haberlerini bul; rakamları en az 2 kaynakla doğrula.
