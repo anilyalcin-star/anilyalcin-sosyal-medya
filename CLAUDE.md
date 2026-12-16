@@ -20,14 +20,22 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - Instagram kurallarına aykırı otomasyon yok (başka hesapları otomatik beğenme/takip etme yapılmaz).
 - Telifli müzik videoya gömülmez. İşletme hesabı olduğu için Instagram'ın popüler şarkıları kullanılamıyor.
 
+## PAYLAŞIM STANDARDI (Anıl 16 Aralık – aşağıdaki eski kurallarla çelişirse BU geçerli)
+1. Her görselde "Satılık portföylerde %20 kazanç paylaşımı" yazısı/rozeti olur.
+2. Her görselde gerçekçi, gerçek fotoğraf kullanılır (çizim yok).
+3. "Alıcıysanız… / Satıcıysanız…" bölümleri YAZILMAZ (ne görselde ne açıklamada).
+4. Açıklama TEK CÜMLE: müşteriyi cesaretlendiren, satışa/alıma ikna eden bir cümle. Hashtag, emoji, imza yok.
+5. Renkler her gün bir önceki günden farklı olur.
+6. İçerik gündemle ilgili doğru bilgi verir (rakamlar doğrulanır, uydurma yok).
+
 ## Metin tonu (kayıtlı ilke)
 - Kısa ve net. HASHTAG YOK, EMOJİ YOK, KAYNAK SATIRI YOK.
 - Olumlu, cesaret veren, harekete geçiren. Korku/baskı dili yok.
-- Her metinde şeffaflık sözü (fiyat, süreç, masraflar açıkça konuşulur) ve net çağrı (DM / telefon / ofise kahve).
+- Tek cümlelik açıklamada mümkünse çağrı da olsun (DM / telefon).
 - Alıcıyı ve satıcıyı birlikte düşün; insanları ev almaya ve satmaya yönlendir.
-- HER PAYLAŞIMDA (Anıl 11 Aralık): Haberi doğru ver, ama mutlaka hem alıcıyı hem satıcıyı ayrı ayrı cesaretlendiren cümleler yaz ("Alıcıysanız…", "Satıcıysanız…"). Olumsuz veride bile fırsat tarafını göster; abartı, garanti ya da tahmin yok.
+- (16 Aralık'ta değişti) "Alıcıysanız/Satıcıysanız" bölümleri artık yazılmaz; tek cümlelik cesaretlendirici açıklama. Olumsuz veride bile fırsat tarafı gösterilir; abartı, garanti ya da tahmin yok.
 - Uydurma rakam, garanti, fiyat tahmini, yatırım tavsiyesi yok. Rakamlar en az iki kaynakla doğrulanır.
-- %20 YÖNLENDİRME HATIRLATMASI (Anıl 16 Aralık: "satılık daire yönlendirmelerinde %20 kazanç paylaşımını sürekli hatırlat"): Her paylaşımın açıklamasında, çağrı cümlesinden önce bir satır: "Satılık bir daire için bana bir yakınınızı yönlendirirseniz, tapu tamamlandığında kazancımın %20'sini sizinle paylaşıyorum." Görselde de mümkünse küçük bir "%20 yönlendirme" rozeti.
+- %20: Her görselde "Satılık portföylerde %20 kazanç paylaşımı" yazısı (Paylaşım standardı 1). Açıklama tek cümle olduğundan ayrı satır yazılmaz.
 - Açıklamaların (caption) sonuna "Anıl Yalçın | Century 21 Nokta | 0 536 321 29 96" imza satırı YAZILMAZ (Anıl 9 Aralık'ta istedi). Bu bilgi yalnızca görselin üzerinde, alt bantta durur. Çağrı cümlesi ("DM'den yazın ya da arayın") kalır.
 
 ## Görsel tarzı

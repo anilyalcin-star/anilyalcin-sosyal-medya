@@ -3,6 +3,9 @@ name: gunluk-icerik
 description: Günün emlak gündemine bağlı Instagram post + story + hareketli Reels/TikTok videosunu hazırlar ve Anıl'ın onayına sunar. "/gunluk-icerik" ya da "bugünkü içeriği hazırla" denince kullan.
 ---
 
+> PAYLAŞIM STANDARDI (Anıl 16 Aralık, her şeyin önünde): görselde "Satılık portföylerde %20 kazanç paylaşımı"; gerçek fotoğraf; Alıcıysanız/Satıcıysanız YOK; açıklama tek cümle, cesaretlendirici ve ikna edici; renkler bir önceki günden farklı; gündemle ilgili doğru bilgi.
+
+
 > KURAL (Anıl 15 Aralık): Hareketli video/Reels HAZIRLAMA. Yalnızca sabit gönderi + sabit story; video sadece açıkça istenirse.
 
 # /gunluk-icerik
