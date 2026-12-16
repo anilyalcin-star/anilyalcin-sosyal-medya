@@ -114,7 +114,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 
 ## Meta reklamı (Anıl 16 Aralık)
 - Anıl ödeyecek, kampanyayı Claude kuracak/yönetecek. Bütçe: günde 300 TL, 7 gün (toplam 2.100 TL). Hedef: SATICILAR (evini satmak isteyenler). Bölge: İstanbul geneli. Amaç: Aramalar ("Şimdi Ara", 0 536 321 29 96).
-- Metin: "Evinizi doğru fiyata satmak için hemen arayın, ilk değerleme bizden." Görsel: gorseller/reklam/reklam-satici-post.jpg ve -story.jpg (Caddebostan fotoğrafı CC BY-SA atıflı; Anıl atıfı beğenmedi → Pexels anahtarı ya da kendi fotoğrafı bekleniyor).
+- Metin: "Evinizi doğru fiyata satmak için hemen arayın, ilk değerleme bizden." Görsel: gorseller/reklam/reklam-satici-post.jpg ve -story.jpg (salon fotoğrafı CC0, rawpixel; atıf gerekmez — Anıl atıf yazısını istemedi).
 - Ön koşul: Meta reklam hesabı Windsor'a (connector facebook) ve Windsor paid_media (https://mcp.windsor.ai/paid_media) claude.ai bağlayıcısına bağlanmalı; sonra yeni oturumda kampanya açılır. Harcama başlatmadan önce Anıl'a son kez özet göster.
 
 ## Ekip görevleri (raporlar)
