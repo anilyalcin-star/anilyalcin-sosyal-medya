@@ -121,3 +121,7 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - 13 Aralık: masraf fişi gönderisi; fotoğraf kesilmeden, yazıyla yan yana.
 - 14 Aralık: TÜİK inşaat maliyeti %31,91 gönderisi ve sabit story Instagram'da (hareketli video istenmedi). m² hesaplayıcı için ayda iki kez çalışan otomatik güncelleme görevi kuruldu.
 - Facebook ve TikTok: Windsor bağlantısı yapılana kadar paylaşılamıyor.
+
+## 16 Aralık 2026 – Meta satıcı reklamı başlatıldı
+- Windsor.ai for Paid Media bağlandı; reklam hesabı act_1128944096670748, kampanya 52631968469555 "Satıcı Aramaları - Aralık 2026" (arama amaçlı, Şimdi Ara 0536 321 29 96).
+- A Anadolu yakası 11 ilçe 30-65 + ilgi alanları 240 TL/gün; C İstanbul geri kalanı 60 TL/gün; 17–24 Aralık, en fazla 2.100 TL. Konut özel kategorisi seçilmedi (Türkiye'de zorunlu değil, ilçe hedeflemeyi engelliyor). Sıcak kitle Windsor'dan kurulamadı.
