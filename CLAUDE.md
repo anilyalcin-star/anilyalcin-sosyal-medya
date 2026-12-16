@@ -114,7 +114,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 
 ## Dijital kartvizit (artifact, 16 Aralık)
 - https://claude.ai/artifact/Wo7cgG794FfTiG8TJBd75y : Ara, WhatsApp, Rehbere kaydet (kart/anil-yalcin.vcf, jsDelivr üzerinden), iletişim, ofis adresi + harita, yorum butonu, sosyal medya, %20 rozeti, iki QR (kart linki + vCard). QR'lar statik SVG (python qrcode).
-- EKSİK: ofisin açık adresi ve Google yorum linki (şimdilik Google Maps araması). Anıl'ın paylaşım ayarını "linke sahip herkes" yapması gerek.
+- Ofis: Bağdat Cad. No:301B/14 Kadıköy, İstanbul (harita linki, vCard ADR). Yorum butonu: https://www.century21.com.tr/danismanlar/anil-yalcin-4686 . Anıl paylaşımı "linke sahip herkes" yapmalı.
 
 ## Meta reklamı (Anıl 16 Aralık)
 - Anıl ödeyecek, kampanyayı Claude kuracak/yönetecek. Bütçe: günde 300 TL, 7 gün (toplam 2.100 TL). Hedef: SATICILAR (evini satmak isteyenler). Bölge: İstanbul geneli. Amaç: Aramalar ("Şimdi Ara", 0 536 321 29 96).
