@@ -59,7 +59,9 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - Görselleri herkese açık yapmak için: bu depo (public) gorseller/YYYY-AA-GG/ → raw.githubusercontent.com bağlantısı. Commit: user.name "Anıl Yalçın", email noreply@users.noreply.github.com; push: `git -c push.negotiate=true push origin main`.
 - Instagram: Windsor.ai (connector instagram, hesap 17841455464696629): create_image_post, create_story (görsel ya da video), create_video_post (Reels, share_to_feed true).
 - HER ONAYLI İÇERİK HER ZAMAN ÜÇ PLATFORMDA: Instagram + Facebook + TikTok (Anıl 11 Aralık). Birinde paylaşılamazsa nedenini hemen bildir.
-- Facebook + TikTok: Metricool (blogId 8483015). Ücretsiz plan limiti 8 Aralık 2026'da doldu.
+- Facebook (16 Aralık'tan itibaren): Windsor facebook_organic, sayfa 1486993944488331 "Anıl Yalçın Century 21": create_photo_post (caption), create_photo_story, create_reel. Gönderi linki: facebook.com/<post_id>.
+- TikTok: Windsor tiktok_organic bağlı (hesap _000xWJ08H8RPG6PG8k77QWdf-dSftXwBDAN) ama yalnız video kabul ediyor ve raw.githubusercontent URL'sini reddediyor (doğrulanmış alan adı şartı). Çözüm: story görselinden 8 sn hareketsiz MP4 (ffmpeg -loop 1) yapıp Anıl'a gönder, TikTok uygulamasından yüklesin; açıklamayı da ver.
+- (Eski) Facebook + TikTok: Metricool (blogId 8483015). Ücretsiz plan limiti 8 Aralık 2026'da doldu.
   Buffer da bağlı (org 6b0e95a5acbf6aacdf5b11ea, ücretsiz: 3 kanal, 10 planlı gönderi) ama 11 Aralık itibarıyla kanal bağlanmamıştı.
   Alternatif: Windsor'a facebook_organic ve tiktok_organic_v2 bağlanırsa doğrudan paylaşılır.
 - Zamanlanmış görevler:
