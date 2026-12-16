@@ -1,6 +1,6 @@
 <title>M² Hesaplayıcı</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="claude:search" content="İstanbul'da ilçe ve mahalle seçip evin m², bina yaşı, oda, salon, banyo, kat ve olanaklarını girerek satılık ve kiralık m² fiyatını, tahmini değeri ve aylık kirayı hesaplayan konut değerleme aracı. Solda form, sağda büyük sonuç kartı ve her özelliğin fiyata etkisini gösteren çubuklar var. Emlak değerleme, m² fiyat hesaplama, kira tahmini.">
+<meta name="claude:search" content="İstanbul'da ilçe ve mahalle seçip evin net m², bina yaşı, oda, banyo, kat ve olanaklarını girerek satılık ve kiralık m² fiyatını, tahmini değeri ve aylık kirayı hesaplayan konut değerleme aracı. Solda form, sağda büyük sonuç kartı ve her özelliğin fiyata etkisini gösteren çubuklar var. Emlak değerleme, m² fiyat hesaplama, kira tahmini.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -85,16 +85,14 @@ h2{font-size:15px;margin:0;font-weight:800}
  </fieldset>
  <fieldset><legend>Evin bilgileri</legend>
   <div class="row">
-   <label>Brüt m²<input id="m2" type="number" inputmode="numeric" min="20" max="1000" value="120"></label>
+   <label>Net m²<input id="m2" type="number" inputmode="numeric" min="20" max="1000" value="120"></label>
    <label>Bina yaşı (yıl)<input id="yas" type="number" inputmode="numeric" min="0" max="100" value="10"></label>
   </div>
   <div class="row">
    <label>Oda sayısı<input id="oda" type="number" inputmode="numeric" min="0" max="10" value="3"></label>
-   <label>Salon sayısı<input id="salon" type="number" inputmode="numeric" min="0" max="5" value="1"></label>
   </div>
   <div class="row">
    <label>Banyo sayısı<input id="banyo" type="number" inputmode="numeric" min="0" max="6" value="2"></label>
-   <label>Pazarlık payı (%) <span class="hint">satış için, isteğe bağlı</span><input id="paz" type="number" inputmode="decimal" min="0" max="40" value="0"></label>
   </div>
   <div><div class="lab" style="margin-bottom:6px">Bulunduğu kat</div>
    <div class="seg" id="kat">
@@ -107,7 +105,6 @@ h2{font-size:15px;margin:0;font-weight:800}
    <div class="chips" id="olanak">
     <button type="button" class="chip" data-k="site" aria-pressed="false">Site içinde</button>
     <button type="button" class="chip" data-k="asansor" aria-pressed="true">Asansör</button>
-    <button type="button" class="chip" data-k="otopark" aria-pressed="true">Otopark</button>
     <button type="button" class="chip" data-k="esyali" aria-pressed="false">Eşyalı (kiralık)</button>
    </div></div>
  </fieldset>
@@ -158,16 +155,16 @@ function fillMah(sel){
   L.forEach(r=>{const o=document.createElement('option');o.textContent=r[0];mah.appendChild(o)});
   if(sel&&L.some(r=>r[0]===sel))mah.value=sel;
 }
-let st={kat:'ara',site:false,asansor:true,otopark:true,esyali:false};
-try{const s=JSON.parse(localStorage.getItem('m2calc')||'null');if(s){Object.assign(st,s.st||{});['m2','yas','oda','salon','banyo','paz'].forEach(k=>{if(s[k]!=null)$(k).value=s[k]});if(s.ilce&&D.m[s.ilce]){ilce.value=s.ilce;fillMah(s.mah)}else{ilce.value='Kadıköy';fillMah('Bostancı')}}else{ilce.value='Kadıköy';fillMah('Bostancı')}}catch(e){ilce.value='Kadıköy';fillMah('Bostancı')}
+let st={kat:'ara',site:false,asansor:true,esyali:false};
+try{const s=JSON.parse(localStorage.getItem('m2calc')||'null');if(s){Object.assign(st,s.st||{});['m2','yas','oda','banyo'].forEach(k=>{if(s[k]!=null)$(k).value=s[k]});if(s.ilce&&D.m[s.ilce]){ilce.value=s.ilce;fillMah(s.mah)}else{ilce.value='Kadıköy';fillMah('Bostancı')}}else{ilce.value='Kadıköy';fillMah('Bostancı')}}catch(e){ilce.value='Kadıköy';fillMah('Bostancı')}
 document.querySelectorAll('#kat button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===st.kat));
 document.querySelectorAll('#olanak .chip').forEach(b=>b.setAttribute('aria-pressed',!!st[b.dataset.k]));
-const FEAT=[['ln_m2','Büyüklük (m²)'],['yas','Bina yaşı'],['oda','Oda sayısı'],['salon','Salon sayısı'],['banyo','Banyo sayısı'],['kat','Bulunduğu kat'],['site','Site içinde'],['otopark','Otopark'],['asansor','Asansör'],['esyali','Eşyalı']];
+const FEAT=[['ln_m2','Büyüklük (m²)'],['yas','Bina yaşı'],['oda','Oda sayısı'],['banyo','Banyo sayısı'],['kat','Bulunduğu kat'],['site','Site içinde'],['asansor','Asansör'],['esyali','Eşyalı']];
 function rec(){const L=D.m[ilce.value]||[];return L.find(r=>r[0]===mah.value)}
 function calc(){
   const n=k=>Math.max(0,parseFloat(String($(k).value).replace(',','.'))||0);
-  const m2=Math.max(20,n('m2')),x={ln_m2:Math.log(m2),yas:Math.min(n('yas'),60),oda:n('oda'),salon:Math.min(n('salon'),3),banyo:Math.min(n('banyo'),5),
-   k_zemin:+(st.kat==='zemin'),k_giris:+(st.kat==='giris'),k_ust:+(st.kat==='ust'),site:+st.site,otopark:+st.otopark,asansor:+st.asansor,esyali:+st.esyali};
+  const m2=Math.max(20,n('m2')),x={ln_m2:Math.log(m2),yas:Math.min(n('yas'),60),oda:n('oda'),salon:1,banyo:Math.min(n('banyo'),5),
+   k_zemin:+(st.kat==='zemin'),k_giris:+(st.kat==='giris'),k_ust:+(st.kat==='ust'),site:+st.site,otopark:0,asansor:+st.asansor,esyali:+st.esyali};
   const r=rec(),il=D.i[ilce.value]||[null,null];
   let bs=r&&r[1]?r[1]:il[0],bk=r&&r[2]?r[2]:il[1];
   const srcS=r&&r[1]?'mahalle':'ilçe',srcK=r&&r[2]?'mahalle':'ilçe';
@@ -183,10 +180,9 @@ function calc(){
     for(const [k,v] of Object.entries(M.c)){const e=v[0]*(x[k]-v[1]);s+=e;const g=k.startsWith('k_')?'kat':k;eff[t][g]=(eff[t][g]||0)+e}
     tot[t]=Math.exp(s);
   }
-  const paz=Math.min(n('paz'),40)/100;
-  const sm2=bs?bs*tot.satilik*(1-paz):null,km2=bk?bk*tot.kiralik:null;
+  const sm2=bs?bs*tot.satilik:null,km2=bk?bk*tot.kiralik:null;
   const bandS=Math.min(D.mod.satilik.sd/2,.15),bandK=Math.min(D.mod.kiralik.sd/2,.15);
-  $('place').textContent=`${mah.value}, ${ilce.value} · ${tl(m2)} m² brüt`;
+  $('place').textContent=`${mah.value}, ${ilce.value} · ${tl(m2)} m² net`;
   $('sm2').innerHTML=sm2?`${tl(r100(sm2))}<small>TL</small>`:'Veri yok';
   $('sval').textContent=sm2?`${tl(r10k(sm2*m2))} TL değer`:'';
   $('srng').textContent=sm2?`Olası aralık ${tl(r10k(sm2*m2*(1-bandS)))} – ${tl(r10k(sm2*m2*(1+bandS)))} TL`:'';
@@ -203,11 +199,11 @@ function calc(){
   $('bars').innerHTML=`<div class="bar hdr"><span></span><span>satılık etkisi</span><span class="pct">Satılık</span><span class="pct">Kiralık</span></div>`+
    FEAT.map(([k,l])=>{const a=eff.satilik[k]||0,b=eff.kiralik[k]||0;return `<div class="bar"><span>${l}</span><span class="track">${bar(a)}</span><span class="pct">${k==='esyali'?'–':pc(a)}</span><span class="pct">${pc(b)}</span></div>`}).join('')+
    `<div class="bar" style="font-weight:800"><span>Toplam</span><span></span><span class="pct">${pc(Math.log(tot.satilik))}</span><span class="pct">${pc(Math.log(tot.kiralik))}</span></div>`;
-  try{localStorage.setItem('m2calc',JSON.stringify({st,ilce:ilce.value,mah:mah.value,m2:$('m2').value,yas:$('yas').value,oda:$('oda').value,salon:$('salon').value,banyo:$('banyo').value,paz:$('paz').value}))}catch(e){}
+  try{localStorage.setItem('m2calc',JSON.stringify({st,ilce:ilce.value,mah:mah.value,m2:$('m2').value,yas:$('yas').value,oda:$('oda').value,banyo:$('banyo').value}))}catch(e){}
 }
 ilce.addEventListener('change',()=>{over={s:null,k:null};fillMah();calc()});
 mah.addEventListener('change',()=>{over={s:null,k:null};calc()});
-['m2','yas','oda','salon','banyo','paz'].forEach(k=>$(k).addEventListener('input',calc));
+['m2','yas','oda','banyo'].forEach(k=>$(k).addEventListener('input',calc));
 $('bs').addEventListener('input',e=>{const v=parseFloat(e.target.value);over.s=v>0?v:null;calc()});
 $('bk').addEventListener('input',e=>{const v=parseFloat(e.target.value);over.k=v>0?v:null;calc()});
 $('rst').addEventListener('click',()=>{over={s:null,k:null};$('bs').blur();$('bk').blur();calc()});
