@@ -11,6 +11,7 @@ Sayfa: https://claude.ai/artifact/XHRpCkZBMTVRJTn1zRNbZG (sabitlenmiş; link de�
    Yeni rapor varsa `sah.json`'u güncelle: s (satılık TL/m²), k (kiralık TL/m²), donem (verinin ayı),
    eS/eK = aynı dönemde Endeksa İstanbul ortalaması (piyasa.json içindeki "istanbul" değeri, ya da emlakjet İstanbul sayfasındaki o aya ait değer).
    Rapor değişmediyse sah.json'a dokunma.
+2b. TCMB banka ekspertiz birim fiyatı (çeyreklik, İstanbul): `node araclar/m2/tcmb_tablo.js Njk3OWZjOTJjYmJhMzQwMGNjZmMzNGRh TP_BIRIMFIYAT_IST` (satış TL/m²) ve `node araclar/m2/tcmb_tablo.js Njk5NDEzNTFjNjAxMWY0MDU2MDdmZjJm TP_BK_ISTANBUL` (kira TL/m²). İlk satır en yeni çeyrek; yeniyse sah.json içindeki tcmb {s,k,donem} alanını güncelle (sayfada karşılaştırma olarak gösterilir). Hostlar: evds3.tcmb.gov.tr, www.tcmb.gov.tr.
 3. `python3 araclar/m2/guncelle.py <scratchpad>/piyasa.json` → sablon.html içindeki veriyi yeniler.
    Mahalle sayısı %10'dan fazla düşerse durur; o zaman yayınlama, nedenini bildir.
 4. Sayfayı aç (Playwright) ve bir örnek hesap yap (ör. Kadıköy / Bostancı, 100 m²); sonuç makul mü kontrol et.

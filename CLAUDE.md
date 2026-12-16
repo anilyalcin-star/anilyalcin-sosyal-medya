@@ -95,6 +95,8 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - https://claude.ai/artifact/XHRpCkZBMTVRJTn1zRNbZG : ilçe/mahalle seçip NET m², yaş, oda, banyo, kat, site, asansör, eşya girilince (Anıl 16 Aralık: brüt yerine net m²; fiyatı değiştirmeyen salon ve otopark kaldırıldı; pazarlık payı kaldırıldı) satılık/kiralık m² fiyatı, değer, kira, amortisman verir.
 - Veri: sahibinden.com (BETAM sahibindex aylık İstanbul m² ortancası, betam.bahcesehir.edu.tr raporları) ile Endeksa birleşimi: mahalle ortalaması × (1 + sahibinden İstanbul / Endeksa İstanbul) / 2. Ekim 2026: sahibinden 68.889 / 460 TL, Endeksa 71.345 / 471 TL. sahibinden.com doğrudan çekilmez (kullanım koşulları, bot koruması); Anıl izin verse de aşılmaz.
 - Endeksa mahalle ortalamaları (emlakjet /emlak-piyasasi/{satilik|kiralik}-konut/istanbul-<ilce>-<mahalle>), 758 mahalle, Kasım 2026. Özellik etkileri 5.000+ emlakjet ilanından hedonik regresyon (sabit terim dahil; otopark ve salon eksi çıktığı için 0).
+- Mahalle ortalamaları sayfada SALT OKUNUR (Anıl 16 Aralık: "onları benim değiştirememem gerekiyor").
+- TCMB banka ekspertiz İstanbul birim fiyatı karşılaştırma olarak gösterilir (2026-3Ç: 90.740 TL/m² satış, 475 TL/m² kira; evds3.tcmb.gov.tr, araclar/m2/tcmb_tablo.js). Anıl "kendini güncel tut, gereken erişimleri ekle" dedi (16 Aralık).
 - Otomatik güncelleme (Anıl 14 Aralık: "sürekli güncel tut"): "Anıl Yalçın Ofisi – m² hesaplayıcı güncelleme" görevi (trig_01KftxXtUQAmPZ6fSag6HSWA) her ayın 5'i ve 25'i 10:41'de çalışır; adımlar araclar/m2/OKU.md (piyasa.py, sah.json, guncelle.py, sablon.html). BETAM raporu ayın ~20-23'ünde çıkar.
 - "m² tablosunu güncelle" denince veriyi yeniden çekip aynı sayfaya yayınla. Anıl Excel'e yazamadı; web aracı tercih ediliyor.
 
