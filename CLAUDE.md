@@ -112,6 +112,10 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - Günlük hedefler: sahibinden satan ara 10, tanıdık ara 5, takip 5, bölge yürüyüşü 1, randevu 1, gösterim 1, portföy güncelle 1, içerik onayı 1; yetki ve teklif sayılır. Günün tamamlanma yüzdesi, 12 haftalık takvim, %70+ seri, haftalık huni, günün konuşma cümlesi.
 - db: gunler/<YYYY-AA-GG> {a:{fk,fu,fy,rk,ru,ry,fsbo(eski),cevre,yuru,randevu,yetki,gosterim,takip,teklif,portfoy,icerik}, not}, kisiler/<id> {ad,tel,tip,kaynak,durum,sonraki,tarih}.
 
+## Dijital kartvizit (artifact, 16 Aralık)
+- https://claude.ai/artifact/Wo7cgG794FfTiG8TJBd75y : Ara, WhatsApp, Rehbere kaydet (kart/anil-yalcin.vcf, jsDelivr üzerinden), iletişim, ofis adresi + harita, yorum butonu, sosyal medya, %20 rozeti, iki QR (kart linki + vCard). QR'lar statik SVG (python qrcode).
+- EKSİK: ofisin açık adresi ve Google yorum linki (şimdilik Google Maps araması). Anıl'ın paylaşım ayarını "linke sahip herkes" yapması gerek.
+
 ## Meta reklamı (Anıl 16 Aralık)
 - Anıl ödeyecek, kampanyayı Claude kuracak/yönetecek. Bütçe: günde 300 TL, 7 gün (toplam 2.100 TL). Hedef: SATICILAR (evini satmak isteyenler). Bölge: İstanbul geneli. Amaç: Aramalar ("Şimdi Ara", 0 536 321 29 96).
 - Metin: "Evinizi doğru fiyata satmak için hemen arayın, ilk değerleme bizden." Görsel: gorseller/reklam/reklam-satici-post.jpg ve -story.jpg (salon fotoğrafı CC0, rawpixel; atıf gerekmez — Anıl atıf yazısını istemedi).
