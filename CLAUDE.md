@@ -27,6 +27,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - Alıcıyı ve satıcıyı birlikte düşün; insanları ev almaya ve satmaya yönlendir.
 - HER PAYLAŞIMDA (Anıl 11 Aralık): Haberi doğru ver, ama mutlaka hem alıcıyı hem satıcıyı ayrı ayrı cesaretlendiren cümleler yaz ("Alıcıysanız…", "Satıcıysanız…"). Olumsuz veride bile fırsat tarafını göster; abartı, garanti ya da tahmin yok.
 - Uydurma rakam, garanti, fiyat tahmini, yatırım tavsiyesi yok. Rakamlar en az iki kaynakla doğrulanır.
+- %20 YÖNLENDİRME HATIRLATMASI (Anıl 16 Aralık: "satılık daire yönlendirmelerinde %20 kazanç paylaşımını sürekli hatırlat"): Her paylaşımın açıklamasında, çağrı cümlesinden önce bir satır: "Satılık bir daire için bana bir yakınınızı yönlendirirseniz, tapu tamamlandığında kazancımın %20'sini sizinle paylaşıyorum." Görselde de mümkünse küçük bir "%20 yönlendirme" rozeti.
 - Açıklamaların (caption) sonuna "Anıl Yalçın | Century 21 Nokta | 0 536 321 29 96" imza satırı YAZILMAZ (Anıl 9 Aralık'ta istedi). Bu bilgi yalnızca görselin üzerinde, alt bantta durur. Çağrı cümlesi ("DM'den yazın ya da arayın") kalır.
 
 ## Görsel tarzı
