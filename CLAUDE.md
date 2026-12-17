@@ -27,6 +27,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 4. Açıklama TEK CÜMLE: müşteriyi cesaretlendiren, satışa/alıma ikna eden bir cümle. Hashtag, emoji, imza yok.
 5. Renkler her gün bir önceki günden farklı olur.
 6. İçerik gündemle ilgili doğru bilgi verir (rakamlar doğrulanır, uydurma yok).
+7. Görsellerde ve metinlerde semt/ilçe sayıp bölgeyi daraltma (Bostancı, Kadıköy, Maltepe, Ataşehir YAZILMAZ; Anıl 17 Aralık). Hizmet alanı "İstanbul'un her yerinde" olarak yazılır.
 
 ## Metin tonu (kayıtlı ilke)
 - Kısa ve net. HASHTAG YOK, EMOJİ YOK, KAYNAK SATIRI YOK.
