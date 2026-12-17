@@ -125,3 +125,9 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 ## 16 Aralık 2026 – Meta satıcı reklamı başlatıldı
 - Windsor.ai for Paid Media bağlandı; reklam hesabı act_1128944096670748, kampanya 52631968469555 "Satıcı Aramaları - Aralık 2026" (arama amaçlı, Şimdi Ara 0536 321 29 96).
 - A Anadolu yakası 11 ilçe 30-65 + ilgi alanları 240 TL/gün; C İstanbul geri kalanı 60 TL/gün; 17–24 Aralık, en fazla 2.100 TL. Konut özel kategorisi seçilmedi (Türkiye'de zorunlu değil, ilçe hedeflemeyi engelliyor). Sıcak kitle Windsor'dan kurulamadı.
+
+## 17 Aralık 2026
+- Günün içeriği: TÜİK kasım konut satışları (toplam 130.167, %11,4 düşüş; kredili 23.454, %4,1 artış). Krem-kiremit palet, DM Serif + Manrope, kemerli fotoğraf çerçevesi (CC0 anahtar fotoğrafı).
+- Instagram post https://www.instagram.com/p/DhCpQHfDttj/ + story; Facebook post 1486993944488331_122124834525542280 + story; TikTok https://tiktok.com/@anilyalcinnn/video/7720172061963980038 (Buffer, 8 sn sabit video).
+- Anıl: görsellerde semt sayma (Bostancı/Kadıköy/Maltepe yazma), "İstanbul'un her yerinde" (CLAUDE.md'ye eklendi).
+- Kartvizit: fotoğraf aynı boyutta yukarı alındı; tek başına QR (gorseller/kartvizit/kartvizit-qr.png/.svg).
