@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiyat Çalışması Bilgi Formu · Anıl Yalçın</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--a:#beaf87;--k:#252526;--z:#f6f2e8;--c:#e4dccb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:#efe9dc;color:var(--k);-webkit-text-size-adjust:100%}
+.w{max-width:640px;margin:0 auto;padding:16px 16px 120px}
+.bas{background:var(--k);color:#fff;border-radius:22px;padding:22px 20px;display:flex;align-items:center;gap:14px}
+.bas img.l{height:22px}
+.bas .r{margin-left:auto;display:flex;align-items:center;gap:10px;text-align:right}
+.bas .r img{width:48px;height:48px;border-radius:50%;border:2px solid var(--a)}
+.bas .r b{font:400 18px 'DM Serif Display';display:block;white-space:nowrap}.bas .r span{font-size:12px;color:#d9d2c0;white-space:nowrap}
+h1{font:400 30px/1.1 'DM Serif Display';margin:22px 4px 8px}
+.giris{font-size:15px;line-height:1.55;color:#4a4a4a;margin:0 4px}
+.kart{background:#fff;border-radius:20px;padding:18px 18px 8px;margin-top:16px;box-shadow:0 1px 0 var(--c)}
+.kart h2{font:800 13px Manrope;letter-spacing:2px;color:#8a7a4f;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.kart h2 i{font-style:normal;background:var(--a);color:var(--k);width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;letter-spacing:0}
+label.a{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
+.alan{margin-bottom:14px}
+input[type=text],input[type=tel],input[type=number],textarea{width:100%;font:500 16px Manrope;padding:12px 14px;border:1.5px solid var(--c);border-radius:12px;background:var(--z);color:var(--k)}
+input:focus,textarea:focus{outline:none;border-color:var(--a);background:#fff}
+textarea{min-height:76px;resize:vertical}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.sec{display:flex;flex-wrap:wrap;gap:8px}
+.sec label{position:relative}
+.sec input{position:absolute;opacity:0;pointer-events:none}
+.sec span{display:inline-block;padding:9px 14px;border:1.5px solid var(--c);border-radius:999px;font:700 14px Manrope;background:var(--z);cursor:pointer;user-select:none}
+.sec input:checked+span{background:var(--k);color:#fff;border-color:var(--k)}
+.sec input:focus-visible+span{outline:2px solid var(--a)}
+.ip{font-size:12.5px;color:#6a6a6a;margin:-6px 0 14px;line-height:1.45}
+.kutu{background:var(--z);border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.55;margin-top:16px}
+.kutu b{font-weight:800}
+.gonder{display:block;width:100%;margin-top:20px;padding:16px;border:0;border-radius:16px;background:var(--a);color:var(--k);font:800 17px Manrope;cursor:pointer}
+.durum{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--k);color:#fff;font:700 13px Manrope;padding:10px 16px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.2);white-space:nowrap;transition:opacity .3s}
+.durum.gizli{opacity:0}
+.tesek{display:none;text-align:center;padding:30px 10px}
+.tesek h2{font:400 28px 'DM Serif Display';margin-bottom:8px}
+.alt{text-align:center;font-size:12.5px;color:#777;margin-top:24px;line-height:1.6}
+.alt a{color:var(--k);font-weight:700}
+@media (max-width:420px){.iki{grid-template-columns:1fr}h1{font-size:27px}.bas{padding:18px 16px}.bas img.l{height:16px}.bas .r img{width:42px;height:42px}}
+</style>
+</head>
+<body>
+<div class="w">
+ <div class="bas"><img class="l" src="c21.svg" alt="Century 21"><div class="r"><div><b>Anıl Yalçın</b><span>Century 21 Nokta</span></div><img src="anil.jpg" alt=""></div></div>
+ <h1 id="selam">Dairenizin doğru fiyatı için bilgi formu</h1>
+ <p class="giris">Evinizin değerini emsal ilanlara, güncel piyasa verilerine ve dairenizin özelliklerine dayanarak hesaplayacağım. Yazdıklarınız <b>otomatik kaydedilir</b>; bilmediğiniz alanları boş bırakabilirsiniz, birlikte tamamlarız.</p>
+
+<form id="f" autocomplete="on" novalidate>
+ <div class="kart"><h2><i>✓</i>SİZ</h2>
+  <div class="iki"><div class="alan"><label class="a" for="ad">Ad soyad</label><input id="ad" type="text" name="Ad soyad" autocomplete="name"></div>
+  <div class="alan"><label class="a" for="tel">Telefon</label><input id="tel" type="tel" name="Telefon" autocomplete="tel" inputmode="tel"></div></div>
+ </div>
+
+ <div class="kart"><h2><i>1</i>KONUM</h2>
+  <div class="iki"><div class="alan"><label class="a">İlçe</label><input type="text" name="İlçe"></div><div class="alan"><label class="a">Mahalle</label><input type="text" name="Mahalle"></div></div>
+  <div class="alan"><label class="a">Açık adres (sokak, bina no, daire no)</label><input type="text" name="Açık adres"></div>
+  <div class="iki"><div class="alan"><label class="a">Site / bina adı</label><input type="text" name="Site / bina adı"></div><div class="alan"><label class="a">Ada / parsel (tapudan)</label><input type="text" name="Ada / parsel"></div></div>
+ </div>
+
+ <div class="kart"><h2><i>2</i>DAİRENİN ÖZELLİKLERİ</h2>
+  <div class="iki"><div class="alan"><label class="a">Net m² (kullanım alanı)</label><input type="text" inputmode="decimal" name="Net m²"></div><div class="alan"><label class="a">Brüt m² (tapudaki)</label><input type="text" inputmode="decimal" name="Brüt m²"></div></div>
+  <div class="iki"><div class="alan"><label class="a">Oda sayısı</label><input type="text" name="Oda sayısı" placeholder="Örn. 3+1"></div><div class="alan"><label class="a">Banyo / WC sayısı</label><input type="text" name="Banyo / WC"></div></div>
+  <div class="iki"><div class="alan"><label class="a">Bulunduğu kat</label><input type="text" name="Bulunduğu kat"></div><div class="alan"><label class="a">Binanın toplam kat sayısı</label><input type="text" inputmode="numeric" name="Bina kat sayısı"></div></div>
+  <div class="alan"><label class="a">Cephe</label><div class="sec" data-n="Cephe" data-c="Kuzey|Güney|Doğu|Batı|Köşe / çift cephe"></div></div>
+  <div class="alan"><label class="a">Manzara</label><div class="sec" data-n="Manzara" data-c="Deniz|Boğaz|Park / yeşil|Şehir|Yok"></div></div>
+  <div class="alan"><label class="a">Diğer</label><div class="sec" data-n="Diğer özellikler" data-c="Balkon|Teras|Ebeveyn banyosu|Giyinme odası|Bahçe kullanımı|Depo"></div></div>
+ </div>
+
+ <div class="kart"><h2><i>3</i>BİNA VE SİTE</h2>
+  <div class="iki"><div class="alan"><label class="a">Bina yapım yılı</label><input type="text" inputmode="numeric" name="Yapım yılı"></div><div class="alan"><label class="a">Aylık aidat</label><input type="text" name="Aidat"></div></div>
+  <div class="alan"><label class="a">Bina</label><div class="sec" data-n="Bina" data-c="Asansör|Kapalı otopark|Açık otopark|Site içinde|Güvenlik|Havuz|Spor salonu"></div></div>
+  <div class="alan"><label class="a">Isıtma</label><div class="sec" data-n="Isıtma" data-c="Kombi|Merkezi (pay ölçer)|Yerden ısıtma|Klima|Soba"></div></div>
+  <div class="alan"><label class="a">Deprem / dönüşüm</label><div class="sec" data-n="Deprem / dönüşüm" data-c="2000 sonrası yapı|Riskli yapı tespiti yapıldı|Kentsel dönüşüm gündemde|Bilmiyorum"></div></div>
+ </div>
+
+ <div class="kart"><h2><i>4</i>İÇ DURUM VE KULLANIM</h2>
+  <div class="alan"><label class="a">Son tadilat (yıl ve neler yapıldı)</label><textarea name="Son tadilat" placeholder="Örn. 2023: mutfak ve banyo yenilendi, PVC pencere"></textarea></div>
+  <div class="alan"><label class="a">Şu an</label><div class="sec" data-n="Kullanım" data-tek="1" data-c="Boş|Ev sahibi oturuyor|Kiracı var"></div></div>
+  <div class="alan"><div class="sec" data-n="Eşya" data-c="Eşyalı satılacak"></div></div>
+  <div class="iki"><div class="alan"><label class="a">Kiracı varsa aylık kira</label><input type="text" name="Aylık kira"></div><div class="alan"><label class="a">Kira sözleşmesi bitişi</label><input type="text" name="Kira bitişi"></div></div>
+ </div>
+
+ <div class="kart"><h2><i>5</i>TAPU VE HUKUKİ DURUM</h2>
+  <div class="alan"><label class="a">Tapu türü</label><div class="sec" data-n="Tapu türü" data-tek="1" data-c="Kat mülkiyeti|Kat irtifakı|Hisseli tapu|Bilmiyorum"></div></div>
+  <div class="alan"><label class="a">İskân</label><div class="sec" data-n="İskân" data-tek="1" data-c="Var|Yok|Bilmiyorum"></div></div>
+  <div class="alan"><label class="a">Tapuda kayıt</label><div class="sec" data-n="Tapuda kayıt" data-c="İpotek|Haciz|Şerh / beyan|Kayıt yok"></div></div>
+  <div class="alan"><label class="a">Krediye uygun mu</label><div class="sec" data-n="Krediye uygun" data-tek="1" data-c="Evet|Hayır|Bilmiyorum"></div></div>
+  <div class="iki"><div class="alan"><label class="a">Tapu sahibi sayısı</label><input type="text" inputmode="numeric" name="Tapu sahibi sayısı"></div><div class="alan"><label class="a">Hepsi satışa onaylı mı</label><input type="text" name="Hepsi onaylı mı"></div></div>
+  <p class="ip">Krediye uygun bir daire çok daha geniş bir alıcı kitlesine ulaşır; bu bilgiler fiyatı ve satış süresini doğrudan etkiler.</p>
+ </div>
+
+ <div class="kart"><h2><i>6</i>ULAŞIM VE ÇEVRE</h2>
+  <div class="alan"><label class="a">Yürüme mesafesinde</label><div class="sec" data-n="Yakınında" data-c="Metro|Marmaray|Tramvay|Metrobüs|Sahil|Okul|AVM / çarşı|Park"></div></div>
+  <div class="alan"><label class="a">Evin en sevdiğiniz özelliği</label><input type="text" name="En sevilen özellik"></div>
+ </div>
+
+ <div class="kart"><h2><i>7</i>BEKLENTİLERİNİZ</h2>
+  <div class="iki"><div class="alan"><label class="a">Aklınızdaki fiyat</label><input type="text" name="Beklenen fiyat"></div><div class="alan"><label class="a">Hedeflediğiniz satış süresi</label><input type="text" name="Hedef süre"></div></div>
+  <div class="alan"><label class="a">Daha önce ilana çıktı mı?</label><div class="sec" data-n="Daha önce ilanda" data-tek="1" data-c="Hayır|Evet"></div></div>
+  <div class="alan"><label class="a">Çıktıysa ne kadar süre, hangi fiyattan</label><input type="text" name="Önceki ilan bilgisi"></div>
+  <div class="alan"><label class="a">Kabul eder misiniz</label><div class="sec" data-n="Kabul" data-c="Kredili alıcı|Takas|Taksit / vadeli"></div></div>
+  <p class="ip">Satış nedeninizi paylaşmak zorunda değilsiniz; taşınma tarihinizi bilmem doğru zamanlamayı planlamamı kolaylaştırır.</p>
+  <div class="alan"><label class="a">Eklemek istedikleriniz</label><textarea name="Not"></textarea></div>
+ </div>
+
+ <div class="kutu"><b>Belge ve fotoğraflar:</b> Tapu, iskân, Enerji Kimlik Belgesi, DASK, aidat makbuzu, kat planı ve her odadan 8–10 fotoğrafı WhatsApp'tan <b>0 536 321 29 96</b> numarasına gönderebilirsiniz.</div>
+ <button class="gonder" type="submit">Formu tamamla ve gönder</button>
+ <p class="alt">Bilgileriniz yalnızca fiyat çalışması için kullanılır ve yalnızca Anıl Yalçın tarafından görülür.<br><a href="tel:+905363212996">0 536 321 29 96</a> · <a href="mailto:anil.yalcin@century21.com.tr">anil.yalcin@century21.com.tr</a></p>
+</form>
+ <div class="tesek" id="tesek"><h2>Teşekkürler!</h2><p class="giris">Bilgileriniz bana ulaştı. Fiyat çalışmasını hazırlayıp en kısa sürede size döneceğim.<br><br><b>Anıl Yalçın</b> · 0 536 321 29 96</p></div>
+</div>
+<div class="durum gizli" id="durum">Kaydedildi</div>
+<script>
+const SCRIPT_URL = '';  // Google Apps Script web uygulaması adresi
+(function(){
+ const f=document.getElementById('f'), dEl=document.getElementById('durum');
+ // seçenek düğmelerini oluştur
+ document.querySelectorAll('.sec[data-c]').forEach(s=>{
+  const tek=s.dataset.tek==='1', n=s.dataset.n;
+  s.dataset.c.split('|').forEach(v=>{const l=document.createElement('label');const i=document.createElement('input');
+   i.type=tek?'radio':'checkbox';i.name=n;i.value=v;const sp=document.createElement('span');sp.textContent=v;l.append(i,sp);s.append(l);
+   if(tek)i.addEventListener('click',e=>{if(i.dataset.on==='1'){i.checked=false;i.dataset.on='';kaydet();}else{s.querySelectorAll('input').forEach(x=>x.dataset.on='');i.dataset.on='1';}});
+  });
+ });
+ // kişiye özel selam: ?ad=Ahmet
+ try{const ad=new URLSearchParams(location.search).get('ad');if(ad){const t=ad.replace(/[<>]/g,'').slice(0,40);document.getElementById('selam').textContent='Merhaba '+t+', dairenizin doğru fiyatı için bilgi formu';}}catch(e){}
+ const LS='c21_fiyat_formu';
+ let id='';
+ try{const s=JSON.parse(localStorage.getItem(LS)||'{}');id=s.id||'';if(s.v)geriYukle(s.v);}catch(e){}
+ if(!id){id=(Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8));}
+ function topla(){const o={};new FormData(f).forEach((v,k)=>{if(o[k]!==undefined){o[k]=[].concat(o[k],v)}else o[k]=v;});
+  f.querySelectorAll('input[type=checkbox],input[type=radio]').forEach(i=>{if(!(i.name in o))o[i.name]='';});return o;}
+ function geriYukle(v){setTimeout(()=>{Object.keys(v).forEach(k=>{const val=[].concat(v[k]);
+  f.querySelectorAll('[name="'+CSS.escape(k)+'"]').forEach(el=>{if(el.type==='checkbox'||el.type==='radio'){el.checked=val.includes(el.value);if(el.checked)el.dataset.on='1';}else el.value=val[0]||'';});});},0);}
+ let zam=null, sonGonderilen='', bitti=false;
+ function goster(t){dEl.textContent=t;dEl.classList.remove('gizli');clearTimeout(goster.t);goster.t=setTimeout(()=>dEl.classList.add('gizli'),1800);}
+ function gonder(durum){
+  if(bitti)return Promise.resolve();
+  const alanlar=topla();
+  if(!durum&&!Object.values(alanlar).some(v=>[].concat(v).join('').trim()))return Promise.resolve();
+  try{localStorage.setItem(LS,JSON.stringify({id:id,v:alanlar}));}catch(e){}
+  const govde=JSON.stringify({id:id,durum:durum||'Dolduruluyor',alanlar:alanlar});
+  if(!durum&&govde===sonGonderilen)return Promise.resolve();
+  sonGonderilen=govde;
+  if(!SCRIPT_URL){goster('Kaydedildi (önizleme)');return Promise.resolve();}
+  goster('Kaydediliyor…');
+  return fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:govde,keepalive:true})
+   .then(()=>goster('Kaydedildi ✓')).catch(()=>{sonGonderilen='';goster('Bağlantı yok, tekrar denenecek');});
+ }
+ function kaydet(){clearTimeout(zam);zam=setTimeout(()=>gonder(),1200);}
+ f.addEventListener('input',kaydet);f.addEventListener('change',kaydet);
+ document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){clearTimeout(zam);gonder();}});
+ setInterval(()=>{if(sonGonderilen==='')gonder();},15000);
+ f.addEventListener('submit',e=>{e.preventDefault();clearTimeout(zam);gonder('Tamamlandı').then(()=>{bitti=true;f.style.display='none';document.getElementById('tesek').style.display='block';window.scrollTo(0,0);try{localStorage.removeItem(LS);}catch(e){}});});
+})();
+</script>
+</body>
+</html>
