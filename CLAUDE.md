@@ -121,7 +121,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 ## Satıcı fiyat çalışması formu (Anıl 18 Aralık)
 - Canlı web formu: https://anilyalcin-star.github.io/anilyalcin-sosyal-medya/fiyat-formu/ (kişiye özel: ?ad=Ahmet). Kaynak docs/fiyat-formu/ (main) ve gh-pages dalı fiyat-formu/ (yayın; güncellerken ikisini de değiştir).
 - Müşteri yazdıkça 1-2 sn'de otomatik kayıt → Anıl'ın Google E-Tablosu "Cevaplar" sayfası (her müşteri bir satır, Kayıt no ile güncellenir); "Formu tamamla" denince Durum=Tamamlandı ve Anıl'a e-posta.
-- Arka uç: Google Apps Script web uygulaması (Anıl'ın hesabında, kod araclar/fiyat-formu/apps-script.gs), URL index.html içinde SCRIPT_URL (18 Aralık: AKfycbzuLz... dağıtımı, kod TABLO_ID ile "Fiyat Formu" tablosuna yazar). Kod değişirse Anıl "Dağıt > Dağıtımları yönet > kalem > Yeni sürüm" yapmalı (URL aynı kalır); yeni dağıtım yaparsa URL değişir, index.html güncellenir.
+- Arka uç: Google Apps Script web uygulaması (Anıl'ın hesabında, kod araclar/fiyat-formu/apps-script.gs), URL index.html içinde SCRIPT_URL (18 Aralık yeniden kurulum: AKfycbxRnx... dağıtımı, "Taşınmaz Bilgi Formu" tablosuna bağlı, TABLO_ID boş; ilk tablo Drive'dan silinmişti). Kod değişirse Anıl "Dağıt > Dağıtımları yönet > kalem > Yeni sürüm" yapmalı (URL aynı kalır); yeni dağıtım yaparsa URL değişir, index.html güncellenir.
 - PDF sürümleri: belgeler/fiyat-calismasi-bilgi-formu.pdf (yazdırmalık) ve -doldurulabilir.pdf (94 alan).
 - Bilgiler gelince: m² hesaplayıcı mahalle ortalaması + özellik etkileri, emlakjet/hepsiemlak emsal ilanları (sahibinden otomatik çekilmez; Anıl'ın ilettiği ilanlar eklenir), TCMB ekspertiz karşılaştırması → alt-üst aralık + önerilen ilan fiyatlı markalı rapor. İlan fiyatı ≠ satış fiyatı notu yazılır.
 
