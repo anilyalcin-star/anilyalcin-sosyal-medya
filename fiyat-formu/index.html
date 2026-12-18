@@ -60,67 +60,45 @@ textarea{min-height:76px;resize:vertical}
 <div class="w">
  <div class="bas"><img class="l" src="c21.svg" alt="Century 21"><div class="r"><div><b>Anıl Yalçın</b><span>Century 21 Nokta</span></div><img src="anil.jpg" alt=""></div></div>
  <h1 id="selam">Dairenizin doğru fiyatı için bilgi formu</h1>
- <p class="giris">Evinizin değerini emsal ilanlara, güncel piyasa verilerine ve dairenizin özelliklerine dayanarak hesaplayacağım. Yazdıklarınız <b>otomatik kaydedilir</b>; bilmediğiniz alanları boş bırakabilirsiniz, birlikte tamamlarız.</p>
+ <p class="giris">Evinizin değerini emsallere dayanarak hesaplayabilmem için birkaç kısa soru. Yazdıklarınız <b>otomatik kaydedilir</b>; bilmediğinizi boş bırakabilirsiniz.</p>
 
 <form id="f" autocomplete="on" novalidate>
  <div class="kart"><h2><i>✓</i>SİZ</h2>
   <div class="iki"><div class="alan"><label class="a" for="ad">Ad soyad</label><input id="ad" type="text" name="Ad soyad" autocomplete="name"></div>
-  <div class="alan"><label class="a" for="tel">Telefon</label><input id="tel" type="tel" name="Telefon" autocomplete="tel" inputmode="tel"></div></div>
+  <div class="alan"><label class="a" for="tel">Telefon</label><input id="tel" type="tel" name="Telefon" autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx"></div></div>
  </div>
 
  <div class="kart"><h2><i>1</i>KONUM</h2>
   <div class="iki"><div class="alan"><label class="a">İlçe</label><input type="text" name="İlçe"></div><div class="alan"><label class="a">Mahalle</label><input type="text" name="Mahalle"></div></div>
-  <div class="alan"><label class="a">Açık adres (sokak, bina no, daire no)</label><input type="text" name="Açık adres"></div>
-  <div class="iki"><div class="alan"><label class="a">Site / bina adı</label><input type="text" name="Site / bina adı"></div><div class="alan"><label class="a">Ada / parsel (tapudan)</label><input type="text" name="Ada / parsel"></div></div>
+  <div class="iki"><div class="alan"><label class="a">Sokak / cadde</label><input type="text" name="Sokak"></div><div class="alan"><label class="a">Site / bina adı</label><input type="text" name="Site / bina adı" placeholder="Varsa"></div></div>
  </div>
 
- <div class="kart"><h2><i>2</i>DAİRENİN ÖZELLİKLERİ</h2>
-  <div class="iki"><div class="alan"><label class="a">Net m² (kullanım alanı)</label><input type="text" inputmode="decimal" name="Net m²"></div><div class="alan"><label class="a">Brüt m² (tapudaki)</label><input type="text" inputmode="decimal" name="Brüt m²"></div></div>
-  <div class="iki"><div class="alan"><label class="a">Oda sayısı</label><input type="text" name="Oda sayısı" placeholder="Örn. 3+1"></div><div class="alan"><label class="a">Banyo / WC sayısı</label><input type="text" name="Banyo / WC"></div></div>
-  <div class="iki"><div class="alan"><label class="a">Bulunduğu kat</label><input type="text" name="Bulunduğu kat"></div><div class="alan"><label class="a">Binanın toplam kat sayısı</label><input type="text" inputmode="numeric" name="Bina kat sayısı"></div></div>
-  <div class="alan"><label class="a">Cephe</label><div class="sec" data-n="Cephe" data-c="Kuzey|Güney|Doğu|Batı|Köşe / çift cephe"></div></div>
-  <div class="alan"><label class="a">Manzara</label><div class="sec" data-n="Manzara" data-c="Deniz|Boğaz|Park / yeşil|Şehir|Yok"></div></div>
-  <div class="alan"><label class="a">Diğer</label><div class="sec" data-n="Diğer özellikler" data-c="Balkon|Teras|Ebeveyn banyosu|Giyinme odası|Bahçe kullanımı|Depo"></div></div>
+ <div class="kart"><h2><i>2</i>DAİRE</h2>
+  <div class="iki"><div class="alan"><label class="a">Net m²</label><input type="text" inputmode="numeric" data-sayi="1" name="Net m²" placeholder="Örn. 95"></div>
+  <div class="alan"><label class="a">Bina yapım yılı</label><input type="text" inputmode="numeric" data-sayi="1" data-max="4" name="Yapım yılı" placeholder="Örn. 2005"></div></div>
+  <div class="alan"><label class="a">Oda sayısı</label><div class="sec" data-n="Oda" data-tek="1" data-c="1+1|2+1|3+1|4+1|5+1 ve üzeri"></div></div>
+  <div class="alan"><label class="a">Banyo sayısı</label><div class="sec" data-n="Banyo" data-tek="1" data-c="1|2|3 ve üzeri"></div></div>
+  <div class="iki"><div class="alan"><label class="a">Bulunduğu kat</label><input type="text" inputmode="numeric" data-sayi="1" data-max="2" name="Bulunduğu kat" placeholder="Giriş için 0"></div>
+  <div class="alan"><label class="a">Bina kaç katlı</label><input type="text" inputmode="numeric" data-sayi="1" data-max="2" name="Bina kat sayısı"></div></div>
+  <div class="alan"><label class="a">Cephe</label><div class="sec" data-n="Cephe" data-c="Kuzey|Güney|Doğu|Batı"></div></div>
+  <div class="alan"><label class="a">Manzara</label><div class="sec" data-n="Manzara" data-tek="1" data-c="Deniz|Boğaz|Yok"></div></div>
  </div>
 
- <div class="kart"><h2><i>3</i>BİNA VE SİTE</h2>
-  <div class="iki"><div class="alan"><label class="a">Bina yapım yılı</label><input type="text" inputmode="numeric" name="Yapım yılı"></div><div class="alan"><label class="a">Aylık aidat</label><input type="text" name="Aidat"></div></div>
-  <div class="alan"><label class="a">Bina</label><div class="sec" data-n="Bina" data-c="Asansör|Kapalı otopark|Açık otopark|Site içinde|Güvenlik|Havuz|Spor salonu"></div></div>
-  <div class="alan"><label class="a">Isıtma</label><div class="sec" data-n="Isıtma" data-c="Kombi|Merkezi (pay ölçer)|Yerden ısıtma|Klima|Soba"></div></div>
-  <div class="alan"><label class="a">Deprem / dönüşüm</label><div class="sec" data-n="Deprem / dönüşüm" data-c="2000 sonrası yapı|Riskli yapı tespiti yapıldı|Kentsel dönüşüm gündemde|Bilmiyorum"></div></div>
+ <div class="kart"><h2><i>3</i>BİNA VE DURUM</h2>
+  <div class="alan"><label class="a">Binada olanlar</label><div class="sec" data-n="Bina" data-c="Asansör|Otopark|Site içinde|Havuz"></div></div>
+  <div class="alan"><label class="a">Isıtma</label><div class="sec" data-n="Isıtma" data-tek="1" data-c="Kombi|Merkezi|Yerden ısıtma|Soba"></div></div>
+  <div class="alan"><label class="a">Dairenin durumu</label><div class="sec" data-n="Dairenin durumu" data-tek="1" data-c="Yeni / yapılı|Bakımlı|Tadilat gerekli"></div></div>
+  <div class="alan"><label class="a">Şu an kim oturuyor</label><div class="sec" data-n="Kullanım" data-tek="1" data-c="Boş|Ev sahibi|Kiracı"></div></div>
  </div>
 
- <div class="kart"><h2><i>4</i>İÇ DURUM VE KULLANIM</h2>
-  <div class="alan"><label class="a">Son tadilat (yıl ve neler yapıldı)</label><textarea name="Son tadilat" placeholder="Örn. 2023: mutfak ve banyo yenilendi, PVC pencere"></textarea></div>
-  <div class="alan"><label class="a">Şu an</label><div class="sec" data-n="Kullanım" data-tek="1" data-c="Boş|Ev sahibi oturuyor|Kiracı var"></div></div>
-  <div class="alan"><div class="sec" data-n="Eşya" data-c="Eşyalı satılacak"></div></div>
-  <div class="iki"><div class="alan"><label class="a">Kiracı varsa aylık kira</label><input type="text" name="Aylık kira"></div><div class="alan"><label class="a">Kira sözleşmesi bitişi</label><input type="text" name="Kira bitişi"></div></div>
- </div>
-
- <div class="kart"><h2><i>5</i>TAPU VE HUKUKİ DURUM</h2>
-  <div class="alan"><label class="a">Tapu türü</label><div class="sec" data-n="Tapu türü" data-tek="1" data-c="Kat mülkiyeti|Kat irtifakı|Hisseli tapu|Bilmiyorum"></div></div>
-  <div class="alan"><label class="a">İskân</label><div class="sec" data-n="İskân" data-tek="1" data-c="Var|Yok|Bilmiyorum"></div></div>
-  <div class="alan"><label class="a">Tapuda kayıt</label><div class="sec" data-n="Tapuda kayıt" data-c="İpotek|Haciz|Şerh / beyan|Kayıt yok"></div></div>
-  <div class="alan"><label class="a">Krediye uygun mu</label><div class="sec" data-n="Krediye uygun" data-tek="1" data-c="Evet|Hayır|Bilmiyorum"></div></div>
-  <div class="iki"><div class="alan"><label class="a">Tapu sahibi sayısı</label><input type="text" inputmode="numeric" name="Tapu sahibi sayısı"></div><div class="alan"><label class="a">Hepsi satışa onaylı mı</label><input type="text" name="Hepsi onaylı mı"></div></div>
-  <p class="ip">Krediye uygun bir daire çok daha geniş bir alıcı kitlesine ulaşır; bu bilgiler fiyatı ve satış süresini doğrudan etkiler.</p>
- </div>
-
- <div class="kart"><h2><i>6</i>ULAŞIM VE ÇEVRE</h2>
-  <div class="alan"><label class="a">Yürüme mesafesinde</label><div class="sec" data-n="Yakınında" data-c="Metro|Marmaray|Tramvay|Metrobüs|Sahil|Okul|AVM / çarşı|Park"></div></div>
-  <div class="alan"><label class="a">Evin en sevdiğiniz özelliği</label><input type="text" name="En sevilen özellik"></div>
- </div>
-
- <div class="kart"><h2><i>7</i>BEKLENTİLERİNİZ</h2>
-  <div class="iki"><div class="alan"><label class="a">Aklınızdaki fiyat</label><input type="text" name="Beklenen fiyat"></div><div class="alan"><label class="a">Hedeflediğiniz satış süresi</label><input type="text" name="Hedef süre"></div></div>
+ <div class="kart"><h2><i>4</i>FİYAT</h2>
+  <div class="alan"><label class="a">Aklınızdaki satış fiyatı (TL)</label><input type="text" inputmode="numeric" data-para="1" name="Beklenen fiyat" placeholder="Örn. 12.500.000"></div>
   <div class="alan"><label class="a">Daha önce ilana çıktı mı?</label><div class="sec" data-n="Daha önce ilanda" data-tek="1" data-c="Hayır|Evet"></div></div>
-  <div class="alan"><label class="a">Çıktıysa ne kadar süre, hangi fiyattan</label><input type="text" name="Önceki ilan bilgisi"></div>
-  <div class="alan"><label class="a">Kabul eder misiniz</label><div class="sec" data-n="Kabul" data-c="Kredili alıcı|Takas|Taksit / vadeli"></div></div>
-  <p class="ip">Satış nedeninizi paylaşmak zorunda değilsiniz; taşınma tarihinizi bilmem doğru zamanlamayı planlamamı kolaylaştırır.</p>
-  <div class="alan"><label class="a">Eklemek istedikleriniz</label><textarea name="Not"></textarea></div>
+  <div class="alan" id="ilanFiyat" style="display:none"><label class="a">İlandaki fiyat (TL)</label><input type="text" inputmode="numeric" data-para="1" name="Önceki ilan fiyatı"></div>
+  <div class="alan"><label class="a">Ne zaman satmak istiyorsunuz?</label><div class="sec" data-n="Satış zamanı" data-tek="1" data-c="Hemen|3 ay içinde|Acelem yok"></div></div>
  </div>
 
- <div class="kutu"><b>Belge ve fotoğraflar:</b> Tapu, iskân, Enerji Kimlik Belgesi, DASK, aidat makbuzu, kat planı ve her odadan 8–10 fotoğrafı WhatsApp'tan <b>0 536 321 29 96</b> numarasına gönderebilirsiniz.</div>
+ <div class="kutu"><b>Fotoğraflar:</b> Her odadan birer fotoğrafı WhatsApp'tan <b>0 536 321 29 96</b> numarasına gönderebilirsiniz.</div>
  <button class="gonder" type="submit">Formu tamamla ve gönder</button>
  <p class="alt">Bilgileriniz yalnızca fiyat çalışması için kullanılır ve yalnızca Anıl Yalçın tarafından görülür.<br><a href="tel:+905363212996">0 536 321 29 96</a> · <a href="mailto:anil.yalcin@century21.com.tr">anil.yalcin@century21.com.tr</a></p>
 </form>
@@ -139,16 +117,22 @@ const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxRnxG4mVBmi2u8NhwaX
    if(tek)i.addEventListener('click',e=>{if(i.dataset.on==='1'){i.checked=false;i.dataset.on='';kaydet();}else{s.querySelectorAll('input').forEach(x=>x.dataset.on='');i.dataset.on='1';}});
   });
  });
+ // rakam alanları: yalnız rakam, fiyatlarda nokta ile binlik ayırma
+ function bicim(el){let d=el.value.replace(/\D/g,'');if(el.dataset.max)d=d.slice(0,+el.dataset.max);
+  if(el.dataset.para)d=d.replace(/^0+(?=\d)/,'').replace(/\B(?=(\d{3})+(?!\d))/g,'.');el.value=d;}
+ f.querySelectorAll('[data-sayi],[data-para]').forEach(el=>el.addEventListener('input',()=>bicim(el)));
+ function ilanGoster(){const e=f.querySelector('input[name="Daha önce ilanda"][value="Evet"]');document.getElementById('ilanFiyat').style.display=(e&&e.checked)?'block':'none';}
+ f.addEventListener('change',ilanGoster);f.addEventListener('click',()=>setTimeout(ilanGoster,0));
  // kişiye özel selam: ?ad=Ahmet
  try{const ad=new URLSearchParams(location.search).get('ad');if(ad){const t=ad.replace(/[<>]/g,'').slice(0,40);document.getElementById('selam').textContent='Merhaba '+t+', dairenizin doğru fiyatı için bilgi formu';}}catch(e){}
- const LS='c21_fiyat_formu';
+ const LS='c21_fiyat_formu_v2';
  let id='';
  try{const s=JSON.parse(localStorage.getItem(LS)||'{}');id=s.id||'';if(s.v)geriYukle(s.v);}catch(e){}
  if(!id){id=(Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8));}
  function topla(){const o={};new FormData(f).forEach((v,k)=>{if(o[k]!==undefined){o[k]=[].concat(o[k],v)}else o[k]=v;});
   f.querySelectorAll('input[type=checkbox],input[type=radio]').forEach(i=>{if(!(i.name in o))o[i.name]='';});return o;}
  function geriYukle(v){setTimeout(()=>{Object.keys(v).forEach(k=>{const val=[].concat(v[k]);
-  f.querySelectorAll('[name="'+CSS.escape(k)+'"]').forEach(el=>{if(el.type==='checkbox'||el.type==='radio'){el.checked=val.includes(el.value);if(el.checked)el.dataset.on='1';}else el.value=val[0]||'';});});},0);}
+  f.querySelectorAll('[name="'+CSS.escape(k)+'"]').forEach(el=>{if(el.type==='checkbox'||el.type==='radio'){el.checked=val.includes(el.value);if(el.checked)el.dataset.on='1';}else el.value=val[0]||'';});});ilanGoster();},0);}
  let zam=null, sonGonderilen='', bitti=false;
  function goster(t){dEl.textContent=t;dEl.classList.remove('gizli');clearTimeout(goster.t);goster.t=setTimeout(()=>dEl.classList.add('gizli'),1800);}
  function gonder(durum){
