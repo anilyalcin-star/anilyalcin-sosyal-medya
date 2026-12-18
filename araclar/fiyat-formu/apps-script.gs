@@ -4,7 +4,7 @@
  * Web formundaki her değişiklik birkaç saniye içinde "Cevaplar" sayfasına yazılır.
  * Her müşteri tek satırdır (Kayıt no ile güncellenir). Form tamamlanınca size e-posta gelir.
  */
-const TABLO_ID = '';   // cevapların yazılacağı Google E-Tablo'nun kimliği (adres çubuğundaki /d/ ile /edit arası)
+const TABLO_ID = '134eu_oI3ig8HUbB-Ec6jUke-78vG-iSd5cqrMagWar4';   // cevapların yazılacağı Google E-Tablo'nun kimliği (adres çubuğundaki /d/ ile /edit arası)
 const SAYFA = 'Cevaplar';
 
 function tablo() {
