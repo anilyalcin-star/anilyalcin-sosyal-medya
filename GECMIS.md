@@ -131,3 +131,10 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Instagram post https://www.instagram.com/p/DhCpQHfDttj/ + story; Facebook post 1486993944488331_122124834525542280 + story; TikTok https://tiktok.com/@anilyalcinnn/video/7720172061963980038 (Buffer, 8 sn sabit video).
 - Anıl: görsellerde semt sayma (Bostancı/Kadıköy/Maltepe yazma), "İstanbul'un her yerinde" (CLAUDE.md'ye eklendi).
 - Kartvizit: fotoğraf aynı boyutta yukarı alındı; tek başına QR (gorseller/kartvizit/kartvizit-qr.png/.svg).
+
+## 18 Aralık 2026
+- Günün haberleri gönderisi "Umut veren 4 güzel haber" (İstanbul ev değeri +%24,3 TCMB kasım; kredili satış +%4,1 TÜİK; konut kredisi faizi haftalık %41,10; kira tavanı %31,13). Gün batımı turuncu-mor, Syne + DM Sans, Pexels Ortaköy/Boğaz fotoğrafı (Pexels lisansı, atıfsız).
+- Instagram https://www.instagram.com/p/DhFbTC8jZem/ + story; Facebook 1486993944488331_122125226385542280 + story; TikTok https://tiktok.com/@anilyalcinnn/video/7720573908490931457 (Buffer, 8 sn sabit video).
+- Hazır ama paylaşılmadı: gorseller/2026-12-18/motive-post/story.jpg (zümrüt-limon, Anıl'ın kendi videosundan kare, "Bugün ilk adımı birlikte atalım").
+- Avşa Değirmenardı parsel 85 (TKGM: 6.480 m², tarla) drone videosu Sentinel-2 ile yapıldı, Anıl net bulmadı. Net sürüm için ArcGIS anahtarı (ibasemaps-api.arcgis.com, X-Esri-Authorization: Bearer) ortam ayarlarına eklenmeli; Anıl formu reddetti.
+- Fotoğraf kaynağı notu: Openverse ve Wikimedia API sık kota veriyor; images.pexels.com doğrudan çalışıyor (bilinen foto id'leriyle).
