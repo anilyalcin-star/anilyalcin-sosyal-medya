@@ -4,7 +4,12 @@
  * Web formundaki her değişiklik birkaç saniye içinde "Cevaplar" sayfasına yazılır.
  * Her müşteri tek satırdır (Kayıt no ile güncellenir). Form tamamlanınca size e-posta gelir.
  */
+const TABLO_ID = '';   // cevapların yazılacağı Google E-Tablo'nun kimliği (adres çubuğundaki /d/ ile /edit arası)
 const SAYFA = 'Cevaplar';
+
+function tablo() {
+  return TABLO_ID ? SpreadsheetApp.openById(TABLO_ID) : SpreadsheetApp.getActiveSpreadsheet();
+}
 const SABIT = ['Kayıt no', 'İlk kayıt', 'Son güncelleme', 'Durum'];
 
 function doPost(e) {
@@ -17,7 +22,7 @@ function doPost(e) {
     const alanlar = veri.alanlar || {};
     const durum = veri.durum === 'Tamamlandı' ? 'Tamamlandı' : 'Dolduruluyor';
 
-    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    const ss = tablo();
     const sh = ss.getSheetByName(SAYFA) || ss.insertSheet(SAYFA);
     if (sh.getLastRow() === 0) {
       sh.appendRow(SABIT);
@@ -70,7 +75,8 @@ function doPost(e) {
 }
 
 function doGet() {
-  return cevap({ ok: true, servis: 'fiyat-formu' });
+  const ss = tablo();
+  return cevap({ ok: true, servis: 'fiyat-formu', tablo: ss ? ss.getName() : 'yok' });
 }
 
 function cevap(o) {
