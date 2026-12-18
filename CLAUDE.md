@@ -118,6 +118,13 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - https://claude.ai/artifact/Wo7cgG794FfTiG8TJBd75y : Ara, WhatsApp, Rehbere kaydet (kart/anil-yalcin.vcf, jsDelivr üzerinden), iletişim, ofis adresi + harita, yorum butonu, sosyal medya, %20 rozeti, iki QR (kart linki + vCard). QR'lar statik SVG (python qrcode).
 - Ofis: Bağdat Cad. No:301B/14 Kadıköy, İstanbul (harita linki, vCard ADR). Yorum butonu: https://www.century21.com.tr/danismanlar/anil-yalcin-4686 . Anıl paylaşımı "linke sahip herkes" yapmalı.
 
+## Satıcı fiyat çalışması formu (Anıl 18 Aralık)
+- Canlı web formu: https://anilyalcin-star.github.io/anilyalcin-sosyal-medya/fiyat-formu/ (kişiye özel: ?ad=Ahmet). Kaynak docs/fiyat-formu/ (main) ve gh-pages dalı fiyat-formu/ (yayın; güncellerken ikisini de değiştir).
+- Müşteri yazdıkça 1-2 sn'de otomatik kayıt → Anıl'ın Google E-Tablosu "Cevaplar" sayfası (her müşteri bir satır, Kayıt no ile güncellenir); "Formu tamamla" denince Durum=Tamamlandı ve Anıl'a e-posta.
+- Arka uç: Google Apps Script web uygulaması (Anıl'ın hesabında, kod araclar/fiyat-formu/apps-script.gs), URL index.html içinde SCRIPT_URL. Kod değişirse Anıl "Dağıt > Dağıtımları yönet > Düzenle > Yeni sürüm" yapmalı (URL aynı kalır).
+- PDF sürümleri: belgeler/fiyat-calismasi-bilgi-formu.pdf (yazdırmalık) ve -doldurulabilir.pdf (94 alan).
+- Bilgiler gelince: m² hesaplayıcı mahalle ortalaması + özellik etkileri, emlakjet/hepsiemlak emsal ilanları (sahibinden otomatik çekilmez; Anıl'ın ilettiği ilanlar eklenir), TCMB ekspertiz karşılaştırması → alt-üst aralık + önerilen ilan fiyatlı markalı rapor. İlan fiyatı ≠ satış fiyatı notu yazılır.
+
 ## Meta reklamı (Anıl 16 Aralık)
 - Anıl ödeyecek, kampanyayı Claude kuracak/yönetecek. Bütçe: günde 300 TL, 7 gün (toplam 2.100 TL). Hedef: SATICILAR (evini satmak isteyenler). Bölge: İstanbul geneli. Amaç: Aramalar ("Şimdi Ara", 0 536 321 29 96).
 - Metin: "Evinizi doğru fiyata satmak için hemen arayın, ilk değerleme bizden." Görsel: gorseller/reklam/reklam-satici-post.jpg ve -story.jpg (salon fotoğrafı CC0, rawpixel; atıf gerekmez — Anıl atıf yazısını istemedi).
