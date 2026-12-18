@@ -138,3 +138,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Hazır ama paylaşılmadı: gorseller/2026-12-18/motive-post/story.jpg (zümrüt-limon, Anıl'ın kendi videosundan kare, "Bugün ilk adımı birlikte atalım").
 - Avşa Değirmenardı parsel 85 (TKGM: 6.480 m², tarla) drone videosu Sentinel-2 ile yapıldı, Anıl net bulmadı. Net sürüm için ArcGIS anahtarı (ibasemaps-api.arcgis.com, X-Esri-Authorization: Bearer) ortam ayarlarına eklenmeli; Anıl formu reddetti.
 - Fotoğraf kaynağı notu: Openverse ve Wikimedia API sık kota veriyor; images.pexels.com doğrudan çalışıyor (bilinen foto id'leriyle).
+- Meta reklam 17-18 Aralık: 486,33 TL, 4.475 gösterim, 4 arama (A 3, C 1), arama başı ~122 TL. Anıl: 4 aramanın hepsi satıcı adayı. Öğrenme dönemi bitene kadar değişiklik yok; hafta sonu bütçe dağılımı yeniden değerlendirilecek.
