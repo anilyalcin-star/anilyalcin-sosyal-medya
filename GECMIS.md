@@ -140,3 +140,7 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Fotoğraf kaynağı notu: Openverse ve Wikimedia API sık kota veriyor; images.pexels.com doğrudan çalışıyor (bilinen foto id'leriyle).
 - Meta reklam 17-18 Aralık: 486,33 TL, 4.475 gösterim, 4 arama (A 3, C 1), arama başı ~122 TL. Anıl: 4 aramanın hepsi satıcı adayı. Öğrenme dönemi bitene kadar değişiklik yok; hafta sonu bütçe dağılımı yeniden değerlendirilecek.
 - Satıcı fiyat çalışması: PDF form (yazdırmalık + doldurulabilir) ve canlı web formu (GitHub Pages fiyat-formu/, Google Apps Script → Anıl'ın "Taşınmaz Bilgi Formu" tablosu, "Cevaplar" sekmesi). İlk tablo Drive'dan silinince yeniden kuruldu; dağıtımda "Erişimi olanlar: Herkes" şart ("Google hesabı olan herkes" giriş istiyor). Form artık yalnız gerçek kayıtta "Kaydedildi ✓" gösteriyor. Anıl 18 Aralık'ta tabloda deneme satırlarını gördü, çalışıyor.
+
+## 19 Aralık 2026
+- Meta reklam 17-19 Aralık (19'u yarım gün): 615,07 TL, 5.769 gösterim, 6 arama (A 5, C 1), arama başı ~103 TL. Anıl: 6 aramanın hepsi satıcı adayı. Kampanya 24 Aralık'a kadar değiştirilmeden sürecek; bitince toplu değerlendirme ve sonraki kampanya planı.
+- Fiyat formu: cevap paneli (gizli anahtarlı, Sil düğmesi, 8.000.000₺ biçimi) kuruldu; Apps Script birkaç kez silinip yeniden kuruldu, son hali AKfycbzkVw... (tek proje). Test kayıtları silindi.
