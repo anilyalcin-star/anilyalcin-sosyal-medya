@@ -75,11 +75,11 @@ textarea{min-height:76px;resize:vertical}
 
  <div class="kart"><h2><i>2</i>DAİRE</h2>
   <div class="iki"><div class="alan"><label class="a">Net m²</label><input type="text" inputmode="numeric" data-sayi="1" name="Net m²" placeholder="Örn. 95"></div>
-  <div class="alan"><label class="a">Bina yapım yılı</label><input type="text" inputmode="numeric" data-sayi="1" data-max="4" name="Yapım yılı" placeholder="Örn. 2005"></div></div>
+  <div class="alan"><label class="a">Bulunduğu kat</label><input type="text" inputmode="numeric" data-sayi="1" data-max="2" name="Bulunduğu kat" placeholder="Giriş için 0"></div></div>
+  <div class="alan"><label class="a">Bina yaşı</label><div class="sec" data-n="Bina yaşı" data-tek="1" data-c="0|1|2|3|4|5|6-10|11-15|16-20|21-25|26-30|31 ve üzeri"></div></div>
   <div class="alan"><label class="a">Oda sayısı</label><div class="sec" data-n="Oda" data-tek="1" data-c="1+1|2+1|3+1|4+1|5+1 ve üzeri"></div></div>
   <div class="alan"><label class="a">Banyo sayısı</label><div class="sec" data-n="Banyo" data-tek="1" data-c="1|2|3 ve üzeri"></div></div>
-  <div class="iki"><div class="alan"><label class="a">Bulunduğu kat</label><input type="text" inputmode="numeric" data-sayi="1" data-max="2" name="Bulunduğu kat" placeholder="Giriş için 0"></div>
-  <div class="alan"><label class="a">Bina kaç katlı</label><input type="text" inputmode="numeric" data-sayi="1" data-max="2" name="Bina kat sayısı"></div></div>
+  <div class="alan"><label class="a">Balkon</label><div class="sec" data-n="Balkon" data-tek="1" data-c="Var|Yok"></div></div>
   <div class="alan"><label class="a">Cephe</label><div class="sec" data-n="Cephe" data-c="Kuzey|Güney|Doğu|Batı"></div></div>
   <div class="alan"><label class="a">Manzara</label><div class="sec" data-n="Manzara" data-tek="1" data-c="Deniz|Boğaz|Yok"></div></div>
  </div>
@@ -125,7 +125,7 @@ const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzkVwTai5QYYeIW5PH3k
  f.addEventListener('change',ilanGoster);f.addEventListener('click',()=>setTimeout(ilanGoster,0));
  // kişiye özel selam: ?ad=Ahmet
  try{const ad=new URLSearchParams(location.search).get('ad');if(ad){const t=ad.replace(/[<>]/g,'').slice(0,40);document.getElementById('selam').textContent='Merhaba '+t+', dairenizin doğru fiyatı için bilgi formu';}}catch(e){}
- const LS='c21_fiyat_formu_v2';
+ const LS='c21_fiyat_formu_v3';
  let id='';
  try{const s=JSON.parse(localStorage.getItem(LS)||'{}');id=s.id||'';if(s.v)geriYukle(s.v);}catch(e){}
  if(!id){id=(Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8));}
