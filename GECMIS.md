@@ -144,3 +144,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 ## 19 Aralık 2026
 - Meta reklam 17-19 Aralık (19'u yarım gün): 615,07 TL, 5.769 gösterim, 6 arama (A 5, C 1), arama başı ~103 TL. Anıl: 6 aramanın hepsi satıcı adayı. Kampanya 24 Aralık'a kadar değiştirilmeden sürecek; bitince toplu değerlendirme ve sonraki kampanya planı.
 - Fiyat formu: cevap paneli (gizli anahtarlı, Sil düğmesi, 8.000.000₺ biçimi) kuruldu; Apps Script birkaç kez silinip yeniden kuruldu, son hali AKfycbzkVw... (tek proje). Test kayıtları silindi.
+- 19 Aralık içerik: "Ev sahibi olmanın aylık hesabı" (120 ay, %2,89: 1M TL 29.879 TL, 2M TL 59.757 TL; emlakhaberajansi 19 Ara + emlakmanset 12 Ara + hesap). Mercan-pembe, Fraunces + Outfit, Pexels salon fotoğrafı (1643383). Instagram https://www.instagram.com/p/DhIChvIkX9c/ + story; Facebook 1486993944488331_122125493271542280 + story; TikTok https://tiktok.com/@anilyalcinnn/video/7720949497995463944.
