@@ -229,6 +229,11 @@ footer a{color:#e3d8bd;text-decoration:none}
 footer p{margin:0 0 6px}
 .legal{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-top:18px;font-size:12.5px}
 
+.soz{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.soz div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.soz b{font:400 34px/1 "DM Serif Display",serif;color:var(--gold)}
+.soz h3{font-size:22px;margin:12px 0 8px}
+.soz p{margin:0;color:var(--mut);font-size:15px}
 .mbar{display:none}
 
 @media (max-width:1020px){
@@ -237,7 +242,7 @@ footer p{margin:0 0 6px}
   .lead-box{max-width:560px}
   .listing,.calc,.ab,.map,.more-in{grid-template-columns:1fr}
   .ph{position:static;max-width:380px}
-  .grid3,.mkt,.c-grid{grid-template-columns:1fr 1fr}
+  .grid3,.mkt,.c-grid,.soz{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
   .stats .in{grid-template-columns:1fr 1fr}
   .stats div:nth-child(3){border-left:0}
@@ -255,7 +260,7 @@ footer p{margin:0 0 6px}
   .gal{height:280px;grid-template-columns:1fr;grid-template-rows:1fr}
   .gal button:not(:first-child){display:none}
   .gal button:first-child::after{content:"16 fotoğraf";position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.7);color:#fff;font-weight:700;font-size:13px;padding:6px 11px;border-radius:999px}
-  .grid3,.mkt,.c-grid,.vm,.steps,.ft{grid-template-columns:1fr}
+  .grid3,.mkt,.c-grid,.vm,.steps,.ft,.soz{grid-template-columns:1fr}
   .ld{padding:20px}
   .save{flex-direction:column;align-items:flex-start}
   .save .btn{width:100%}
@@ -280,6 +285,7 @@ footer p{margin:0 0 6px}
       <a href="#portfoy">Satılık</a>
       <a href="#kredi">Kredi hesapla</a>
       <a href="#hakkimda">Hakkımda</a>
+      <a href="basarilar/">Başarılarım</a>
       <a href="#iletisim">İletişim</a>
     </nav>
     <div class="hd-act">
@@ -295,13 +301,13 @@ footer p{margin:0 0 6px}
     <div>
       <div class="me"><img src="img/anil.jpg" alt="Anıl Yalçın"><div><b>Anıl Yalçın</b><span>Gayrimenkul Danışmanı · Century 21 Nokta</span></div></div>
       <h1>Evinizin <em>bugünkü değerini</em> öğrenin, doğru fiyata satalım.</h1>
-      <p class="sub">İstanbul'un her yerinde satış, alım ve kiralama. Bilgilerinizi bırakın, en kısa sürede size dönüş yapayım.</p>
+      <p class="sub">Fiyatı tahminle değil, emsal satışlar ve bölge verisiyle belirliyorum. Size söz verdiğim her adımı yazılı ve şeffaf şekilde paylaşıyorum.</p>
       <ul class="ticks">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Ücretsiz değerleme</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Emsal ilanlarla fiyat çalışması</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Tapu gününe kadar takip</li>
       </ul>
-      <span class="award-chip">★ Century 21 Türkiye-KKTC · Günün Ciro Şampiyonu · 7 Aralık 2026</span>
+      <a class="award-chip" href="basarilar/" style="text-decoration:none">★ Century 21 Türkiye-KKTC · Günün Ciro Şampiyonu · 7 Aralık 2026 →</a>
     </div>
 
     <div class="lead-box" id="talep">
@@ -351,7 +357,23 @@ footer p{margin:0 0 6px}
   <div><b>İstanbul</b><span>Şehrin her yerinde hizmet</span></div>
 </div></div>
 
-<section id="portfoy">
+<section id="sozler">
+  <div class="in">
+    <p class="eyebrow">Size verdiğim sözler</p>
+    <h2>Güven, söylenenle değil<br>yapılanla kazanılır.</h2>
+    <p class="lead">Ev satan ve alan insanlar danışmanlarını en çok iki şeye bakarak seçiyor: itibar ve dürüstlük. Ben de çalışmamı bu iki temele kurdum.</p>
+    <div class="soz">
+      <div><b>01</b><h3>Fiyatı verilerle belirlerim</h3><p>Önerdiğim fiyatın hangi emsallere ve hangi verilere dayandığını size tek tek gösteririm. Sizi mutlu edecek rakamı değil, evinizi satacak rakamı söylerim.</p></div>
+      <div><b>02</b><h3>Bilmediğimi araştırır, size dönerim</h3><p>Bildiğimi açıkça söylerim; bilmediğim bir konuda tahmin yürütmem, araştırıp doğru bilgiyle geri dönerim.</p></div>
+      <div><b>03</b><h3>Hizmet bedelim baştan nettir</h3><p>Ücretim ve tüm koşullar yazılı yetki sözleşmesinde açıkça yer alır. Sürpriz masraf yoktur.</p></div>
+      <div><b>04</b><h3>Sizi her adımdan haberdar ederim</h3><p>Kaç kişinin ilgilendiği, kimlerin evi gördüğü ve hangi geri bildirimin geldiği; hepsini düzenli olarak sizinle paylaşırım.</p></div>
+      <div><b>05</b><h3>Evinizi en iyi haliyle tanıtırım</h3><p>Fotoğraf, video, ilan portalları, sosyal medya ve hedefli reklamla evinizi doğru alıcıya ulaştırırım.</p></div>
+      <div><b>06</b><h3>Tapu gününe kadar yanınızdayım</h3><p>Araştırma, evrak takibi ve tüm önemli detayları ben üstlenirim; siz yalnızca kararlarınıza odaklanırsınız.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="portfoy">
   <div class="in">
     <p class="eyebrow">Satılık portföy</p>
     <h2>Güncel ilanım</h2>
@@ -411,7 +433,7 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
-<section class="alt" id="hizmetler">
+<section id="hizmetler">
   <div class="in">
     <p class="eyebrow">Size nasıl yardımcı olabilirim?</p>
     <h2>Satarken, alırken, kiralarken yanınızdayım.</h2>
@@ -429,7 +451,7 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
-<section id="kredi">
+<section class="alt" id="kredi">
   <div class="in">
     <p class="eyebrow">Konut kredisi hesaplama</p>
     <h2>Aylık taksitinizi hesaplayın.</h2>
@@ -452,7 +474,7 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
-<section class="alt">
+<section>
   <div class="in">
     <p class="eyebrow">İstanbul konut piyasası</p>
     <h2>Rakamlarla İstanbul.</h2>
@@ -465,7 +487,7 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
-<section id="sss">
+<section class="alt" id="sss">
   <div class="in">
     <p class="eyebrow">Sık sorulan sorular</p>
     <h2>Merak edilenler.</h2>
@@ -480,7 +502,7 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
-<section class="alt" id="hakkimda">
+<section id="hakkimda">
   <div class="in ab">
     <div class="ph">
       <img src="img/anil.jpg" alt="Anıl Yalçın" loading="lazy">
@@ -496,22 +518,13 @@ footer p{margin:0 0 6px}
         <div><p class="eyebrow">Vizyonum</p><p>Gayrimenkul danışmanlığını yalnızca alım-satım süreci olarak değil, müşterinin hayatına değer katan uzun soluklu bir güven ilişkisi olarak konumlandırmak; sektörde şeffaflık, dürüstlük ve profesyonellik standartlarını yükselten, referans gösterilen bir danışmanlık anlayışı oluşturmaktır.</p></div>
         <div><p class="eyebrow">Misyonum</p><p>Müşterilerimin zamanını en değerli kaynak olarak görüyorum. Bu nedenle gayrimenkul sürecindeki araştırma, evrak takibi ve tüm önemli detayları eksiksiz şekilde ben üstleniyorum. Çalışkanlığım ve dürüstlüğümle, iş yükünden kaçınmadan her müşterime güvenilir ve sonuç odaklı bir hizmet sunmayı misyon edindim.</p></div>
       </div>
-      <div class="ev">
-        <p class="eyebrow">Eğitim ve etkinlikler</p>
-        <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Century 21 CREATE Başlangıç Eğitimi, Ağustos 2026</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Century 21 Golden Day, Ağustos 2026</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Century 21 Golden Day, 2026 3. çeyrek</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Mesleki Yeterlilik Belgesi sahibi</li>
-        </ul>
-      </div>
       <p class="sign">Anıl Yalçın<small>Gayrimenkul Danışmanı · Century 21 Nokta Gayrimenkul</small></p>
-      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px"><a class="btn b-dark" href="https://www.century21.com.tr/danismanlar/anil-yalcin-4686" target="_blank" rel="noopener">Müşteri yorumlarını gör</a><a class="btn b-out" href="https://www.century21.com.tr/danismanlar/anil-yalcin-4686" target="_blank" rel="noopener">Yorum yaz</a></div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px"><a class="btn b-gold" href="basarilar/">Başarılarımı gör</a><a class="btn b-dark" href="https://www.century21.com.tr/danismanlar/anil-yalcin-4686" target="_blank" rel="noopener">Müşteri yorumlarını gör</a><a class="btn b-out" href="https://www.century21.com.tr/danismanlar/anil-yalcin-4686" target="_blank" rel="noopener">Yorum yaz</a></div>
     </div>
   </div>
 </section>
 
-<section id="iletisim">
+<section class="alt" id="iletisim">
   <div class="in">
     <p class="eyebrow">İletişim</p>
     <h2>Bir mesaj uzağınızdayım.</h2>
