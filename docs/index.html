@@ -101,12 +101,8 @@ nav a:hover{opacity:1;color:var(--gold)}
 .stats span{display:block;font-size:13.5px;color:#cfc8b8;margin-top:5px}
 
 .listing{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;margin-top:40px;align-items:start}
-.gal{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:8px;height:440px;border-radius:var(--r);overflow:hidden}
-.gal button{border:0;padding:0;margin:0;cursor:zoom-in;position:relative;overflow:hidden;background:#ddd}
-.gal button:first-child{grid-row:1/3}
-.gal img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-.gal button:hover img{transform:scale(1.04)}
-.gal .cnt{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.7);color:#fff;font-weight:700;font-size:13px;padding:6px 11px;border-radius:999px}
+.cover{position:relative;margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:#ddd}
+.cover img{width:100%;height:auto}
 .badge{position:absolute;left:12px;top:12px;background:var(--ink);color:#fff;font-weight:800;font-size:12px;letter-spacing:.1em;padding:7px 11px;border-radius:999px}
 .ld{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
 .ld .loc{display:flex;gap:6px;align-items:center;color:var(--mut);font-size:14px}
@@ -135,14 +131,14 @@ details[open] summary::after{content:"–"}
 .ftab td{padding:8px 0;border-bottom:1px solid var(--line)}
 .ftab td:last-child{text-align:right;font-weight:600}
 
-.lb{position:fixed;inset:0;z-index:100;background:rgba(10,10,10,.94);display:none;align-items:center;justify-content:center}
-.lb.on{display:flex}
-.lb img{max-width:92vw;max-height:84vh;border-radius:8px}
-.lb button{position:absolute;border:0;background:rgba(255,255,255,.14);color:#fff;width:52px;height:52px;border-radius:50%;font-size:26px;cursor:pointer}
-.lb .x{top:18px;right:18px}.lb .p{left:14px}.lb .n{right:14px}
-.lb .c{position:absolute;bottom:18px;color:#ddd;font-size:14px}
 
 .alt{background:var(--cream)}
+.ph-h{font-size:28px;margin:48px 0 16px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.ph-h span{font:500 14px Inter;color:var(--mut)}
+.photos{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.photos figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.photos img{width:100%;height:auto;aspect-ratio:4/3}
+.photos figcaption{padding:9px 12px;font-size:13.5px;font-weight:600;color:var(--ink2)}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column}
 .card h3{font-size:24px;margin:16px 0 8px}
@@ -242,7 +238,7 @@ footer p{margin:0 0 6px}
   .lead-box{max-width:560px}
   .listing,.calc,.ab,.map,.more-in{grid-template-columns:1fr}
   .ph{position:static;max-width:380px}
-  .grid3,.mkt,.c-grid,.soz{grid-template-columns:1fr 1fr}
+  .grid3,.mkt,.c-grid,.soz,.photos{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
   .stats .in{grid-template-columns:1fr 1fr}
   .stats div:nth-child(3){border-left:0}
@@ -257,10 +253,8 @@ footer p{margin:0 0 6px}
   .ticks{font-size:14px}
   .lf{padding:18px 16px 20px}
   .tabs button{font-size:13px;padding:13px 4px}
-  .gal{height:280px;grid-template-columns:1fr;grid-template-rows:1fr}
-  .gal button:not(:first-child){display:none}
-  .gal button:first-child::after{content:"16 fotoğraf";position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.7);color:#fff;font-weight:700;font-size:13px;padding:6px 11px;border-radius:999px}
   .grid3,.mkt,.c-grid,.vm,.steps,.ft,.soz{grid-template-columns:1fr}
+  .photos{grid-template-columns:1fr;gap:12px}
   .ld{padding:20px}
   .save{flex-direction:column;align-items:flex-start}
   .save .btn{width:100%}
@@ -281,7 +275,7 @@ footer p{margin:0 0 6px}
   <div class="in hd">
     <a class="brand" href="#"><img src="img/c21-beyaz.svg" alt="Century 21"><span>NOKTA<br>GAYRİMENKUL</span></a>
     <nav>
-      <a href="#talep">Evimi satmak istiyorum</a>
+      <a href="#talep">Evimi sat</a>
       <a href="#portfoy">Satılık</a>
       <a href="#kredi">Kredi hesapla</a>
       <a href="#hakkimda">Hakkımda</a>
@@ -379,11 +373,7 @@ footer p{margin:0 0 6px}
     <h2>Güncel ilanım</h2>
     <div class="listing">
       <div>
-        <div class="gal" id="gal">
-          <button type="button" data-i="0" aria-label="Fotoğrafları aç"><img src="img/ilan/01.jpg" alt="Salon"><span class="badge">SATILIK</span></button>
-          <button type="button" data-i="1" aria-label="Fotoğrafları aç"><img src="img/ilan/02.jpg" alt="Salon" loading="lazy"></button>
-          <button type="button" data-i="3" aria-label="Fotoğrafları aç"><img src="img/ilan/04.jpg" alt="Balkon" loading="lazy"><span class="cnt">16 fotoğraf</span></button>
-        </div>
+        <figure class="cover"><img src="img/ilan/01.jpg" alt="Salon" width="1000" height="750"><span class="badge">SATILIK</span></figure>
         <details class="more">
           <summary>İlan açıklaması ve tüm özellikler</summary>
           <div class="more-in">
@@ -429,6 +419,25 @@ footer p{margin:0 0 6px}
         </div>
         <small>Mülk sahibi içeride oturuyor, kısa sürede teslim edilebilir. TS 11816 gereği gösterimler "Yer Gösterme Formu" imzalanarak yapılır. <a href="https://www.century21.com.tr/istanbul-anadolu-maltepe-altintepe-satilik/daire/37825" target="_blank" rel="noopener">İlanı Century 21'de görün</a>.</small>
       </div>
+    </div>
+    <h3 class="ph-h">Tüm fotoğraflar <span>16 fotoğraf · orijinal 4:3 oranında, kırpılmadan ve esnetilmeden</span></h3>
+    <div class="photos">
+      <figure><img src="img/ilan/01.jpg" alt="Salon" width="1000" height="750" loading="lazy"><figcaption>Salon</figcaption></figure>
+      <figure><img src="img/ilan/02.jpg" alt="Salon" width="1000" height="750" loading="lazy"><figcaption>Salon</figcaption></figure>
+      <figure><img src="img/ilan/03.jpg" alt="Mutfak" width="1000" height="750" loading="lazy"><figcaption>Mutfak</figcaption></figure>
+      <figure><img src="img/ilan/04.jpg" alt="Balkon" width="1000" height="750" loading="lazy"><figcaption>Balkon</figcaption></figure>
+      <figure><img src="img/ilan/05.jpg" alt="Balkon ve manzara" width="1000" height="750" loading="lazy"><figcaption>Balkon ve manzara</figcaption></figure>
+      <figure><img src="img/ilan/06.jpg" alt="Yatak odası" width="1000" height="750" loading="lazy"><figcaption>Yatak odası</figcaption></figure>
+      <figure><img src="img/ilan/07.jpg" alt="Yatak odası" width="1000" height="750" loading="lazy"><figcaption>Yatak odası</figcaption></figure>
+      <figure><img src="img/ilan/08.jpg" alt="Oda" width="1000" height="750" loading="lazy"><figcaption>Oda</figcaption></figure>
+      <figure><img src="img/ilan/09.jpg" alt="Oda" width="1000" height="750" loading="lazy"><figcaption>Oda</figcaption></figure>
+      <figure><img src="img/ilan/10.jpg" alt="Oda" width="1000" height="750" loading="lazy"><figcaption>Oda</figcaption></figure>
+      <figure><img src="img/ilan/11.jpg" alt="Banyo" width="1000" height="750" loading="lazy"><figcaption>Banyo</figcaption></figure>
+      <figure><img src="img/ilan/12.jpg" alt="Banyo" width="1000" height="750" loading="lazy"><figcaption>Banyo</figcaption></figure>
+      <figure><img src="img/ilan/13.jpg" alt="Giriş" width="1000" height="750" loading="lazy"><figcaption>Giriş</figcaption></figure>
+      <figure><img src="img/ilan/14.jpg" alt="Giriş" width="1000" height="750" loading="lazy"><figcaption>Giriş</figcaption></figure>
+      <figure><img src="img/ilan/15.jpg" alt="Koridor" width="1000" height="750" loading="lazy"><figcaption>Koridor</figcaption></figure>
+      <figure><img src="img/ilan/16.jpg" alt="Oda" width="1000" height="750" loading="lazy"><figcaption>Oda</figcaption></figure>
     </div>
   </div>
 </section>
@@ -574,13 +583,6 @@ footer p{margin:0 0 6px}
   <a class="btn b-gold" href="#talep" data-tab="sat">Değerleme</a>
 </div>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Fotoğraflar">
-  <img id="lb-img" alt="">
-  <button type="button" class="x" aria-label="Kapat">×</button>
-  <button type="button" class="p" aria-label="Önceki">‹</button>
-  <button type="button" class="n" aria-label="Sonraki">›</button>
-  <div class="c" id="lb-c"></div>
-</div>
 
 <script>
 (function(){
@@ -621,15 +623,6 @@ footer p{margin:0 0 6px}
  [kt,kv,kf].forEach(el=>el.addEventListener('input',hesap));hesap();
  document.querySelectorAll('[data-kredi]').forEach(a=>a.addEventListener('click',()=>{kt.value=nf(+a.dataset.kredi*0.5);hesap();}));
 
- const N=16,lb=document.getElementById('lb'),li=document.getElementById('lb-img'),lc=document.getElementById('lb-c');let i=0;
- const src=k=>'img/ilan/'+String(k+1).padStart(2,'0')+'.jpg';
- function goster(k){i=(k+N)%N;li.src=src(i);lc.textContent=(i+1)+' / '+N;}
- document.querySelectorAll('#gal button').forEach(b=>b.addEventListener('click',()=>{goster(+b.dataset.i);lb.classList.add('on');}));
- lb.querySelector('.x').onclick=()=>lb.classList.remove('on');
- lb.querySelector('.p').onclick=()=>goster(i-1);lb.querySelector('.n').onclick=()=>goster(i+1);
- lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('on');});
- document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')goster(i-1);if(e.key==='ArrowRight')goster(i+1);});
- let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)goster(i+(d<0?1:-1));});
 })();
 </script>
 </body>
