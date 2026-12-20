@@ -286,13 +286,26 @@ footer p{margin:0 0 6px}
 .alarm form{display:grid;grid-template-columns:1fr 1fr 1.6fr auto;gap:8px}
 .alarm input{height:48px}
 .alarm .err{grid-column:1/-1;margin:0}
+.yon{background:var(--ink);color:#fff}
+.yon-in{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.yon h2{color:#fff}.yon h2 em{font-style:normal;color:var(--gold)}
+.yon .eyebrow{color:var(--gold)}.yon .lead{color:#d6cfbf}
+.yon-k{background:rgba(255,255,255,.05);border:1px solid rgba(190,175,135,.35);border-radius:var(--r);padding:26px}
+.yon-k ol{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:16px;counter-reset:y}
+.yon-k li{display:grid;grid-template-columns:40px 1fr;gap:2px 12px;counter-increment:y}
+.yon-k li::before{content:counter(y);grid-row:1/3;width:36px;height:36px;border-radius:50%;background:var(--gold);color:var(--ink);font-weight:800;display:grid;place-items:center}
+.yon-k b{font-size:16px}.yon-k span{color:#cfc8b8;font-size:14.5px}
+.yon-k .btn{width:100%}
+.yon-k small{display:block;color:#a9a294;font-size:12.5px;line-height:1.5;margin-top:12px}
+.st-link{display:block;padding:24px 18px;border-left:1px solid rgba(255,255,255,.1);text-decoration:none;color:inherit;transition:background .3s}
+.st-link:hover{background:rgba(190,175,135,.1)}
 .mbar{display:none}
 
 @media (max-width:1020px){
   nav{display:none}
   .hero .in{grid-template-columns:1fr;gap:36px}
   .lead-box{max-width:560px}
-  .listing,.kres,.ab,.map,.more-in,.gd{grid-template-columns:1fr}
+  .listing,.kres,.ab,.map,.more-in,.gd,.yon-in{grid-template-columns:1fr}
   .kq{grid-template-columns:1fr 1fr}
   .alarm{grid-template-columns:1fr}
   .alarm form{grid-template-columns:1fr 1fr}
@@ -304,6 +317,7 @@ footer p{margin:0 0 6px}
   .stats .in{grid-template-columns:1fr 1fr}
   .stats div:nth-child(3){border-left:0}
   .stats div{border-top:1px solid rgba(255,255,255,.08)}
+  .st-link{border-left:0;border-top:1px solid rgba(255,255,255,.08)}
   .ft{grid-template-columns:1fr 1fr}
 }
 @media (max-width:680px){
@@ -371,7 +385,7 @@ footer p{margin:0 0 6px}
     <div>
       <div class="me"><img src="img/anil.jpg" alt="Anıl Yalçın"><div><b>Anıl Yalçın</b><span>Gayrimenkul Danışmanı · Century 21 Nokta</span></div></div>
       <h1>Eviniz <em>en doğru fiyatı</em> hak ediyor.</h1>
-      <p class="sub">Fiyatı tahminle değil, emsal satışlar ve bölge verisiyle belirliyorum. Size söz verdiğim her adımı yazılı ve şeffaf şekilde paylaşıyorum.</p>
+      <p class="sub">Fiyatı tahminle değil, emsal satışlar ve bölge verisiyle belirliyorum. Sürecin her adımını size yazılı ve şeffaf şekilde bildiriyorum.</p>
       <ul class="ticks">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Ücretsiz değerleme</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Emsal ilanlarla fiyat çalışması</li>
@@ -392,7 +406,7 @@ footer p{margin:0 0 6px}
         <h3 class="only t-kira">Evinizi güvenle kiraya verelim</h3>
         <p class="only t-sat">Ücretsiz fiyat çalışması için evinizin bilgilerini bırakın.</p>
         <p class="only t-al">Bütçenizi ve aradığınız bölgeyi yazın, uygun evleri size ileteyim.</p>
-        <p class="only t-kira">Bilgileri bırakın, kira bedelini ve süreci birlikte planlayalım.</p>
+        <p class="only t-kira">Evinizin bilgilerini bırakın; kira bedelini ve süreci birlikte planlayalım.</p>
         <div class="two">
           <div><label for="f-ad">Ad soyad</label><input id="f-ad" name="Ad soyad" autocomplete="name"></div>
           <div><label for="f-tel">Telefon</label><input id="f-tel" name="Telefon" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx"></div>
@@ -411,7 +425,7 @@ footer p{margin:0 0 6px}
           <div class="only t-al"><label for="f-kredi">Kredi kullanacak mısınız?</label><select id="f-kredi" name="Kredi"><option value="">Seçin</option><option>Evet</option><option>Hayır</option><option>Henüz bilmiyorum</option></select></div>
           <div><label for="f-zam">Ne zaman?</label><select id="f-zam" name="Zaman"><option value="">Seçin</option><option>Hemen</option><option>1 ay içinde</option><option>3 ay içinde</option><option>Acelem yok</option></select></div>
         </div>
-        <label class="kvkk"><input type="checkbox" id="f-kvkk"><span><a href="https://www.century21.com.tr/kisisel-verilerin-korunmasi-kanunu" target="_blank" rel="noopener">Aydınlatma metnini</a> okudum; benimle telefon ve WhatsApp üzerinden iletişime geçilmesini kabul ediyorum.</span></label>
+        <label class="kvkk"><input type="checkbox" id="f-kvkk"><span><a href="https://www.century21.com.tr/kisisel-verilerin-korunmasi-kanunu" target="_blank" rel="noopener">Aydınlatma metnini</a> okudum; Anıl Yalçın'ın benimle telefon ve WhatsApp üzerinden iletişime geçmesini kabul ediyorum.</span></label>
         <p class="err" id="f-err"></p>
         <button class="btn b-gold only t-sat" type="submit">Evimin değerini öğren</button><button class="btn b-gold only t-al" type="submit">Bana uygun evleri gönder</button><button class="btn b-gold only t-kira" type="submit">Kira bedelimi öğren</button>
       </form>
@@ -421,10 +435,10 @@ footer p{margin:0 0 6px}
 </section>
 
 <div class="stats"><div class="in">
-  <div><b>Century 21</b><span>Dünya çapında gayrimenkul markası</span></div>
-  <div><b>1.</b><span>Günün Ciro Şampiyonu, 7 Aralık 2026</span></div>
-  <div><b>%20</b><span>Satılık portföylerde kazanç paylaşımı</span></div>
-  <div><b>İstanbul</b><span>Şehrin her yerinde hizmet</span></div>
+  <div><b>Century 21</b><span>Dünyanın en yaygın gayrimenkul markasıyla çalışıyorum</span></div>
+  <div><b>1.</b><span>Türkiye-KKTC genelinde Günün Ciro Şampiyonu oldum (7 Aralık 2026)</span></div>
+  <a class="st-link" href="#yonlendir"><b>%20</b><span>Satılık ev yönlendirin, hizmet bedelimin %20'si sizin</span></a>
+  <div><b>İstanbul</b><span>İstanbul'un her yerinde hizmet veriyorum</span></div>
 </div></div>
 
 <section id="gundem">
@@ -462,6 +476,24 @@ footer p{margin:0 0 6px}
       <div><b>04</b><h3>Sizi her adımdan haberdar ederim</h3><p>Kaç kişinin ilgilendiği, kimlerin evi gördüğü ve hangi geri bildirimin geldiği; hepsini düzenli olarak sizinle paylaşırım.</p></div>
       <div><b>05</b><h3>Evinizi en iyi haliyle tanıtırım</h3><p>Fotoğraf, video, ilan portalları, sosyal medya ve hedefli reklamla evinizi doğru alıcıya ulaştırırım.</p></div>
       <div><b>06</b><h3>Tapu gününe kadar yanınızdayım</h3><p>Araştırma, evrak takibi ve tüm önemli detayları ben üstlenirim; siz yalnızca kararlarınıza odaklanırsınız.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="yon" id="yonlendir">
+  <div class="in yon-in">
+    <div>
+      <p class="eyebrow">Yönlendirin, kazanın</p>
+      <h2>Satılık ev yönlendirin,<br>hizmet bedelimin <em>%20'si</em> sizin.</h2>
+      <p class="lead">Evini satmak isteyen bir yakınınızı, komşunuzu ya da tanıdığınızı bana yönlendirin. Ev benim aracılığımla satılırsa, aldığım hizmet bedelinin %20'sini size ödüyorum.</p>
+    </div>
+    <div class="yon-k">
+      <ol>
+        <li><b>Bana iletin</b><span>Ev sahibinin adını ve telefonunu WhatsApp'tan gönderin.</span></li>
+        <li><b>Ben görüşeyim</b><span>Ev sahibiyle görüşür, evin satış sürecini ben yürütürüm.</span></li>
+        <li><b>Payınızı alın</b><span>Satış tamamlandığında hizmet bedelimin %20'sini size öderim.</span></li>
+      </ol>
+      <a class="btn b-gold" href="https://wa.me/905363212996?text=Merhaba%20An%C4%B1l%20Bey%2C%20evini%20satmak%20isteyen%20birini%20size%20y%C3%B6nlendirmek%20istiyorum." target="_blank" rel="noopener">Satılık ev yönlendir</a>
     </div>
   </div>
 </section>
@@ -525,7 +557,7 @@ footer p{margin:0 0 6px}
           <a class="btn b-wa wide" href="https://wa.me/905363212996?text=Merhaba%2C%2037825%20no'lu%20Alt%C4%B1ntepe%203%2B1%20daire%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan sor</a>
           <a class="btn b-out wide" href="#kredi" data-kredi="11550000">Bu ev için kredi hesapla</a>
         </div>
-        <small>Mülk sahibi içeride oturuyor, kısa sürede teslim edilebilir. TS 11816 gereği gösterimler "Yer Gösterme Formu" imzalanarak yapılır. <a href="https://www.century21.com.tr/istanbul-anadolu-maltepe-altintepe-satilik/daire/37825" target="_blank" rel="noopener">İlanı Century 21'de görün</a>.</small>
+        <small>Ev sahibi şu an evde oturuyor; ev kısa sürede teslim edilebilir. Gösterimleri, TS 11816 standardı gereği "Yer Gösterme Formu" imzalatarak yapıyorum. <a href="https://www.century21.com.tr/istanbul-anadolu-maltepe-altintepe-satilik/daire/37825" target="_blank" rel="noopener">İlanı Century 21'de görün</a>.</small>
       </div>
     </div>
     <div class="alarm">
@@ -552,8 +584,8 @@ footer p{margin:0 0 6px}
     </div>
     <div class="steps">
       <div class="step"><h3>Tanışma</h3><p>Evinizi ve beklentinizi dinliyorum.</p></div>
-      <div class="step"><h3>Fiyat çalışması</h3><p>Emsal ilanlar ve bölge verisiyle alt-üst aralık ve önerilen ilan fiyatı.</p></div>
-      <div class="step"><h3>Tanıtım</h3><p>İlan portalları, sosyal medya ve hedefli reklam.</p></div>
+      <div class="step"><h3>Fiyat çalışması</h3><p>Emsal ilanlar ve bölge verisiyle evinizin alt-üst fiyat aralığını ve önerdiğim ilan fiyatını çıkarıyorum.</p></div>
+      <div class="step"><h3>Tanıtım</h3><p>Evinizi ilan sitelerinde, sosyal medyada ve hedefli reklamlarla tanıtıyorum.</p></div>
       <div class="step"><h3>Satış ve tapu</h3><p>Pazarlık, sözleşme ve tapu gününe kadar her adımı ben takip ediyorum.</p></div>
     </div>
   </div>
@@ -563,7 +595,7 @@ footer p{margin:0 0 6px}
   <div class="in">
     <p class="eyebrow">Konut kredisi karşılaştırma</p>
     <h2>Bankanızı seçin, taksitinizi görün.</h2>
-    <p class="lead">22 bankanın bugünkü konut kredisi oranları. Tutarı ve vadeyi girin; her bankanın aylık taksiti ve toplam geri ödemesi anında hesaplansın.</p>
+    <p class="lead">Aşağıda 22 bankanın bugünkü konut kredisi oranları var. Kredi tutarını ve vadeyi girin; her bankadaki aylık taksitinizi ve toplam geri ödemenizi hemen görün.</p>
     <div class="kq fl">
       <div><label for="k-tutar">Kredi tutarı (TL)</label><input id="k-tutar" inputmode="numeric" data-para="1" value="3.000.000"></div>
       <div><label for="k-vade">Vade</label><select id="k-vade"><option>12</option><option>24</option><option>36</option><option>48</option><option>60</option><option>72</option><option>84</option><option>96</option><option>108</option><option selected>120</option></select></div>
@@ -580,10 +612,10 @@ footer p{margin:0 0 6px}
         <a class="btn b-gold" id="k-wa" href="https://wa.me/905363212996" target="_blank" rel="noopener">Bu krediyle ev arıyorum</a>
       </div>
       <div class="afford card">
-        <h3>Ne kadar ev alabilirim?</h3>
-        <p>Bankalar aylık taksiti genellikle hane gelirinin yarısıyla sınırlar. Gelirinizi yazın, seçtiğiniz banka ve vadeyle çekebileceğiniz yaklaşık krediyi görün.</p>
+        <h3>Ne kadar kredi çekebilirim?</h3>
+        <p>Bankalar genellikle aylık taksitin hane gelirinizin yarısını geçmemesini ister. Aylık gelirinizi yazın; seçtiğiniz banka ve vadeyle çekebileceğiniz yaklaşık kredi tutarını görün.</p>
         <div class="fl"><label for="k-gelir">Aylık hane geliri (TL)</label><input id="k-gelir" inputmode="numeric" data-para="1" placeholder="Örn. 150.000"></div>
-        <div class="aff-out"><span>Yaklaşık en yüksek taksit</span><b id="a-taksit">-</b><span>Yaklaşık çekilebilecek kredi</span><b id="a-kredi">-</b></div>
+        <div class="aff-out"><span>Ödeyebileceğiniz en yüksek taksit</span><b id="a-taksit">-</b><span>Çekebileceğiniz yaklaşık kredi</span><b id="a-kredi">-</b></div>
       </div>
     </div>
     <div class="ktab-w">
@@ -612,10 +644,10 @@ footer p{margin:0 0 6px}
     <h2>Merak edilenler.</h2>
     <div class="faq">
       <details><summary>Değerleme ücretli mi?</summary><p>Hayır. Fiyat çalışması tamamen ücretsizdir ve sizi hiçbir yükümlülük altına sokmaz.</p></details>
-      <details><summary>Ev satarken hangi masraflar çıkar?</summary><p>Tapu harcı alıcı ve satıcı için ayrı ayrı satış bedelinin %2'sidir (toplam %4); taraflar aksini de kararlaştırabilir. Buna döner sermaye ücreti eklenir. Evi 5 yıl dolmadan satıyorsanız değer artış kazancı vergisi doğabilir; bunun için mali müşavirinize danışmanızı öneririm.</p></details>
-      <details><summary>Hizmet bedeli ne kadar?</summary><p>Satışta her taraf için satış bedelinin %2'si + KDV, kiralamada her taraf için bir aylık kira bedeli + KDV'dir. Koşullar yazılı yetki sözleşmesinde açıkça yer alır.</p></details>
+      <details><summary>Ev satarken hangi masraflar çıkar?</summary><p>Tapu harcı alıcı ve satıcı için ayrı ayrı satış bedelinin %2'sidir (toplam %4); taraflar aksini de kararlaştırabilir. Buna döner sermaye ücreti eklenir. Evinizi 5 yıl dolmadan satarsanız değer artış kazancı vergisi doğabilir; bunun için mali müşavirinize danışmanızı öneririm.</p></details>
+      <details><summary>Hizmet bedeli ne kadar?</summary><p>Hizmet bedelim satışta alıcı ve satıcı için ayrı ayrı satış bedelinin %2'si + KDV, kiralamada ise iki taraf için birer aylık kira bedeli + KDV'dir. Tüm koşulları yazılı yetki sözleşmesinde açıkça belirtiyorum.</p></details>
       <details><summary>Satış için hangi belgeler gerekiyor?</summary><p>Tapu, kimlik ve geçerli zorunlu deprem sigortası (DASK) poliçesi temel belgelerdir. Diğer evrakların takibini ben üstleniyorum.</p></details>
-      <details><summary>Yer Gösterme Formu nedir?</summary><p>TS 11816 standardı gereği gayrimenkul gösterimleri, alıcı adayına "Yer Gösterme Formu" imzalatılarak yapılır. Bu form hem alıcıyı hem ev sahibini korur.</p></details>
+      <details><summary>Yer Gösterme Formu nedir?</summary><p>TS 11816 standardı gereği gösterimleri, alıcı adayına "Yer Gösterme Formu" imzalatarak yapıyorum. Bu form hem alıcıyı hem ev sahibini korur.</p></details>
       <details><summary>Evim ne kadar sürede satılır?</summary><p>Fiyat, konum ve evin durumu süreyi belirler. Doğru fiyatlanan ve iyi tanıtılan evler daha hızlı satılır; size kesin süre vaadi değil, gerçekçi bir plan sunuyorum.</p></details>
     </div>
   </div>
@@ -654,7 +686,7 @@ footer p{margin:0 0 6px}
     </div>
     <div class="save">
       <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg></div>
-      <div><b>Numaramı rehberinize kaydedin</b><span>Tek dokunuşla adım, telefonlarım, e-postam ve ofis adresi telefonunuza eklenir.</span></div>
+      <div><b>Numaramı rehberinize kaydedin</b><span>Tek dokunuşla adım, telefon numaralarım, e-posta adresim ve ofis adresim telefonunuza kaydedilir.</span></div>
       <a class="btn b-gold" href="kart/anil-yalcin.vcf" download="Anil-Yalcin.vcf">Rehbere kaydet</a>
     </div>
     <div class="map">
@@ -679,7 +711,7 @@ footer p{margin:0 0 6px}
 <footer>
   <div class="in">
     <div class="ft">
-      <div><img src="img/c21-beyaz.svg" alt="Century 21"><p>Anıl Yalçın, Century 21 Nokta Gayrimenkul bünyesinde gayrimenkul danışmanıdır. Her Century 21 ofisi bağımsız olarak sahiplenilmiş ve işletilmektedir.</p></div>
+      <div><img src="img/c21-beyaz.svg" alt="Century 21"><p>Century 21 Nokta Gayrimenkul'de gayrimenkul danışmanı olarak çalışıyorum. Her Century 21 ofisi bağımsız olarak sahiplenilmiş ve işletilmektedir.</p></div>
       <div><b>Ofis</b><p>Bağdat Cad. Bulvar Palas Apt. B Blok No:301 Kat:1 D:4, Caddebostan, Kadıköy / İstanbul</p><p><a href="tel:+902165651075">0216 565 10 75</a></p></div>
       <div><b>Hızlı bağlantılar</b><p><a href="#talep">Ücretsiz değerleme</a></p><p><a href="#portfoy">Satılık ilan</a></p><p><a href="#kredi">Kredi hesaplama</a></p><p><a href="fiyat-formu/">Detaylı fiyat formu</a></p></div>
     </div>

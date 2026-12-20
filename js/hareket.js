@@ -87,7 +87,7 @@
     gsap.from(el, { y: 26, opacity: 0, duration: 1, ease: 'power3.out', delay: ilk ? 0.8 : 0,
       scrollTrigger: ilk ? null : { trigger: el, start: 'top 90%' } });
   });
-  var kartSec = '.card, .soz > div, .mkt > div, .cc, .vm > div, .step, .faq details, .rc, .news, .save, .mapbox, .alarm, .ld, .kq, .res, .afford, .ktab-w, .stats .in > div, .grid > .card, .tl > div';
+  var kartSec = '.card, .soz > div, .mkt > div, .cc, .vm > div, .step, .faq details, .rc, .news, .save, .mapbox, .alarm, .ld, .kq, .res, .afford, .ktab-w, .stats .in > div, .stats .in > a, .yon-k, .grid > .card, .tl > div';
   ScrollTrigger.batch(kartSec, {
     start: 'top 92%',
     onEnter: function (b) { gsap.fromTo(b, { y: 48, opacity: 0 }, { y: 0, opacity: 1, duration: 1, ease: 'expo.out', stagger: 0.08, overwrite: true }); }
