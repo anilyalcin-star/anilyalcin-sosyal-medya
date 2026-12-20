@@ -95,12 +95,12 @@
   gsap.set(kartSec, { opacity: 0 });
 
   // 5. Fotoğraflar perde açılır gibi, hafif yakınlaşmayla
-  gsap.utils.toArray('.cover, .photos figure, .ph img, .poster, .map iframe').forEach(function (el) {
+  gsap.utils.toArray('.gv-st, .ph img, .poster, .map iframe').forEach(function (el) {
     gsap.fromTo(el, { clipPath: 'inset(12% 8% 12% 8% round 16px)' }, {
       clipPath: 'inset(0% 0% 0% 0% round 16px)', duration: 1.3, ease: 'expo.out',
       scrollTrigger: { trigger: el, start: 'top 90%' }
     });
-    var img = el.tagName === 'IMG' ? el : el.querySelector('img');
+    var img = (el.tagName === 'IMG' || el.classList.contains('gv-st')) ? null : el.querySelector('img');
     if (img) gsap.fromTo(img, { scale: 1.18 }, { scale: 1, duration: 1.6, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 90%' } });
   });
 
