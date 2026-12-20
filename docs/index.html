@@ -319,8 +319,10 @@ footer p{margin:0 0 6px}
   body{padding-bottom:74px}
 }
 </style>
+<link rel="stylesheet" href="css/hareket.css">
 </head>
 <body>
+<div id="perde" aria-hidden="true"><img src="img/c21-beyaz.svg" alt=""></div>
 
 <div class="top"><div class="in">
   <span>Century 21 Nokta Gayrimenkul<span class="hide-m"> · Ticaret Yetki Belge No: 3408544</span></span>
@@ -809,5 +811,9 @@ footer p{margin:0 0 6px}
  let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)goster(i+(d<0?1:-1));});
 })();
 </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="js/hareket.js" defer></script>
 </body>
 </html>
