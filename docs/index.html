@@ -133,6 +133,14 @@ details[open] summary::after{content:"–"}
 
 
 .alt{background:var(--cream)}
+.cover,.photos figure{cursor:zoom-in}
+.zoom{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.7);color:#fff;font-weight:700;font-size:13px;padding:7px 12px;border-radius:999px}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(10,10,10,.95);display:none;align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{max-width:94vw;max-height:82vh;width:auto;height:auto;border-radius:8px}
+.lb button{position:absolute;border:0;background:rgba(255,255,255,.16);color:#fff;width:52px;height:52px;border-radius:50%;font-size:28px;line-height:1;cursor:pointer}
+.lb .x{top:16px;right:16px}.lb .p{left:12px}.lb .n{right:12px}
+.lb .c{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#ddd;font-size:14px}
 .ph-h{font-size:28px;margin:48px 0 16px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
 .ph-h span{font:500 14px Inter;color:var(--mut)}
 .photos{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
@@ -373,7 +381,7 @@ footer p{margin:0 0 6px}
     <h2>Güncel ilanım</h2>
     <div class="listing">
       <div>
-        <figure class="cover"><img src="img/ilan/01.jpg" alt="Salon" width="1000" height="750"><span class="badge">SATILIK</span></figure>
+        <figure class="cover"><img src="img/ilan/01.jpg" alt="Salon" width="1000" height="750"><span class="badge">SATILIK</span><span class="zoom">16 fotoğraf · büyüt</span></figure>
         <details class="more">
           <summary>İlan açıklaması ve tüm özellikler</summary>
           <div class="more-in">
@@ -577,6 +585,14 @@ footer p{margin:0 0 6px}
   </div>
 </footer>
 
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Fotoğraflar">
+  <img id="lb-img" alt="">
+  <button type="button" class="x" aria-label="Kapat">×</button>
+  <button type="button" class="p" aria-label="Önceki">‹</button>
+  <button type="button" class="n" aria-label="Sonraki">›</button>
+  <div class="c" id="lb-c"></div>
+</div>
+
 <div class="mbar">
   <a class="btn b-dark" href="tel:+905363212996">Ara</a>
   <a class="btn b-wa" href="https://wa.me/905363212996?text=Merhaba%20An%C4%B1l%20Bey%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp</a>
@@ -623,6 +639,18 @@ footer p{margin:0 0 6px}
  [kt,kv,kf].forEach(el=>el.addEventListener('input',hesap));hesap();
  document.querySelectorAll('[data-kredi]').forEach(a=>a.addEventListener('click',()=>{kt.value=nf(+a.dataset.kredi*0.5);hesap();}));
 
+
+ const ph=[...document.querySelectorAll('.photos figure')],lb=document.getElementById('lb'),li=document.getElementById('lb-img'),lc=document.getElementById('lb-c');let i=0;
+ const N=ph.length;
+ function goster(k){i=(k+N)%N;const f=ph[i];li.src=f.querySelector('img').src;li.alt=f.querySelector('figcaption').textContent;lc.textContent=(i+1)+' / '+N+' · '+li.alt;}
+ function ac(k){goster(k);lb.classList.add('on');}
+ ph.forEach((f,k)=>f.addEventListener('click',()=>ac(k)));
+ document.querySelector('.cover').addEventListener('click',()=>ac(0));
+ lb.querySelector('.x').onclick=()=>lb.classList.remove('on');
+ lb.querySelector('.p').onclick=()=>goster(i-1);lb.querySelector('.n').onclick=()=>goster(i+1);
+ lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('on');});
+ document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')goster(i-1);if(e.key==='ArrowRight')goster(i+1);});
+ let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)goster(i+(d<0?1:-1));});
 })();
 </script>
 </body>
