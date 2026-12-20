@@ -92,6 +92,7 @@ nav a:hover{opacity:1;color:var(--gold)}
 .ok p{color:var(--mut)}
 .only{display:none}
 [data-t=sat] .t-sat,[data-t=al] .t-al,[data-t=kira] .t-kira{display:block}
+[data-t=sat] button.t-sat,[data-t=al] button.t-al,[data-t=kira] button.t-kira{display:flex}
 
 .stats{background:var(--ink);color:#fff;padding:0}
 .stats .in{display:grid;grid-template-columns:repeat(4,1fr)}
@@ -160,20 +161,31 @@ details[open] summary::after{content:"–"}
 .step h3{font-size:21px;margin:10px 0 6px}
 .step p{margin:0;color:var(--mut);font-size:14.5px}
 
-.calc{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
-.calc .card{padding:28px}
-.rng{margin-top:18px}
-.rng:first-child{margin-top:0}
-.rng label{display:flex!important;justify-content:space-between;font-weight:700;font-size:14px!important}
-.rng label output{color:var(--goldd)}
-.rng input[type=range]{width:100%;accent-color:var(--goldd);margin-top:10px}
-.res{background:var(--ink);color:#fff;border-radius:var(--r);padding:30px;display:flex;flex-direction:column;justify-content:center}
+.kq{display:grid;grid-template-columns:1.2fr .8fr 1.2fr;gap:14px;margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:8px 22px 22px}
+.kres{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;margin-top:20px}
+.res{background:var(--ink);color:#fff;border-radius:var(--r);padding:28px;display:flex;flex-direction:column}
 .res>span{color:#cfc8b8;font-size:14px}
-.res b{display:block;font:400 46px/1.1 "DM Serif Display",serif;color:var(--gold);margin:4px 0 18px}
-.res .row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.12);padding:12px 0;font-size:15px}
+.res b{display:block;font:400 46px/1.1 "DM Serif Display",serif;color:var(--gold);margin:4px 0 14px}
+.res .row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.12);padding:11px 0;font-size:15px}
 .res .row span{color:#cfc8b8}
-.res small{color:#a9a294;font-size:12.5px;line-height:1.5;margin-top:10px}
-.res .btn{margin-top:16px}
+.knot{color:#e3d8bd;font-size:13.5px;margin:6px 0 0;min-height:20px}
+.res .btn{margin-top:14px}
+.afford h3{font-size:24px;margin:0 0 8px}
+.afford>p{margin:0;color:var(--mut);font-size:14.5px}
+.aff-out{display:grid;grid-template-columns:1fr;gap:2px;margin-top:16px;background:var(--cream);border-radius:12px;padding:14px 16px}
+.aff-out span{font-size:13px;color:var(--mut)}
+.aff-out b{font:400 26px/1.2 "DM Serif Display",serif;color:var(--goldd);margin-bottom:6px}
+.ktab-w{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:auto}
+.ktab{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+.ktab th{text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);padding:13px 16px;border-bottom:1px solid var(--line);background:var(--paper)}
+.ktab td{padding:11px 16px;border-bottom:1px solid var(--line)}
+.ktab tr:last-child td{border-bottom:0}
+.ktab td:nth-child(n+3){font-variant-numeric:tabular-nums}
+.ktab tr{cursor:pointer}
+.ktab tr.sel td{background:#f6f0e1;font-weight:700}
+.ktab small{display:block;color:var(--mut);font-size:12px;font-weight:500}
+.ksrc{font-size:12.5px;color:var(--mut);margin:12px 0 0}
+.ksrc a{color:var(--mut)}
 
 .mkt{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
 .mkt div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
@@ -259,13 +271,24 @@ footer p{margin:0 0 6px}
 .news #g-metin p{margin:0 0 14px;font-size:16.5px;color:var(--ink2);line-height:1.7}
 .news .nk{margin:18px 0 0;font-size:12.5px;color:var(--mut)}
 .news .nk a{color:var(--mut)}
+.alarm{margin-top:28px;background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;display:grid;grid-template-columns:1fr 1.6fr;gap:18px;align-items:center}
+.alarm b{display:block;font:400 24px/1.2 "DM Serif Display",serif}
+.alarm span{display:block;color:var(--mut);font-size:14.5px;margin-top:4px}
+.alarm form{display:grid;grid-template-columns:1fr 1fr 1.6fr auto;gap:8px}
+.alarm input{height:48px}
+.alarm .err{grid-column:1/-1;margin:0}
 .mbar{display:none}
 
 @media (max-width:1020px){
   nav{display:none}
   .hero .in{grid-template-columns:1fr;gap:36px}
   .lead-box{max-width:560px}
-  .listing,.calc,.ab,.map,.more-in,.gd{grid-template-columns:1fr}
+  .listing,.kres,.ab,.map,.more-in,.gd{grid-template-columns:1fr}
+  .kq{grid-template-columns:1fr 1fr}
+  .alarm{grid-template-columns:1fr}
+  .alarm form{grid-template-columns:1fr 1fr}
+  .alarm form input:nth-child(3),.alarm form button{grid-column:1/-1}
+  .kq>div:last-child{grid-column:1/-1}
   .ph{position:static;max-width:380px}
   .grid3,.mkt,.c-grid,.soz,.photos{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
@@ -335,7 +358,7 @@ footer p{margin:0 0 6px}
   <div class="in">
     <div>
       <div class="me"><img src="img/anil.jpg" alt="Anıl Yalçın"><div><b>Anıl Yalçın</b><span>Gayrimenkul Danışmanı · Century 21 Nokta</span></div></div>
-      <h1>Evinizin <em>bugünkü değerini</em> öğrenin, doğru fiyata satalım.</h1>
+      <h1>Eviniz <em>en doğru fiyatı</em> hak ediyor.</h1>
       <p class="sub">Fiyatı tahminle değil, emsal satışlar ve bölge verisiyle belirliyorum. Size söz verdiğim her adımı yazılı ve şeffaf şekilde paylaşıyorum.</p>
       <ul class="ticks">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Ücretsiz değerleme</li>
@@ -378,7 +401,7 @@ footer p{margin:0 0 6px}
         </div>
         <label class="kvkk"><input type="checkbox" id="f-kvkk"><span><a href="https://www.century21.com.tr/kisisel-verilerin-korunmasi-kanunu" target="_blank" rel="noopener">Aydınlatma metnini</a> okudum; benimle telefon ve WhatsApp üzerinden iletişime geçilmesini kabul ediyorum.</span></label>
         <p class="err" id="f-err"></p>
-        <button class="btn b-gold" type="submit">Ücretsiz bilgi al</button>
+        <button class="btn b-gold only t-sat" type="submit">Evimin değerini öğren</button><button class="btn b-gold only t-al" type="submit">Bana uygun evleri gönder</button><button class="btn b-gold only t-kira" type="submit">Kira bedelimi öğren</button>
       </form>
       <div class="ok" id="f-ok"><b>Teşekkürler!</b><p>Bilgileriniz bana ulaştı. En kısa sürede sizi arayacağım.</p><a class="btn b-wa" href="https://wa.me/905363212996" target="_blank" rel="noopener">Beklemeden WhatsApp'tan yazın</a></div>
     </div>
@@ -503,6 +526,16 @@ footer p{margin:0 0 6px}
       <figure><img src="img/ilan/15.jpg" alt="Koridor" width="1000" height="750" loading="lazy"><figcaption>Koridor</figcaption></figure>
       <figure><img src="img/ilan/16.jpg" alt="Oda" width="1000" height="750" loading="lazy"><figcaption>Oda</figcaption></figure>
     </div>
+    <div class="alarm">
+      <div><b>Yeni ilanları ilk siz görün</b><span>Aradığınız evi yazın; uygun bir portföy geldiğinde ilan yayına çıkmadan önce size haber vereyim.</span></div>
+      <form class="fl" id="af" novalidate>
+        <input name="Ad soyad" placeholder="Ad soyad" autocomplete="name" aria-label="Ad soyad">
+        <input name="Telefon" type="tel" inputmode="tel" placeholder="Telefon" autocomplete="tel" aria-label="Telefon">
+        <input name="Aradığı ev" placeholder="Örn. 3+1, Maltepe, 10 milyon TL'ye kadar" aria-label="Aradığınız ev">
+        <button class="btn b-dark" type="submit">Haber ver</button>
+      </form>
+      <p class="err" id="af-err"></p>
+    </div>
   </div>
 </section>
 
@@ -526,24 +559,35 @@ footer p{margin:0 0 6px}
 
 <section id="kredi">
   <div class="in">
-    <p class="eyebrow">Konut kredisi hesaplama</p>
-    <h2>Aylık taksitinizi hesaplayın.</h2>
-    <p class="lead">Tutarı, vadeyi ve bankanızın aylık faiz oranını girin; tahmini taksit anında çıksın.</p>
-    <div class="calc">
-      <div class="card fl">
-        <div class="rng"><label for="k-tutar">Kredi tutarı (TL)</label><input id="k-tutar" inputmode="numeric" data-para="1" value="3.000.000"></div>
-        <div class="rng"><label for="k-vade">Vade <output id="k-vade-o">120 ay</output></label><input type="range" id="k-vade" min="12" max="120" step="12" value="120"></div>
-        <div class="rng"><label for="k-faiz">Aylık faiz <output id="k-faiz-o">%2,84</output></label><input type="range" id="k-faiz" min="1.5" max="4.5" step="0.01" value="2.84"></div>
-      </div>
+    <p class="eyebrow">Konut kredisi karşılaştırma</p>
+    <h2>Bankanızı seçin, taksitinizi görün.</h2>
+    <p class="lead">22 bankanın bugünkü konut kredisi oranları. Tutarı ve vadeyi girin; her bankanın aylık taksiti ve toplam geri ödemesi anında hesaplansın.</p>
+    <div class="kq fl">
+      <div><label for="k-tutar">Kredi tutarı (TL)</label><input id="k-tutar" inputmode="numeric" data-para="1" value="3.000.000"></div>
+      <div><label for="k-vade">Vade</label><select id="k-vade"><option>12</option><option>24</option><option>36</option><option>48</option><option>60</option><option>72</option><option>84</option><option>96</option><option>108</option><option selected>120</option></select></div>
+      <div><label for="k-banka">Banka</label><select id="k-banka"></select></div>
+    </div>
+    <div class="kres">
       <div class="res">
-        <span>Tahmini aylık taksit</span>
+        <span id="k-bad">Seçilen banka</span>
         <b id="k-taksit">-</b>
+        <div class="row"><span>Aylık faiz</span><strong id="k-oran">-</strong></div>
         <div class="row"><span>Toplam geri ödeme</span><strong id="k-toplam">-</strong></div>
         <div class="row"><span>Toplam faiz</span><strong id="k-faizt">-</strong></div>
-        <small>Hesaplama bilgi amaçlıdır; vergi ve masraflar dahil değildir. 20 Aralık 2026 itibarıyla 3 milyon TL, 120 ay vadeli konut kredisinde banka taksitleri yaklaşık 88.264 ile 99.646 TL arasındaydı (aylık yaklaşık %2,84 ile %3,25). Güncel oranı bankanızdan teyit edin.</small>
-        <a class="btn b-gold" href="https://wa.me/905363212996?text=Merhaba%2C%20kredili%20ev%20alma%20s%C3%BCreci%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Kredili alım için danışın</a>
+        <p class="knot" id="k-not"></p>
+        <a class="btn b-gold" id="k-wa" href="https://wa.me/905363212996" target="_blank" rel="noopener">Bu krediyle ev arıyorum</a>
+      </div>
+      <div class="afford card">
+        <h3>Ne kadar ev alabilirim?</h3>
+        <p>Bankalar aylık taksiti genellikle hane gelirinin yarısıyla sınırlar. Gelirinizi yazın, seçtiğiniz banka ve vadeyle çekebileceğiniz yaklaşık krediyi görün.</p>
+        <div class="fl"><label for="k-gelir">Aylık hane geliri (TL)</label><input id="k-gelir" inputmode="numeric" data-para="1" placeholder="Örn. 150.000"></div>
+        <div class="aff-out"><span>Yaklaşık en yüksek taksit</span><b id="a-taksit">-</b><span>Yaklaşık çekilebilecek kredi</span><b id="a-kredi">-</b></div>
       </div>
     </div>
+    <div class="ktab-w">
+      <table class="ktab" id="ktab"><thead><tr><th>#</th><th>Banka</th><th>Aylık oran</th><th>Aylık taksit</th><th>Toplam geri ödeme</th></tr></thead><tbody></tbody></table>
+    </div>
+    <p class="ksrc" id="k-src"></p>
   </div>
 </section>
 
@@ -703,22 +747,52 @@ footer p{margin:0 0 6px}
   if(!a['Ad soyad']||a['Telefon'].replace(/\D/g,'').length<10)return hata('Lütfen adınızı ve telefon numaranızı yazın.');
   if(!document.getElementById('f-kvkk').checked)return hata('Devam etmek için aydınlatma metnini onaylayın.');
   err.style.display='none';a['Kaynak']='Web sitesi';
-  const b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Gönderiliyor…';
+  const b=[...f.querySelectorAll('button[type=submit]')].find(x=>getComputedStyle(x).display!=='none');const bt=b.textContent;b.disabled=true;b.textContent='Gönderiliyor…';
   const id='web-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7);
   fetch(SCRIPT_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({id:id,durum:'Tamamlandı',alanlar:a})})
    .then(r=>r.json()).then(j=>{if(!j||!j.ok)throw 0;f.style.display='none';document.querySelector('.tabs').style.display='none';document.getElementById('f-ok').style.display='block';})
-   .catch(()=>{b.disabled=false;b.textContent='Ücretsiz bilgi al';hata('Gönderilemedi. Tekrar deneyin ya da <a href="tel:+905363212996">0536 321 29 96</a> numarasını arayın.');});
+   .catch(()=>{b.disabled=false;b.textContent=bt;hata('Gönderilemedi. Tekrar deneyin ya da <a href="tel:+905363212996">0536 321 29 96</a> numarasını arayın.');});
  });
 
- const kt=document.getElementById('k-tutar'),kv=document.getElementById('k-vade'),kf=document.getElementById('k-faiz');
- function hesap(){const P=+kt.value.replace(/\D/g,'')||0,n=+kv.value,r=+kf.value/100;
-  document.getElementById('k-vade-o').textContent=n+' ay';
-  document.getElementById('k-faiz-o').textContent='%'+(+kf.value).toFixed(2).replace('.',',');
-  const t=r?P*r/(1-Math.pow(1+r,-n)):P/n;
+ const af=document.getElementById('af'),ae=document.getElementById('af-err');
+ af.addEventListener('submit',e=>{e.preventDefault();
+  const a={'Talep türü':'Yeni ilan haberi istiyor'};new FormData(af).forEach((v,k)=>a[k]=String(v).trim());
+  if(!a['Ad soyad']||a['Telefon'].replace(/\D/g,'').length<10){ae.textContent='Lütfen adınızı ve telefonunuzu yazın.';ae.style.display='block';return;}
+  ae.style.display='none';a['Kaynak']='Web sitesi';const b=af.querySelector('button');b.disabled=true;b.textContent='Gönderiliyor…';
+  fetch(SCRIPT_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({id:'web-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,7),durum:'Tamamlandı',alanlar:a})})
+   .then(r=>r.json()).then(j=>{if(!j||!j.ok)throw 0;af.innerHTML='<p style="margin:0;font-weight:700;color:#1c6b37">Teşekkürler! Uygun bir ev geldiğinde size ilk ben haber vereceğim.</p>';})
+   .catch(()=>{b.disabled=false;b.textContent='Haber ver';ae.textContent='Gönderilemedi, lütfen tekrar deneyin.';ae.style.display='block';});
+ });
+ const kt=document.getElementById('k-tutar'),kv=document.getElementById('k-vade'),kb=document.getElementById('k-banka'),kg=document.getElementById('k-gelir');
+ let B=[];
+ const tak=(P,r,n)=>r?P*r/(1-Math.pow(1+r,-n)):P/n;
+ const pct=o=>'%'+o.toFixed(2).replace('.',',');
+ function hesap(){
+  if(!B.length)return;
+  const P=+kt.value.replace(/\D/g,'')||0,n=+kv.value,sel=B[+kb.value]||B[0];
+  const tb=document.querySelector('#ktab tbody');tb.innerHTML='';
+  B.map((b,ix)=>({b,ix,t:tak(P,b.oran/100,n)})).sort((x,y)=>x.t-y.t).forEach((x,k)=>{
+   const tr=document.createElement('tr');if(x.ix===+kb.value)tr.className='sel';
+   tr.innerHTML='<td>'+(k+1)+'</td><td>'+x.b.ad+(x.b.kar?' <small>kâr payı</small>':'')+(x.b.not?'<small>'+x.b.not+'</small>':'')+'</td><td>'+pct(x.b.oran)+'</td><td>'+(P?nf(x.t)+' ₺':'-')+'</td><td>'+(P?nf(x.t*n)+' ₺':'-')+'</td>';
+   tr.onclick=()=>{kb.value=x.ix;hesap();};tb.appendChild(tr);});
+  const t=tak(P,sel.oran/100,n);
+  document.getElementById('k-bad').textContent=sel.ad+' · '+n+' ay · aylık taksit';
   document.getElementById('k-taksit').textContent=P?nf(t)+' ₺':'-';
+  document.getElementById('k-oran').textContent=pct(sel.oran)+(sel.kar?' kâr payı':'');
   document.getElementById('k-toplam').textContent=P?nf(t*n)+' ₺':'-';
-  document.getElementById('k-faizt').textContent=P?nf(t*n-P)+' ₺':'-';}
- [kt,kv,kf].forEach(el=>el.addEventListener('input',hesap));hesap();
+  document.getElementById('k-faizt').textContent=P?nf(t*n-P)+' ₺':'-';
+  document.getElementById('k-not').textContent=sel.not?'Koşul: '+sel.not:'';
+  document.getElementById('k-wa').href='https://wa.me/905363212996?text='+encodeURIComponent('Merhaba, '+sel.ad+' ile '+(P?nf(P)+' TL':'')+' '+n+' ay vadeli kredi kullanarak ev almak istiyorum.');
+  const G=+kg.value.replace(/\D/g,'')||0,r=sel.oran/100,mt=G/2;
+  document.getElementById('a-taksit').textContent=G?nf(mt)+' ₺':'-';
+  document.getElementById('a-kredi').textContent=G?nf(r?mt*(1-Math.pow(1+r,-n))/r:mt*n)+' ₺':'-';
+ }
+ [kt,kv,kb,kg].forEach(el=>el.addEventListener('input',hesap));kv.addEventListener('change',hesap);kb.addEventListener('change',hesap);
+ fetch('data/bankalar.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  B=d.bankalar;kb.innerHTML=B.map((b,i)=>'<option value="'+i+'">'+b.ad+' – '+pct(b.oran)+'</option>').join('');
+  const src=document.getElementById('k-src');src.textContent='Oranlar bankaların '+d.tarihYazi+' tarihinde ilan ettiği aylık faiz ve kâr payı oranlarıdır; ilk konut için KKDF ve BSMV muafiyeti varsayılmıştır. Başvuru anında kredi notu, gelir ve ek ürün şartlarına göre değişebilir; bankanızdan yıllık maliyet oranını (YMO) teyit edin. Kaynak: ';
+  d.kaynaklar.forEach((x,i)=>{const a=document.createElement('a');a.href=x.url;a.target='_blank';a.rel='noopener';a.textContent=x.ad;if(i)src.append(', ');src.appendChild(a);});
+  hesap();}).catch(()=>{document.getElementById('k-src').textContent='Banka oranları yüklenemedi.';});
  document.querySelectorAll('[data-kredi]').forEach(a=>a.addEventListener('click',()=>{kt.value=nf(+a.dataset.kredi*0.5);hesap();}));
 
 

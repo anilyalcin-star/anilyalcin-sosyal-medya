@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-20",
+  "tarihYazi": "20 Aralık 2026",
+  "kaynaklar": [
+    {"ad": "Kamu1", "url": "https://www.kamu1.net/kredi-faiz-oranlari/konut-kredisi"},
+    {"ad": "Emlak Haber Ajansı", "url": "https://www.emlakhaberajansi.com/3-milyon-tl-konut-kredisi-20-aralik-2026-kamu-ve-ozel-makasi.html"},
+    {"ad": "Hesapkurdu", "url": "https://www.hesapkurdu.com/konut-kredisi"}
+  ],
+  "bankalar": [
+    {"ad": "Vakıfbank", "oran": 2.84},
+    {"ad": "Ziraat Bankası", "oran": 2.89, "not": "10 milyon TL'ye kadar"},
+    {"ad": "Ziraat Katılım", "oran": 2.89, "kar": true},
+    {"ad": "Kuveyt Türk", "oran": 2.98, "kar": true},
+    {"ad": "Halkbank", "oran": 2.99, "not": "Hesaplı Evim: 8 milyon TL'ye kadar, en az 3 ek ürün şartı"},
+    {"ad": "QNB", "oran": 2.99, "not": "En fazla 3 milyon TL"},
+    {"ad": "Türkiye Finans", "oran": 2.99, "kar": true},
+    {"ad": "Albaraka Türk", "oran": 3.00, "kar": true},
+    {"ad": "Vakıf Katılım", "oran": 3.03, "kar": true},
+    {"ad": "Garanti BBVA", "oran": 3.09, "not": "En fazla 3 milyon TL, 49-120 ay vade"},
+    {"ad": "Akbank", "oran": 3.10},
+    {"ad": "İş Bankası", "oran": 3.10},
+    {"ad": "DenizBank", "oran": 3.25},
+    {"ad": "TEB", "oran": 3.25, "not": "96-120 ay vade, en fazla 5 milyon TL"},
+    {"ad": "Alternatif Bank", "oran": 3.39},
+    {"ad": "Emlak Katılım", "oran": 3.39, "kar": true},
+    {"ad": "ING", "oran": 3.54},
+    {"ad": "Şekerbank", "oran": 3.58},
+    {"ad": "ICBC Turkey", "oran": 3.83},
+    {"ad": "Anadolubank", "oran": 3.90},
+    {"ad": "Fibabanka", "oran": 3.95},
+    {"ad": "HSBC", "oran": 5.99}
+  ]
+}
