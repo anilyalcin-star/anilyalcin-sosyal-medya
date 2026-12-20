@@ -128,6 +128,13 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - PDF sürümleri: belgeler/fiyat-calismasi-bilgi-formu.pdf (yazdırmalık) ve -doldurulabilir.pdf (94 alan).
 - Bilgiler gelince: m² hesaplayıcı mahalle ortalaması + özellik etkileri, emlakjet/hepsiemlak emsal ilanları (sahibinden otomatik çekilmez; Anıl'ın ilettiği ilanlar eklenir), TCMB ekspertiz karşılaştırması → alt-üst aralık + önerilen ilan fiyatlı markalı rapor. İlan fiyatı ≠ satış fiyatı notu yazılır.
 
+## Kişisel web sitesi (Anıl 20 Aralık)
+- Yayında: https://anilyalcin-star.github.io/anilyalcin-sosyal-medya/ (gh-pages kökü: index.html, img/, basarilar/; kaynak main docs/ — güncellerken ikisini de değiştir). kart/ ve fiyat-formu/ aynı sitenin alt sayfaları.
+- Alan adı: anilyalcin.com (Anıl 20 Aralık'ta Natro'dan aldı). Bağlantı: Natro DNS'te @ için 4 A kaydı (185.199.108-111.153), www için CNAME anilyalcin-star.github.io; DNS çalıştığı DOĞRULANINCA gh-pages köküne CNAME dosyası (www.anilyalcin.com) eklenir (önce eklenirse kart QR ve fiyat formu linkleri kırılır). gh API Pages ayarına erişemiyor; "Enforce HTTPS" Anıl'ın GitHub > Settings > Pages'ten açılır.
+- İçerik: sekmeli talep formu (sat/al/kirala → Apps Script, Kaynak: Web sitesi, KVKK onayı), C21 ilanı 37825 (16 orijinal 4:3 fotoğraf sayfada açık + tıklayınca slayt gösterisi; Anıl "slayt gösterisini kaldır demedim" dedi), kredi hesaplayıcı, Rakamlarla İstanbul, SSS, Hakkımda (Anıl'ın metni harfiyen), Size verdiğim sözler, ayrı Başarılarım sayfası, harita, rehbere kaydet, yasal bilgiler (yetki 3408544, MYB YB0162/17UY0333-5/00/4621). Uydurma yorum/sayı yok. Güven cümleleri rehberi: belgeler/guven-cumleleri.md.
+- Ofis resmi adresi (C21 ilanı): Bağdat Cad. Bulvar Palas Apt. B Blok No:301 Kat:1 D:4 Caddebostan/Kadıköy.
+- DERS: Anıl'ın dediğini harfiyen uygula; yorum katıp bir şeyi kaldırma/değiştirme, emin değilsen sor.
+
 ## Meta reklamı (Anıl 16 Aralık)
 - Anıl ödeyecek, kampanyayı Claude kuracak/yönetecek. Bütçe: günde 300 TL, 7 gün (toplam 2.100 TL). Hedef: SATICILAR (evini satmak isteyenler). Bölge: İstanbul geneli. Amaç: Aramalar ("Şimdi Ara", 0 536 321 29 96).
 - Metin: "Evinizi doğru fiyata satmak için hemen arayın, ilk değerleme bizden." Görsel: gorseller/reklam/reklam-satici-post.jpg ve -story.jpg (salon fotoğrafı CC0, rawpixel; atıf gerekmez — Anıl atıf yazısını istemedi).
