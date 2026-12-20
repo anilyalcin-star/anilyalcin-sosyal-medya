@@ -35,16 +35,21 @@ header{position:sticky;top:0;z-index:50;background:var(--ink)}
 .brand img{height:21px;width:auto}
 .brand span{font:700 10.5px/1.25 Inter;letter-spacing:.16em;color:#e3d8bd;border-left:1px solid rgba(255,255,255,.3);padding-left:12px}
 .back{color:#fff;text-decoration:none;font-weight:600;font-size:14.5px;opacity:.9}
-.hero{background:radial-gradient(circle at 75% 20%,rgba(190,175,135,.28),transparent 55%),#1d1d1e;color:#fff;padding:64px 0 72px}
-.hero .in{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(40px,5.4vw,66px)}
+.hero{position:relative;overflow:hidden;background:#141414;color:#fff;padding:0;min-height:calc(100svh - 70px);display:flex;align-items:center}
+.hero-bg{position:absolute;top:0;right:0;height:100%;width:auto;max-width:none;aspect-ratio:1080/1350}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#141414 0%,#141414 38%,rgba(20,20,20,.82) 55%,rgba(20,20,20,.15) 100%)}
+.hero .in{position:relative;z-index:2;width:100%;padding-top:64px;padding-bottom:72px}
+.story{max-width:560px}
+.hero h1{font-size:clamp(38px,5vw,62px)}
 .hero h1 em{font-style:normal;color:var(--gold)}
-.hero p{color:#ddd6c8;font-size:18px;max-width:540px;margin:18px 0 0}
-.big{display:flex;align-items:baseline;gap:16px;margin-top:30px}
-.big b{font:400 110px/0.9 "DM Serif Display",serif;color:var(--gold)}
-.big span{font-size:17px;color:#e9e2d2;max-width:260px;line-height:1.4}
-.hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
-.poster{border-radius:20px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);border:1px solid rgba(190,175,135,.4)}
+.story p{color:#e4ddcf;font-size:17.5px;margin:16px 0 0}
+.story p.eyebrow{font-size:12px;margin:0 0 12px}
+.big{display:flex;align-items:center;gap:18px;margin:26px 0 6px;padding:16px 20px;border:1px solid rgba(190,175,135,.45);border-radius:16px;background:rgba(190,175,135,.08);width:fit-content}
+.big b{font:400 84px/0.9 "DM Serif Display",serif;color:var(--gold)}
+.big span{font-size:15.5px;color:#e9e2d2;line-height:1.45}
+.big strong{color:#fff}
+.imza{font:400 26px "DM Serif Display",serif!important;color:var(--gold)!important;margin-top:22px!important}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
 .card .ic{width:48px;height:48px;border-radius:12px;background:var(--cream);display:grid;place-items:center;color:var(--goldd)}
@@ -67,8 +72,13 @@ header{position:sticky;top:0;z-index:50;background:var(--ink)}
 .final .cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
 footer{background:#1b1b1c;color:#a9a294;padding:28px 0 calc(28px + env(safe-area-inset-bottom));font-size:12.5px}
 footer a{color:#e3d8bd}
-@media (max-width:900px){.hero .in{grid-template-columns:1fr}.poster{max-width:440px}.grid{grid-template-columns:1fr 1fr}}
-@media (max-width:620px){section{padding:56px 0}.brand span{display:none}.grid{grid-template-columns:1fr}.big b{font-size:84px}.hero .cta .btn,.final .cta .btn{flex:1 1 100%}}
+@media (max-width:900px){.grid{grid-template-columns:1fr 1fr}
+.hero{display:block;min-height:0}
+.hero-bg{position:relative;width:100%;height:auto;aspect-ratio:1080/1350}
+.hero::after{display:none}
+.hero-bg{-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 97%);mask-image:linear-gradient(180deg,#000 62%,transparent 97%)}
+.hero .in{margin-top:-14vw;padding-top:0}}
+@media (max-width:620px){section{padding:56px 0}.brand span{display:none}.grid{grid-template-columns:1fr}.big b{font-size:64px}.hero .cta .btn,.final .cta .btn{flex:1 1 100%}}
 </style>
 </head>
 <body>
@@ -78,18 +88,21 @@ footer a{color:#e3d8bd}
 </div></header>
 
 <section class="hero">
+  <img class="hero-bg" src="../img/basari-ciro-bg.jpg" alt="Century 21 Gold Stars, Türkiye-KKTC geneli Günün Ciro Şampiyonları, 7 Aralık 2026, 1. Anıl Yalçın" width="1080" height="1350">
   <div class="in">
-    <div>
-      <p class="eyebrow" style="color:var(--gold)">Başarılarım</p>
-      <h1>Emek verince <em>sonuç</em> geliyor.</h1>
-      <p>Century 21'deki ilk yılımda, Türkiye ve KKTC'deki tüm Century 21 danışmanları arasında günün ciro birincisi oldum. Bu başarıyı müşterilerimin güvenine ve titiz çalışmaya borçluyum.</p>
-      <div class="big"><b>1.</b><span>Century 21 Türkiye-KKTC geneli Günün Ciro Şampiyonu, 7 Aralık 2026</span></div>
+    <div class="story">
+      <p class="eyebrow" style="color:var(--gold)">Başarı hikayem</p>
+      <h1>Sizin güveninizle gelen <em>birincilik.</em></h1>
+      <div class="big"><b>1.</b><span>Century 21 Türkiye-KKTC geneli<br>Günün Ciro Şampiyonu<br><strong>7 Aralık 2026</strong></span></div>
+      <p>Century 21'deki ilk yılımda, Türkiye ve KKTC'deki tüm Century 21 danışmanları arasında günün ciro birincisi oldum.</p>
+      <p>Bu birincilik tek bir günün işi değil; ardı ardına tamamladığım başarılı işlemlerin sonucu. Bu başarıyı, bana evini ve güvenini emanet eden sizlerin verdiği fırsatla elde ettim.</p>
+      <p>Teşekkür ederim. Aynı titizlikle, sizin için çalışmaya devam ediyorum.</p>
+      <p class="imza">Anıl Yalçın</p>
       <div class="cta">
         <a class="btn b-gold" href="../#talep">Evimin değerini öğren</a>
         <a class="btn b-ghost" href="tel:+905363212996">0536 321 29 96</a>
       </div>
     </div>
-    <div class="poster"><img src="../img/basari-ciro.jpg" alt="Century 21 Gold Stars, Türkiye-KKTC geneli Günün Ciro Şampiyonları, 7 Aralık 2026, 1. Anıl Yalçın" width="900" height="1125"></div>
   </div>
 </section>
 
