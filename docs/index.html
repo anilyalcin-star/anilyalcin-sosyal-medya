@@ -238,13 +238,34 @@ footer p{margin:0 0 6px}
 .soz b{font:400 34px/1 "DM Serif Display",serif;color:var(--gold)}
 .soz h3{font-size:22px;margin:12px 0 8px}
 .soz p{margin:0;color:var(--mut);font-size:15px}
+.tick{background:#141414;color:#d9d2c2;font-size:13.5px;border-bottom:1px solid rgba(255,255,255,.06)}
+.tick .in{display:flex;gap:22px;align-items:center;height:38px;white-space:nowrap;overflow:hidden}
+.tick b{color:#fff;font-weight:700;margin-left:4px}
+.tick .t-lbl{color:var(--gold);font-weight:700;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:7px}
+.tick .t-lbl::before{content:"";width:7px;height:7px;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 3px rgba(46,204,113,.2)}
+.up{color:#1c8a45!important}.dn{color:#c0392b!important}
+.tick .up{color:#4cd07d!important}.tick .dn{color:#ff7a6b!important}
+.gd{display:grid;grid-template-columns:380px 1fr;gap:24px;margin-top:36px;align-items:start}
+.rates{background:var(--ink);color:#fff;border-radius:var(--r);padding:22px}
+.rh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:8px}
+.rh b{font-size:16px}.rh span{font-size:12.5px;color:#a9a294}
+.rc{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:baseline;padding:12px 0;border-top:1px solid rgba(255,255,255,.1)}
+.rc span{color:#d6cfbf;font-size:15px}
+.rc b{font:400 26px/1 "DM Serif Display",serif;color:#fff}
+.rc i{font-style:normal;font-size:13px;font-weight:700;min-width:58px;text-align:right}
+.rates small{display:block;color:#8f897c;font-size:12px;line-height:1.5;margin-top:10px}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 30px}
+.news .nd{margin:0 0 14px;font:700 12.5px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--goldd)}
+.news #g-metin p{margin:0 0 14px;font-size:16.5px;color:var(--ink2);line-height:1.7}
+.news .nk{margin:18px 0 0;font-size:12.5px;color:var(--mut)}
+.news .nk a{color:var(--mut)}
 .mbar{display:none}
 
 @media (max-width:1020px){
   nav{display:none}
   .hero .in{grid-template-columns:1fr;gap:36px}
   .lead-box{max-width:560px}
-  .listing,.calc,.ab,.map,.more-in{grid-template-columns:1fr}
+  .listing,.calc,.ab,.map,.more-in,.gd{grid-template-columns:1fr}
   .ph{position:static;max-width:380px}
   .grid3,.mkt,.c-grid,.soz,.photos{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
@@ -264,6 +285,10 @@ footer p{margin:0 0 6px}
   .grid3,.mkt,.c-grid,.vm,.steps,.ft,.soz{grid-template-columns:1fr}
   .photos{grid-template-columns:1fr;gap:12px}
   .ld{padding:20px}
+  .news{padding:22px 20px}
+  .tick .in{gap:14px;font-size:12.5px}
+  .tick .t-lbl{font-size:0;gap:0}
+  .tick .in{gap:12px;font-size:12px}
   .save{flex-direction:column;align-items:flex-start}
   .save .btn{width:100%}
   .mbar{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:9px 12px calc(9px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(0,0,0,.08)}
@@ -296,6 +321,14 @@ footer p{margin:0 0 6px}
     </div>
   </div>
 </header>
+
+<div class="tick" id="tick"><div class="in">
+  <span class="t-lbl">Canlı piyasa</span>
+  <span>Dolar <b data-k="USD">…</b></span>
+  <span>Euro <b data-k="EUR">…</b></span>
+  <span>Gram altın <b data-k="GRA">…</b></span>
+  <span class="hide-m">Çeyrek altın <b data-k="CEYREKALTIN">…</b></span>
+</div></div>
 
 <section class="hero">
   <img class="bg" src="img/bogaz.jpg" alt="" fetchpriority="high">
@@ -359,7 +392,30 @@ footer p{margin:0 0 6px}
   <div><b>İstanbul</b><span>Şehrin her yerinde hizmet</span></div>
 </div></div>
 
-<section id="sozler">
+<section id="gundem">
+  <div class="in">
+    <p class="eyebrow">Bugün gayrimenkulde</p>
+    <h2>Piyasa ve gündem</h2>
+    <div class="gd">
+      <div class="rates">
+        <div class="rh"><b>Canlı kur ve altın</b><span id="r-saat">Yükleniyor…</span></div>
+        <div class="rc" data-k="USD"><span>Dolar</span><b>…</b><i></i></div>
+        <div class="rc" data-k="EUR"><span>Euro</span><b>…</b><i></i></div>
+        <div class="rc" data-k="GRA"><span>Gram altın</span><b>…</b><i></i></div>
+        <div class="rc" data-k="CEYREKALTIN"><span>Çeyrek altın</span><b>…</b><i></i></div>
+        <div class="rc" data-k="TAMALTIN"><span>Tam altın</span><b>…</b><i></i></div>
+        <small>Satış fiyatları, TL. Sayfa birkaç saniyede bir yenilenir; kaynak veriler piyasa açıkken dakikada bir güncellenir. Bilgi amaçlıdır.</small>
+      </div>
+      <article class="news">
+        <p class="nd" id="g-tarih"></p>
+        <div id="g-metin"><p>Güncel haberler yükleniyor…</p></div>
+        <p class="nk" id="g-kaynak"></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="sozler">
   <div class="in">
     <p class="eyebrow">Size verdiğim sözler</p>
     <h2>Güven, söylenenle değil<br>yapılanla kazanılır.</h2>
@@ -375,7 +431,7 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
-<section class="alt" id="portfoy">
+<section id="portfoy">
   <div class="in">
     <p class="eyebrow">Satılık portföy</p>
     <h2>Güncel ilanım</h2>
@@ -450,7 +506,7 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
-<section id="hizmetler">
+<section class="alt" id="hizmetler">
   <div class="in">
     <p class="eyebrow">Size nasıl yardımcı olabilirim?</p>
     <h2>Satarken, alırken, kiralarken yanınızdayım.</h2>
@@ -468,7 +524,7 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
-<section class="alt" id="kredi">
+<section id="kredi">
   <div class="in">
     <p class="eyebrow">Konut kredisi hesaplama</p>
     <h2>Aylık taksitinizi hesaplayın.</h2>
@@ -491,7 +547,7 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="in">
     <p class="eyebrow">İstanbul konut piyasası</p>
     <h2>Rakamlarla İstanbul.</h2>
@@ -504,7 +560,7 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
-<section class="alt" id="sss">
+<section id="sss">
   <div class="in">
     <p class="eyebrow">Sık sorulan sorular</p>
     <h2>Merak edilenler.</h2>
@@ -519,7 +575,7 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
-<section id="hakkimda">
+<section class="alt" id="hakkimda">
   <div class="in ab">
     <div class="ph">
       <img src="img/anil.jpg" alt="Anıl Yalçın" loading="lazy">
@@ -541,7 +597,7 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
-<section class="alt" id="iletisim">
+<section id="iletisim">
   <div class="in">
     <p class="eyebrow">İletişim</p>
     <h2>Bir mesaj uzağınızdayım.</h2>
@@ -602,6 +658,32 @@ footer p{margin:0 0 6px}
 
 <script>
 (function(){
+
+ // canlı kur ve altın
+ const RURL='https://finans.truncgil.com/v4/today.json';
+ const tl=(n,d)=>Number(n).toLocaleString('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d});
+ function kur(){
+  fetch(RURL+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{
+   const dg={USD:2,EUR:2,GRA:2,CEYREKALTIN:0,TAMALTIN:0};
+   Object.keys(dg).forEach(k=>{const v=d[k];if(!v||!+v.Selling)return;
+    const val=tl(v.Selling,dg[k])+' ₺',ch=+v.Change||0,cls=ch>0?'up':ch<0?'dn':'',ok=ch>0?'▲':ch<0?'▼':'•';
+    document.querySelectorAll('.tick [data-k="'+k+'"]').forEach(b=>{b.textContent=innerWidth<680?tl(v.Selling,k==='GRA'?0:dg[k])+ok:val+' '+ok;b.className=cls;});
+    document.querySelectorAll('.rc[data-k="'+k+'"]').forEach(c=>{c.querySelector('b').textContent=val;const i=c.querySelector('i');i.textContent=ok+' %'+tl(Math.abs(ch),2);i.className=cls;});
+   });
+   const n=new Date();document.getElementById('r-saat').textContent='Son kontrol '+n.toLocaleTimeString('tr-TR')+' · veri '+String(d.Update_Date||'').slice(11,16);
+  }).catch(()=>{document.getElementById('r-saat').textContent='Bağlantı bekleniyor…';});
+ }
+ kur();setInterval(kur,5000);
+
+ // günün gayrimenkul gündemi
+ fetch('data/gundem.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(g=>{
+  document.getElementById('g-tarih').textContent=g.tarihYazi;
+  const m=document.getElementById('g-metin');m.innerHTML='';
+  g.paragraflar.forEach(t=>{const p=document.createElement('p');p.textContent=t;m.appendChild(p);});
+  const k=document.getElementById('g-kaynak');k.textContent='Kaynaklar: ';
+  g.kaynaklar.forEach((x,i)=>{const a=document.createElement('a');a.href=x.url;a.target='_blank';a.rel='noopener';a.textContent=x.ad;if(i)k.append(', ');k.appendChild(a);});
+ }).catch(()=>{});
+
  const SCRIPT_URL='https://script.google.com/macros/s/AKfycbzkVwTai5QYYeIW5PH3kXEy8up-T6V3rJW-AGj6peZ_0wOgxMvaEG6aXTOL-vpbEkeIUA/exec';
  const nf=n=>Math.round(n).toLocaleString('tr-TR');
  function bicim(el){let d=el.value.replace(/\D/g,'');if(el.dataset.para)d=d.replace(/^0+(?=\d)/,'').replace(/\B(?=(\d{3})+(?!\d))/g,'.');el.value=d;}
