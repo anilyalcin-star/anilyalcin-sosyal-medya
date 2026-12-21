@@ -1,6 +1,6 @@
 # Web sitesi günlük güncelleme (Anıl 20 Aralık: "sitemde yazdığın bilgileri her zaman güncel tut")
 
-Site: https://anilyalcin-star.github.io/anilyalcin-sosyal-medya/ (ileride anilyalcin.com).
+Site: https://www.anilyalcin.com (gh-pages kökündeki CNAME dosyasını SİLME).
 Yayın gh-pages dalının kökünden; kaynak main dalında docs/. HER DEĞİŞİKLİĞİ İKİSİNE DE YAP.
 
 gh-pages'i çalışmak için: `git fetch origin gh-pages && git worktree add /tmp/ghp origin/gh-pages` (ya da `git clone -b gh-pages`), değiştir, commit, `git -c push.negotiate=true push origin HEAD:gh-pages`.
