@@ -747,8 +747,8 @@ footer p{margin:0 0 6px}
  // canlı kur ve altın
  const RURL='https://finans.truncgil.com/v4/today.json';
  const tl=(n,d)=>Number(n).toLocaleString('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d});
- function kur(){
-  fetch(RURL+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{
+ let kurT=null;
+ function kurGoster(d){
    const dg={USD:2,EUR:2,GRA:2,CEYREKALTIN:0,TAMALTIN:0};
    Object.keys(dg).forEach(k=>{const v=d[k];if(!v||!+v.Selling)return;
     const val=tl(v.Selling,dg[k])+' ₺',ch=+v.Change||0,cls=ch>0?'up':ch<0?'dn':'',ok=ch>0?'▲':ch<0?'▼':'•';
@@ -756,9 +756,14 @@ footer p{margin:0 0 6px}
     document.querySelectorAll('.rc[data-k="'+k+'"]').forEach(c=>{c.querySelector('b').textContent=val;const i=c.querySelector('i');i.textContent=ok+' %'+tl(Math.abs(ch),2);i.className=cls;});
    });
    const n=new Date();document.getElementById('r-saat').textContent='Son kontrol '+n.toLocaleTimeString('tr-TR')+' · veri '+String(d.Update_Date||'').slice(11,16);
-  }).catch(()=>{document.getElementById('r-saat').textContent='Bağlantı bekleniyor…';});
  }
- kur();setInterval(kur,5000);
+ try{const c=JSON.parse(localStorage.getItem('kur_son')||'null');if(c)kurGoster(c);}catch(e){}
+ function kur(){
+  clearTimeout(kurT);
+  fetch(RURL+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{kurGoster(d);try{localStorage.setItem('kur_son',JSON.stringify(d));}catch(e){}kurT=setTimeout(kur,5000);})
+  .catch(()=>{kurT=setTimeout(kur,1500);});
+ }
+ kur();
 
  // günün gayrimenkul gündemi
  fetch('data/gundem.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(g=>{
