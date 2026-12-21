@@ -6,6 +6,14 @@ Yayın gh-pages dalının kökünden; kaynak main dalında docs/. HER DEĞİŞİ
 gh-pages'i çalışmak için: `git fetch origin gh-pages && git worktree add /tmp/ghp origin/gh-pages` (ya da `git clone -b gh-pages`), değiştir, commit, `git -c push.negotiate=true push origin HEAD:gh-pages`.
 Commit: user.name "Anıl Yalçın", email noreply@users.noreply.github.com.
 
+## Saatlik kontrol (Anıl 21 Aralık: "her saat sitedeki bilgileri Türkiye gündemiyle karşılaştır, doğru bilgileri saatte bir güncelle")
+"Anıl Yalçın Ofisi – Web sitesi saatlik kontrol" görevi her saat çalışır. Yalnızca DEĞİŞEN ve DOĞRULANMIŞ bilgiyi günceller; değişiklik yoksa hiçbir şey commit etme.
+- Sitedeki her rakamı kontrol et: gündem paragrafları (data/gundem.json), banka oranları (data/bankalar.json), kredi notu, Rakamlarla İstanbul, SSS'deki tapu harcı / hizmet bedeli / kira artış bilgileri, ilan bilgileri.
+- Son birkaç saatin Türkiye gayrimenkul gündemine bak (TÜİK, TCMB, BDDK, Resmî Gazete, Çevre Şehircilik Bakanlığı, tapu, kredi, kira düzenlemeleri, büyük emlak haber siteleri). Önemli yeni gelişme varsa ve en az iki kaynakla doğrulanıyorsa gundem.json'a ekle ya da eski paragrafı güncelle (en fazla 5 paragraf; en yeni ve en önemli olanlar kalsın; tarih/tarihYazi bugünün tarihi).
+- Sitedeki bir bilgi artık yanlışsa (yeni veri çıkmış, oran değişmiş, düzenleme değişmiş) düzelt.
+- Gece saatlerinde (00:00-06:59) yeni haber az olur; yalnızca kontrol et, gerek yoksa değiştirme.
+- Sonunda tek satır özet: "değişiklik yok" ya da neyin neden değiştiği.
+
 ## Her gün
 1. **Günün gayrimenkul gündemi** → `data/gundem.json` (gh-pages) ve `docs/data/gundem.json` (main).
    - Alanlar: tarih (YYYY-AA-GG), tarihYazi ("21 Aralık 2026"), paragraflar (3-5 kısa paragraf, düz yazı), kaynaklar [{ad,url}].
