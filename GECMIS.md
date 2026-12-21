@@ -148,3 +148,7 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 
 ## 20 Aralık 2026
 - Günlük içerik "Evini sat, yeni eve geç" (zümrüt-limon, Bebas Neue + Work Sans, eski ev → yeni ev kolajı; TCMB %24,3, sahibindex 68.889 TL/m², TÜİK kredili satış +%4,1). Onaylandı ve paylaşıldı: IG https://www.instagram.com/p/DhKgWW_DU2e/ + story, FB facebook.com/1486993944488331_122125750383542280 + story, TikTok https://tiktok.com/@anilyalcinnn/video/7721305275633847559 . WhatsApp durumu için story görseli Anıl'a gönderildi.
+
+## 21 Aralık 2026
+- Dün (20 Aralık) kişisel web sitesi kuruldu ve yayına alındı (anilyalcin-star.github.io/anilyalcin-sosyal-medya/): talep formu, ilan galerisi, 22 bankalı kredi karşılaştırma, canlı kur/altın, günlük gündem, Başarılarım, %20 yönlendirme bölümü (toplam hizmet bedelinin %20'si, KDV hariç), Lenis/GSAP geçişleri. anilyalcin.com Natro'dan alındı; Natro müşteri onayı (telefonla aranma) bekleniyor, sonra DNS bağlanacak.
+- Günlük içerik "Kira mı, kendi eviniz mi?" (BETAM sahibindex Ekim 2026 İstanbul: kira yıllık %38, satılık ilan fiyatı %23). Elektrik mavi-turkuaz, Unbounded + Inter, Pexels ev fotoğrafı (106399). IG https://www.instagram.com/p/DhNGYPojt_L/ + story; FB 1486993944488331_122126024649542280 + story; TikTok https://tiktok.com/@anilyalcinnn/video/7721678740513770753 . WhatsApp durumu görseli gönderildi.
