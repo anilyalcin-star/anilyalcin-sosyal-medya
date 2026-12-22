@@ -21,3 +21,4 @@ Sayfa: https://claude.ai/artifact/XHRpCkZBMTVRJTn1zRNbZG (sabitlenmiş; link de�
 ## Kurallar
 - sahibinden.com doğrudan çekilmez; yalnız BETAM raporları kullanılır.
 - Özellik katsayıları (mod) yeniden hesaplanmaz; guncelle.py eskisini korur.
+- Ankastre mutfak 22 Aralık'ta kaldırıldı, geri eklenmez. Dairenin durumu, %15 üst sınır ve alt uç fiyatlama sablon.html içindeki UST, YAPILI, TADILAT sabitleriyle çalışır; güncellemede bunlara dokunma.
