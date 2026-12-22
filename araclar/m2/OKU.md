@@ -21,6 +21,7 @@ Sayfa: https://claude.ai/artifact/XHRpCkZBMTVRJTn1zRNbZG (sabitlenmiş; link de�
 4. Sayfayı aç (Playwright) ve bir örnek hesap yap (ör. Kadıköy / Bostancı, 100 m²); sonuç makul mü kontrol et.
 5. Artifact'i oku (action read, url yukarıda) ve araclar/m2/sablon.html ile aynı url'ye yayınla.
 6. sablon.html, sah.json değişikliklerini commit + push et (`git -c push.negotiate=true push origin main`).
+7. Emsal ilanlar sayfasını da tazele: araclar/emsal/OKU.md (3. adımda bu güncellemenin yeni piyasa.json'unu kullan).
 
 ## Kurallar
 - Aynı evin farklı emlakçılardaki ilanları tek ev sayılır (model.py). Bina yaşı etkisi yaş aralıklarına göre ölçülür ve 28 yaştan sonra sabittir (ilanlarda 26 yaş üstünde ek düşüş yok); sayfadaki yasE() bunu kullanır.
