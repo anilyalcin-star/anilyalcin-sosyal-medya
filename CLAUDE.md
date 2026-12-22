@@ -107,10 +107,10 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 
 ## Emsal ilanlar sayfası (artifact, 22 Aralık; YALNIZ ANIL İÇİN, müşteriyle paylaşılmaz)
 - https://claude.ai/artifact/Q3jS55bcAbjw5iLpeYy8VL : tür, ilçe, mahalle, sokak (ya da haritaya dokunma), net m², oda, yaş, kat, banyo, durum, ısıtma, özellikler girilince en benzer 12 gerçek emlakjet ilanını haritada ve listede linkiyle gösterir; her ilanın fiyatını girilen eve çevirir, alt uç fiyatı ve emsal aralığını, ilanların yayında kalma süresini ve fiyat düşürenleri verir. "Emsalden çıkar" ile ilan elenir.
-- Anıl "bu fiyatlar nereden çıkıyor" diye sorduğu için ayrı sayfa yapıldı; hesaplayıcı mahalle ortalamasından, bu sayfa sokağa en yakın ilanlardan gider. İkisi farklıysa sokağı bilinen evde emsal sayfası esas alınır (test: 5.000 gerçek evde ortanca sapma satılık %11,0, kiralık %9,8).
-- Veri: 22 Aralık 2026, emlakjet'teki bütün İstanbul daire ilanları (27.851 ilan → 18.663 satılık, 6.250 kiralık ev). sahibinden ilanları yok. İstenen fiyattır, satış fiyatı değildir.
+- Anıl "bu fiyatlar nereden çıkıyor" diye sorduğu için ayrı sayfa yapıldı; hesaplayıcı mahalle ortalamasından, bu sayfa sokağa en yakın ilanlardan gider. İkisi farklıysa sokağı bilinen evde emsal sayfası esas alınır (test: 5.000 gerçek evde ortanca sapma satılık %10,9, kiralık %9,3).
+- Veri: 22 Aralık 2026, emlakjet'teki bütün İstanbul daire ilanları (27.851 ilan → 18.334 satılık, 6.249 kiralık ev). Beylikdüzü ve Esenyurt'ta fiyatı gerçekçi olmayan 381 ucuz ev çıkarıldı (Anıl 22 Aralık: "Emsali de temizle"); diğer ilçelerdeki çok ucuz evler gerçek (hisseli, arsa tapulu, eski, fırsat), onlara dokunulmaz. sahibinden ilanları yok. İstenen fiyattır, satış fiyatı değildir.
 - Tazeleme: araclar/emsal/OKU.md; ayın 5'i ve 25'indeki m² görevinin 7. adımı. Kodlar araclar/emsal/, sokak haritası OpenStreetMap (ODbL, atıf sayfada). Ham ilan verisi depoya konmaz, yalnız gizli sayfanın ham.json dosyasında durur.
-- Kendi Altıntepe ilanı bu sayfada: aralık 9,95-11,15 milyon TL (asansör işaretlenince 10,81-12,48); ilan fiyatı 11,55 milyon TL.
+- Kendi Altıntepe ilanı bu sayfada: aralık 9,83-11,02 milyon TL (asansör işaretlenince 10,62-12,41); ilan fiyatı 11,55 milyon TL.
 
 ## Emlak CRM (artifact)
 - https://claude.ai/artifact/HKW6zy5wX2bZH1ZouiEMj5 : işlemler (satış/kiralama, aşama, müşteri), komisyon kazancı, giderler, aylık net. Yalnız Anıl okur/yazar (db rules admin).

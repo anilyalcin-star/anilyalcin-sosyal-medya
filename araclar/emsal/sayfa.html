@@ -244,7 +244,7 @@ ${ay.length?`<details class="orta2 ayni"><summary>${e.ayni?`Aynı ev ${e.ayni.le
 <div class="orta2 is"><a class="ac" href="${L(e.id)}" target="_blank" rel="noopener">İlanı aç</a><button type="button" class="metin" data-cik="${+e.id}">Emsalden çıkar</button></div></li>`}
 function listeYaz(){const S=son.S.slice(0,goster);$('liste').innerHTML=S.map((r,i)=>(i===EMSAL?'<li class="ayrac">Buradan sonraki ilanlar fiyat hesabına girmez.</li>':'')+kart(r,i+1)).join('');$('daha').hidden=goster>=son.S.length;const g=$('geri');g.hidden=!haric.size;g.textContent=`${haric.size} ilan çıkarıldı, geri al`}
 function nasilYaz(){const t=G.test||{},N=G.ev;$('nasil').innerHTML=[
- `Kaynak: emlakjet’te yayında olan İstanbul daire ilanları (${tl(G.ilan)} ilan, ${G.tarihYazi}). Aynı evin farklı emlakçılardaki ilanları birleştirildi: ${tl(N[0])} satılık, ${tl(N[1])} kiralık ev.`,
+ `Kaynak: emlakjet’te yayında olan İstanbul daire ilanları (${tl(G.ilan)} ilan, ${G.tarihYazi}). Aynı evin farklı emlakçılardaki ilanları birleştirildi: ${tl(N[0])} satılık, ${tl(N[1])} kiralık ev.${G.ucuz?` Beylikdüzü ve Esenyurt’ta fiyatı gerçekçi olmayan ${tl(G.ucuz)} ucuz ev alınmadı.`:''}`,
  'Emsal seçimi: evin yerine uzaklık, net m², oda, bina yaşı ve kata göre en benzer 12 ev. Hisseli ve arsa tapulu evler alınmaz, aynı binadaki benzer daireler tek emsal sayılır.',
  'Çevirme: her ilanın fiyatı büyüklük, oda, yaş, kat, banyo, ısıtma, asansör, site ve manzara farklarına göre senin evine uyarlanır. Yapılı evde %3; tadilat gerekli satılık evde %3 ve net m² başına 12.000 TL düşülür.',
  'Büyük yazan fiyat, çevrilmiş fiyatların alt çeyreğidir: benzer evlerin yaklaşık dörtte üçü bunun üstünde isteniyor.',
