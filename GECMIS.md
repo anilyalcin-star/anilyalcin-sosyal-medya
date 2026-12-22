@@ -170,3 +170,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Branda Century 21 renklerine çevrildi, ofisin resmî logosu eklendi (Anıl: "Century 21 noktanın logosu ve renklerini kullan"). Altın ve antrasit zeminli iki seçenek gönderildi; seçim bekleniyor.
 - Branda yazısı değişti: "Karar sizin, gerisi bende" beğenilmedi, yerine "Komşunuza güvenin. Evinizi birlikte, değerinde satalım." yazıldı. Tasarımı beğendi; altın ve antrasit seçenekler gönderildi.
 - Anıl "Komşunuza güvenin." yazısını da değiştirtti. Araştırılıp üç farklı yapıda metin brandaya yerleştirildi: “Ev alma, komşu al” / “Bizim ev ne kadar eder?” / Önce çay, sonra fiyat. Seçim bekleniyor.
+- Anıl üç metni de (atasözü, soru, çay) değiştirtti. Yeni yazı: "Evinizi komşunuz satsın, içiniz rahat olsun. / Güvenle arayın, değerleme ücretsiz." Altın ve antrasit zeminli gönderildi, onay bekleniyor.
