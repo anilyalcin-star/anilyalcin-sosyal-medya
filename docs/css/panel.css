@@ -4,6 +4,7 @@
 .js .panel.on{display:block}
 .panel{padding:30px 0 44px}
 .panel:focus{outline:none}
+.panel{scroll-margin-top:320px} /* doğrudan #link ile girince tarayıcı sayfayı aşağı kaydırmasın */
 .geri{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin:0 0 6px;color:var(--mut);font-weight:600;font-size:14.5px;text-decoration:none}
 .geri:hover{color:var(--ink)}
 .panel h2{font-size:clamp(28px,3.4vw,42px)}
