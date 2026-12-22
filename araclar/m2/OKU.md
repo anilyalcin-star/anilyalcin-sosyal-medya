@@ -12,6 +12,10 @@ Sayfa: https://claude.ai/artifact/XHRpCkZBMTVRJTn1zRNbZG (sabitlenmiş; link de�
    eS/eK = aynı dönemde Endeksa İstanbul ortalaması (piyasa.json içindeki "istanbul" değeri, ya da emlakjet İstanbul sayfasındaki o aya ait değer).
    Rapor değişmediyse sah.json'a dokunma.
 2b. TCMB banka ekspertiz birim fiyatı (çeyreklik, İstanbul): `node araclar/m2/tcmb_tablo.js Njk3OWZjOTJjYmJhMzQwMGNjZmMzNGRh TP_BIRIMFIYAT_IST` (satış TL/m²) ve `node araclar/m2/tcmb_tablo.js Njk5NDEzNTFjNjAxMWY0MDU2MDdmZjJm TP_BK_ISTANBUL` (kira TL/m²). İlk satır en yeni çeyrek; yeniyse sah.json içindeki tcmb {s,k,donem} alanını güncelle (sayfada karşılaştırma olarak gösterilir). Hostlar: evds3.tcmb.gov.tr, www.tcmb.gov.tr.
+2c. Gerçek ilan örneklemi ve model (22 Aralık'ta eklendi; ayın 25'indeki güncellemede yapılır, ayın 5'inde atlanabilir):
+   `python3 araclar/m2/ilanlar.py <scratchpad>/ilan.json /yok.json` (emlakjet, ~9.000 ilan, ~10-20 dk, arka planda çalıştır)
+   `python3 araclar/m2/model.py <scratchpad>/piyasa.json araclar/m2/model.json <scratchpad>/ilan.json`
+   Çıktıda "düzeltmeli" medyan hata "düzeltmesiz"den küçük ve satışta %16, kirada %13 altında olmalı; değilse eski model.json kalsın (git checkout), bildir. Ham ilan verisi depoya konmaz.
 3. `python3 araclar/m2/guncelle.py <scratchpad>/piyasa.json` → sablon.html içindeki veriyi yeniler.
    Mahalle sayısı %10'dan fazla düşerse durur; o zaman yayınlama, nedenini bildir.
 4. Sayfayı aç (Playwright) ve bir örnek hesap yap (ör. Kadıköy / Bostancı, 100 m²); sonuç makul mü kontrol et.
@@ -20,5 +24,5 @@ Sayfa: https://claude.ai/artifact/XHRpCkZBMTVRJTn1zRNbZG (sabitlenmiş; link de�
 
 ## Kurallar
 - sahibinden.com doğrudan çekilmez; yalnız BETAM raporları kullanılır.
-- Özellik katsayıları (mod) yeniden hesaplanmaz; guncelle.py eskisini korur.
-- Ankastre mutfak 22 Aralık'ta kaldırıldı, geri eklenmez. Dairenin durumu, %15 üst sınır ve alt uç fiyatlama sablon.html içindeki UST, YAPILI, TADILAT sabitleriyle çalışır; güncellemede bunlara dokunma.
+- Endeksa mahalle ortalaması BRÜT m²'dir; model.json (özellik katsayıları + mahalle düzeltmesi, en çok ±%25) onu gerçek ilanlara göre NET m² fiyatına çevirir. model/ klasöründeki eski betikler kullanılmıyor.
+- Ankastre mutfak 22 Aralık'ta kaldırıldı, geri eklenmez. AVM de kaldırıldı, Boğaz deniz manzarasıyla birleşti. Dairenin durumu, büyüklük dışı özelliklerde %20 üst sınır ve alt uç fiyatlama sablon.html içindeki UST, YAPILI, TADILAT sabitleriyle çalışır; güncellemede bunlara dokunma.
