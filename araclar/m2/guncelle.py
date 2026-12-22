@@ -23,7 +23,7 @@ il={iad(sl):[net(v['satilik'].get('m2'),'satilik',sl),net(v.get('kiralik',{}).ge
 nm=sum(len(v) for v in d.values()); no=sum(len(v) for v in old['m'].values())
 if nm<0.9*no: sys.exit(f'HATA: mahalle sayısı düştü ({nm} < {no}); yayınlanmadı')
 don=collections.Counter(r['satilik'].get('donem') for r in P['mahalle'] if r['satilik'].get('donem')).most_common(1)[0][0]
-D={'m':d,'i':il,'mod':{t:{'b0':0,'sd':m['sd'],'n':m['n'],'c':m['c']} for t,m in MOD.items()},'donem':don,'sah':SAH}
+D={'m':d,'i':il,'mod':{t:{'b0':0,'sd':m['sd'],'n':m['n'],'c':m['c'],'yas':m['yas']} for t,m in MOD.items()},'donem':don,'sah':SAH}
 L[i]='const D='+json.dumps(D,ensure_ascii=False,separators=(',',':'))+';'
 open('sablon.html','w').write('\n'.join(L))
 print(f'tamam: {nm} mahalle, dönem {don}, sahibinden {SAH["donem"]}')
