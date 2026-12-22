@@ -172,4 +172,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Anıl "Komşunuza güvenin." yazısını da değiştirtti. Araştırılıp üç farklı yapıda metin brandaya yerleştirildi: “Ev alma, komşu al” / “Bizim ev ne kadar eder?” / Önce çay, sonra fiyat. Seçim bekleniyor.
 - Anıl üç metni de (atasözü, soru, çay) değiştirtti. Yeni yazı: "Evinizi komşunuz satsın, içiniz rahat olsun. / Güvenle arayın, değerleme ücretsiz." Altın ve antrasit zeminli gönderildi, onay bekleniyor.
 - Web sitesinin bütün metinleri yenilendi (Anıl: tekrar kelimelerden ve devrik cümlelerden kaçın, dostane yaz). "Eviniz ne kadar eder?" → "Evinizin değerini öğrenin"; Hakkımda'da "Spor Veri Girişimi işinde". Başarılarım, fiyat formu, kart ve günün haberleri de elden geçti; rakamlar ve form alanları değişmedi.
-- Google İşletme profili bağlandı, web sitesi alanı www.anilyalcin.com yapıldı. Profil doğrulaması Anıl'da.
+- Google İşletme profili bağlandı, web sitesi alanı www.anilyalcin.com yapıldı. Anıl'ın erişim isteği ofisin Google profiline gitmiş görünüyor; Anıl'a bildirildi, kendi adına ayrı profil önerildi.
