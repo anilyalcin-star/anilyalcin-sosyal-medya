@@ -138,6 +138,9 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - PDF sürümleri: belgeler/fiyat-calismasi-bilgi-formu.pdf (yazdırmalık) ve -doldurulabilir.pdf (94 alan).
 - Bilgiler gelince: m² hesaplayıcı mahalle ortalaması + özellik etkileri, emlakjet/hepsiemlak emsal ilanları (sahibinden otomatik çekilmez; Anıl'ın ilettiği ilanlar eklenir), TCMB ekspertiz karşılaştırması → alt-üst aralık + önerilen ilan fiyatlı markalı rapor. İlan fiyatı ≠ satış fiyatı notu yazılır.
 
+## Google İşletme profili (Anıl 22 Aralık)
+- "Anıl Yalçın Gayrimenkul Danışmanı", Windsor google_my_business, hesap locations/7735060710330740093. "Web sitesi" alanı Anıl'ın isteğiyle https://www.anilyalcin.com/ yapıldı (eskisi: century21.com.tr/danismanlar/anil-yalcin-4686). 22 Aralık'ta profilin Haritalar linki yoktu ve hesap doğrulanmamış görünüyordu; Anıl'ın Google'da doğrulamayı tamamlaması gerekiyor. Tanıtım yazısı ve çalışma saatleri boş (Anıl onaylamadan doldurma).
+
 ## Kişisel web sitesi (Anıl 20 Aralık)
 - Yayında: https://anilyalcin-star.github.io/anilyalcin-sosyal-medya/ (gh-pages kökü: index.html, img/, basarilar/; kaynak main docs/ — güncellerken ikisini de değiştir). kart/ ve fiyat-formu/ aynı sitenin alt sayfaları.
 - ALAN ADI YAYINDA (21 Aralık): https://www.anilyalcin.com (gh-pages kökünde CNAME dosyası "www.anilyalcin.com"; anilyalcin.com ve eski github.io adresleri 301 ile yönlenir, kart/ ve fiyat-formu/ da yeni adreste). Natro DNS: 4 A (185.199.108-111.153) + CNAME www → anilyalcin-star.github.io; e-posta (MX/SRV/TXT) kayıtlarına dokunulmadı. Kayıt bitişi 21 Aralık 2027 (Natro, yenileme gerekecek).
