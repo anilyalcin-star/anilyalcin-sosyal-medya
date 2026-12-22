@@ -1,6 +1,8 @@
 # Web sitesi günlük güncelleme (Anıl 20 Aralık: "sitemde yazdığın bilgileri her zaman güncel tut")
 
 Site: https://www.anilyalcin.com (gh-pages kökündeki CNAME dosyasını SİLME).
+Düzen (Anıl 22 Aralık: "aşağıya doğru çok fazla kaymasın, panel olarak kısa alanlara böl"): ana sayfa PANELLİDİR, aynı anda tek panel görünür. Paneller `<section class="panel" id="...">`: ana, talep (sat/al/kira formu, 2 adım), portfoy, kredi, gundem, hakkimda, yonlendir, sss, iletisim. Panel içi sekmeler `.sek` + `.sp[data-s]`. Kod: js/panel.js, css/panel.css. Yeni içerik eklerken alt alta uzun bölüm AÇMA; ilgili panelin sekmesine koy. Ölçü: bir panel bilgisayarda en çok ~1,5, telefonda ~2 ekran boyu. js/css değişirse iki sayfadaki `?v=` sürümünü değiştir.
+Adresler: #satmak #almak #kiraya #ilanlarim #ilan-haberi #kredi #gundem #kur #rakamlar #hakkimda #sozler #yonlendir #sss #iletisim #ofis (eski #talep, #portfoy da çalışır).
 Yayın gh-pages dalının kökünden; kaynak main dalında docs/. HER DEĞİŞİKLİĞİ İKİSİNE DE YAP.
 
 gh-pages'i çalışmak için: `git fetch origin gh-pages && git worktree add /tmp/ghp origin/gh-pages` (ya da `git clone -b gh-pages`), değiştir, commit, `git -c push.negotiate=true push origin HEAD:gh-pages`.
