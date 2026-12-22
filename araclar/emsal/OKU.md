@@ -17,6 +17,6 @@ Eve en yakın gerçek emlakjet ilanlarını gösterir. Dosyalar: index.html (say
 
 ## Hesap (sayfa.html içindeki HESAP bölümü; sina.js aynı kodu kullanır)
 - En benzer 12 ev: uzaklık (0,4 km), net m² (%25), oda, yaş (9 yıl), kat, dubleks, site, asansör, manzara, havuz, ısıtma, banyo ve fiyatın ne kadar çevrilmesi gerektiği. Hisseli ve arsa tapulu evler alınmaz (fiyatları emsalinden %8-10 düşük), aynı binadaki benzer daireler tek emsaldir, aynı evin farklı ilanları birleşir.
-- Fiyatlar m² hesaplayıcının özellik katsayılarıyla girilen eve çevrilir; büyük yazılan fiyat alt çeyrektir. Yapılı −%3, tadilat gerekli −%3 ve net m² başına 12.000 TL (hesaplayıcıyla aynı).
+- Fiyatlar m² hesaplayıcının özellik katsayılarıyla girilen eve çevrilir; büyük yazılan fiyat ortadakidir (Anıl 22 Aralık; alt çeyrek yalnız aralıkta görünür). Yapılı −%3, tadilat gerekli −%3 ve net m² başına 12.000 TL (hesaplayıcıyla aynı).
 - Beylikdüzü ve Esenyurt'ta 0-10 yaş evlerden, m² modelinin beklediğinin %60'ından ucuz olanlar alınmaz (hazirla.py, SAHTE; 22 Aralık'ta 381 ev). 3-5 yıllık kiraya denk geliyorlar, normali 9-14 yıl; çoğu birkaç firmanın aynı başlık şablonuyla verdiği ilanlar. Kural bütün İstanbul'a YAYILMAZ: Kadıköy, Maltepe, Üsküdar, Küçükçekmece gibi yerlerdeki çok ucuz evler gerçektir (hisseli, arsa tapulu, eski, fırsat).
 - Son test (22 Aralık 2026, 5.000 gerçek ev): ortanca sapma satılıkta %10,9, kiralıkta %9,3.

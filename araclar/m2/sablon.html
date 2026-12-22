@@ -144,7 +144,7 @@ h2{font-size:15px;margin:0;font-weight:800}
   <p class="note" id="src"></p>
   <h2>Özellikler fiyatı nasıl etkiliyor?</h2>
   <div class="bars" id="bars"></div>
-  <p class="note">Etkiler, evin yalnız o özelliği farklı olsaydı net m² fiyatının ne kadar değişeceğini gösterir ve seçtiğiniz mahalleye göre hesaplanır. Büyüklük, oda, banyo ve yaş, 90 m², 2+1, tek banyolu, 13 yaşında bir evle karşılaştırılır. Hesap İstanbul'daki <span id="nn2"></span> evin ilanına dayanır; gerçekçi olmayan ucuz ilanlar kullanılmaz ve fiyat o bölgede istenen en yüksek fiyatların sınırını geçmez. Ölçülebilir etkisi olmayan özellikler (balkon, AVM, hastane ve okula yakınlık gibi) eklenmedi. Tadilat gerekli seçilirse komple tadilat maliyeti (net m² başına yaklaşık 12.000 TL) düşülür. Piyasa aralığı, benzer ilanların ortadaki yarısıdır; gösterilen fiyat bu aralığın alt ucudur ve ilan fiyatlarına dayanır, tapudaki satış fiyatına değil; ekspertiz yerine geçmez.</p>
+  <p class="note">Etkiler, evin yalnız o özelliği farklı olsaydı net m² fiyatının ne kadar değişeceğini gösterir ve seçtiğiniz mahalleye göre hesaplanır. Büyüklük, oda, banyo ve yaş, 90 m², 2+1, tek banyolu, 13 yaşında bir evle karşılaştırılır. Hesap İstanbul'daki <span id="nn2"></span> evin ilanına dayanır; gerçekçi olmayan ucuz ilanlar kullanılmaz ve fiyat o bölgede istenen en yüksek fiyatların sınırını geçmez. Ölçülebilir etkisi olmayan özellikler (balkon, AVM, hastane ve okula yakınlık gibi) eklenmedi. Tadilat gerekli seçilirse komple tadilat maliyeti (net m² başına yaklaşık 12.000 TL) düşülür. Piyasa aralığı, benzer ilanların ortadaki yarısıdır; büyük yazan fiyat bu aralığın ortasıdır ve ilan fiyatlarına dayanır, tapudaki satış fiyatına değil; ekspertiz yerine geçmez.</p>
  </div>
 </section>
 </div>
@@ -208,19 +208,18 @@ function calc(){
     tot[t]=Math.exp(e);
   }
   // Piyasa aralığı: benzer ilanların ortadaki yarısı (dörtte biri altında, dörtte biri üstünde)
-  const q=t=>Math.exp(.6745*D.mod[t].sd),bandS=1-1/q('satilik'),bandK=1-1/q('kiralik');
+  const q=t=>Math.exp(.6745*D.mod[t].sd),qS=q('satilik'),qK=q('kiralik');
   let dur=st.durum==='yeni'?0:YAPILI;
   if(st.durum==='tadilat'&&bs)dur=Math.max(Math.log(.7),Math.log(Math.max(.01,.97-TADILAT/(bs*tot.satilik))));
-  for(const [t,b] of [['satilik',bandS],['kiralik',bandK]]){eff[t].durum=dur;tot[t]*=Math.exp(dur);eff[t].alt=Math.log(1-b)}
-  const ortS=bs?bs*tot.satilik:null,ortK=bk?bk*tot.kiralik:null; // piyasa aralığının ortası
-  const sm2=ortS&&ortS*(1-bandS),km2=ortK&&ortK*(1-bandK);       // gösterilen fiyat: aralığın alt ucu
+  for(const t of ['satilik','kiralik']){eff[t].durum=dur;tot[t]*=Math.exp(dur)}
+  const sm2=bs?bs*tot.satilik:null,km2=bk?bk*tot.kiralik:null; // gösterilen fiyat: piyasa aralığının ortası
   $('place').textContent=`${mah.value}, ${ilce.value} · ${tl(m2)} m² net`;
   $('sm2').innerHTML=sm2?`${tl(r100(sm2))}<small>TL</small>`:'Veri yok';
-  $('sval').textContent=sm2?`${tl(r10k(sm2*m2))} TL uygun satış fiyatı`:'';
-  $('srng').textContent=sm2?`Piyasa aralığı ${tl(r10k(sm2*m2))} – ${tl(r10k(ortS*m2*q('satilik')))} TL`:'';
+  $('sval').textContent=sm2?`${tl(r10k(sm2*m2))} TL tahmini satış fiyatı`:'';
+  $('srng').textContent=sm2?`Piyasa aralığı ${tl(r10k(sm2*m2/qS))} – ${tl(r10k(sm2*m2*qS))} TL`:'';
   $('km2').innerHTML=km2?`${tl(Math.round(km2/10)*10)}<small>TL</small>`:'Veri yok';
   $('kval').textContent=km2?`${tl(Math.round(km2*m2/500)*500)} TL / ay`:'';
-  $('krng').textContent=km2?`Piyasa aralığı ${tl(Math.round(km2*m2/500)*500)} – ${tl(Math.round(ortK*m2*q('kiralik')/500)*500)} TL`:'';
+  $('krng').textContent=km2?`Piyasa aralığı ${tl(Math.round(km2*m2/qK/500)*500)} – ${tl(Math.round(km2*m2*qK/500)*500)} TL`:'';
   $('amo').textContent=sm2&&km2?`${(sm2/(km2*12)).toLocaleString('tr-TR',{maximumFractionDigits:1})} yıl`:'–';
   $('get').textContent=sm2&&km2?`%${(km2*12/sm2*100).toLocaleString('tr-TR',{maximumFractionDigits:1})}`:'–';
   $('deg').textContent=r&&r[3]!=null?`%${r[3].toLocaleString('tr-TR')} satış`:'–';
@@ -228,8 +227,8 @@ function calc(){
   const pc=v=>{const p=(Math.exp(v)-1)*100;return `<span class="${p>0.05?'p':p<-0.05?'n':''}">${p>0?'+':''}${p.toLocaleString('tr-TR',{maximumFractionDigits:1})}%</span>`};
   const bar=v=>{const p=Math.max(-30,Math.min(30,(Math.exp(v)-1)*100)),w=Math.abs(p)/30*50;return `<i style="left:${p<0?50-w:50}%;width:${w}%;background:${p<0?'var(--neg)':'var(--pos)'}"></i>`};
   $('bars').innerHTML=`<div class="bar hdr"><span></span><span>satılık etkisi</span><span class="pct">Satılık</span><span class="pct">Kiralık</span></div>`+
-   [...FEAT,['alt','Aralığın alt ucu']].map(([k,l])=>{const a=eff.satilik[k],b=eff.kiralik[k];return `<div class="bar"><span>${l}</span><span class="track">${bar(a||0)}</span><span class="pct">${a==null?'–':pc(a)}</span><span class="pct">${b==null?'–':pc(b)}</span></div>`}).join('')+
-   `<div class="bar" style="font-weight:800"><span>Mahalle ortalamasına göre</span><span></span><span class="pct">${pc(Math.log(tot.satilik)+eff.satilik.alt)}</span><span class="pct">${pc(Math.log(tot.kiralik)+eff.kiralik.alt)}</span></div>`;
+   FEAT.map(([k,l])=>{const a=eff.satilik[k],b=eff.kiralik[k];return `<div class="bar"><span>${l}</span><span class="track">${bar(a||0)}</span><span class="pct">${a==null?'–':pc(a)}</span><span class="pct">${b==null?'–':pc(b)}</span></div>`}).join('')+
+   `<div class="bar" style="font-weight:800"><span>Mahalle ortalamasına göre</span><span></span><span class="pct">${pc(Math.log(tot.satilik))}</span><span class="pct">${pc(Math.log(tot.kiralik))}</span></div>`;
   try{localStorage.setItem('m2calc',JSON.stringify({st,ilce:ilce.value,mah:mah.value,m2:$('m2').value,yas:$('yas').value,oda:$('oda').value,banyo:$('banyo').value}))}catch(e){}
 }
 ilce.addEventListener('change',()=>{over={s:null,k:null};fillMah();calc()});

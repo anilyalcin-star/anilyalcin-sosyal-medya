@@ -1,6 +1,6 @@
 <title>Emsal ilanlar</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="claude:search" content="Girilen daireye en yakın gerçek satılık ve kiralık ilanları linkleriyle listeleyen emsal aracı. İlçe, mahalle, sokak, net m², oda, bina yaşı ve kat seçilince en benzer evler haritada ve listede görünür; fiyatları girilen evin ölçülerine çevrilip uygun fiyat ve emsal aralığı hesaplanır.">
+<meta name="claude:search" content="Girilen daireye en yakın gerçek satılık ve kiralık ilanları linkleriyle listeleyen emsal aracı. İlçe, mahalle, sokak, net m², oda, bina yaşı ve kat seçilince en benzer evler haritada ve listede görünür; fiyatları girilen evin ölçülerine çevrilip fiyat ve emsal aralığı hesaplanır.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -213,11 +213,11 @@ function yaz(){
  const {ev,S,K,c}=son,yerAd=st.yer?(st.sokak?kisalt(st.sokak)+' yakını':'haritada işaretli yer'):st.sokak?kisalt(st.sokak):'mahalle geneli',ma=mahAd(st.ilce,ev.mah),il=G.ilce[st.ilce].ad;
  const oz=`${tl(ev.net)} m² net · ${st.oda} · ${ev.ya<1?'sıfır bina':tl(ev.ya)+' yaş'} · ${['ara kat','bahçe / zemin kat','yüksek giriş','en üst kat'][ev.kt]}`;
  $('place').textContent=`${ma}, ${il} · ${yerAd}`;$('ozet').textContent=oz;$('evozet').innerHTML=`<b>${esc(ma)}, ${esc(yerAd)}</b><br>${esc(oz)}`;
- $('lab').textContent=st.tur?'Emsallere göre uygun kira':'Emsallere göre uygun satış fiyatı';
+ $('lab').textContent=st.tur?'Emsallere göre kira':'Emsallere göre satış fiyatı';
  const D=c?durumE(ev,Math.exp(c[1])):1;son.D=D;
  if(!c){$('alt').textContent='Emsal yok';$('rng').textContent='Bu bölgede bu türde ilan bulunamadı.';$('kv').innerHTML='';$('uyari').hidden=true;$('liste').innerHTML='';$('daha').hidden=true;$('lbas').textContent='Emsaller';return}
  const P=c.map(v=>yuv(Math.exp(v)*ev.net*D));
- $('alt').innerHTML=`${tl(P[0])}<small>${birim()}</small>`;$('rng').textContent=`Emsal aralığı ${tl(P[0])} – ${tl(P[2])}${birim()}, ortası ${tl(P[1])}`;
+ $('alt').innerHTML=`${tl(P[1])}<small>${birim()}</small>`;$('rng').textContent=`Emsal aralığı ${tl(P[0])} – ${tl(P[2])}${birim()}`;
  const ds=K.map(r=>r.d),gn=K.map(r=>gunSay(r.e)),dus=K.map(r=>r.e.gecmis?r.e.gecmis[r.e.gecmis.length-1][1]/r.e.gecmis[0][1]-1:0).filter(x=>x<-.004);
  $('kv').innerHTML=`<div><b>${K.length} ev</b><span>${ev.yer?`en yakını ${uz(Math.min(...ds))}, en uzağı ${uz(Math.max(...ds))} uzakta`:`${K.filter(r=>r.e.ilce===ev.ilce&&r.e.mah===ev.mah).length} tanesi aynı mahallede`}</span></div><div><b>${tl(ort(gn))} gün</b><span>bu ilanların ortanca yayında kalma süresi</span></div><div><b>${dus.length} ev</b><span>${dus.length?`ilk fiyatını düşürmüş, ortanca indirim %${(-ort(dus)*100).toLocaleString('tr-TR',{maximumFractionDigits:1})}`:'fiyat düşürmüş; ilk fiyatlar duruyor'}</span></div>`;
  const iyi=K.filter(r=>r.q<12).length,ud=ort(ds);let u='';
@@ -247,7 +247,7 @@ function nasilYaz(){const t=G.test||{},N=G.ev;$('nasil').innerHTML=[
  `Kaynak: emlakjet’te yayında olan İstanbul daire ilanları (${tl(G.ilan)} ilan, ${G.tarihYazi}). Aynı evin farklı emlakçılardaki ilanları birleştirildi: ${tl(N[0])} satılık, ${tl(N[1])} kiralık ev.${G.ucuz?` Beylikdüzü ve Esenyurt’ta fiyatı gerçekçi olmayan ${tl(G.ucuz)} ucuz ev alınmadı.`:''}`,
  'Emsal seçimi: evin yerine uzaklık, net m², oda, bina yaşı ve kata göre en benzer 12 ev. Hisseli ve arsa tapulu evler alınmaz, aynı binadaki benzer daireler tek emsal sayılır.',
  'Çevirme: her ilanın fiyatı büyüklük, oda, yaş, kat, banyo, ısıtma, asansör, site ve manzara farklarına göre senin evine uyarlanır. Yapılı evde %3; tadilat gerekli satılık evde %3 ve net m² başına 12.000 TL düşülür.',
- 'Büyük yazan fiyat, çevrilmiş fiyatların alt çeyreğidir: benzer evlerin yaklaşık dörtte üçü bunun üstünde isteniyor.',
+ 'Büyük yazan fiyat, çevrilmiş fiyatların ortasıdır: benzer evlerin yarısı bunun altında, yarısı üstünde isteniyor. Aralık, ortadaki yarıyı gösterir.',
  t.s?`Test: ${tl(t.n)} gerçek evin fiyatı kendi ilanı saklanarak tahmin edildi; ortanca sapma satılıkta %${t.s.toLocaleString('tr-TR')}, kiralıkta %${t.k.toLocaleString('tr-TR')}.`:'',
  'Bunlar ilanlarda istenen fiyatlardır, tapudaki satış fiyatı değildir. sahibinden.com ilanları bu listede yoktur.'].filter(Boolean).map(x=>`<li>${esc(x)}</li>`).join('');
  $('sig').textContent=`Veri: emlakjet ilanları, ${G.tarihYazi}. Bu sayfa senin çalışman için: içinde başka emlakçıların ilanları var, müşteriye m² hesaplayıcıyı gönder.`}
