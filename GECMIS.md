@@ -169,3 +169,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Mahalleye asılacak tanıtım brandası tasarlandı (300x100 cm, "Karar sizin, gerisi bende.", Boğaz Köprüsü fotoğrafı, rehbere kaydeden QR, www.anilyalcin.com). Krem zeminli eski reklam düzenini beğenmedi ("bu kötü"); koyu turkuaz + altın sarısı kullanıldı. Kaynak araclar/branda/.
 - Branda Century 21 renklerine çevrildi, ofisin resmî logosu eklendi (Anıl: "Century 21 noktanın logosu ve renklerini kullan"). Altın ve antrasit zeminli iki seçenek gönderildi; seçim bekleniyor.
 - Branda yazısı değişti: "Karar sizin, gerisi bende" beğenilmedi, yerine "Komşunuza güvenin. Evinizi birlikte, değerinde satalım." yazıldı. Tasarımı beğendi; altın ve antrasit seçenekler gönderildi.
+- Anıl "Komşunuza güvenin." yazısını da değiştirtti. Araştırılıp üç farklı yapıda metin brandaya yerleştirildi: “Ev alma, komşu al” / “Bizim ev ne kadar eder?” / Önce çay, sonra fiyat. Seçim bekleniyor.
