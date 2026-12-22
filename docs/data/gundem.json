@@ -1,16 +1,21 @@
 {
-  "tarih": "2026-12-20",
-  "tarihYazi": "20 Aralık 2026",
+  "tarih": "2026-12-22",
+  "tarihYazi": "22 Aralık 2026",
   "paragraflar": [
-    "Aralık ayında yenilenen konut ve iş yeri kira sözleşmelerinde yasal artış sınırı yüzde 31,13 oldu. Bu oran bir önceki aya göre 0,10 puan geriledi; kira artışları yavaş yavaş yumuşuyor.",
-    "Konut kredisinde en düşük aylık faiz oranı yüzde 2,84 ile kamu bankalarında. 3 milyon TL, 120 ay vadeli bir kredinin aylık taksiti bankaya göre yaklaşık 88 bin ile 100 bin TL arasında değişiyor. Kredi düşünenler için bankaları karşılaştırmak ciddi fark yaratıyor.",
+    "Ticaret Bakanlığı ile emlak odaları, bir konutun satış ilanının Elektronik İlan Doğrulama Sistemi'ne yalnızca tek yetkili emlak ofisi tarafından girilmesi konusunda uzlaştı. Taslak modele göre yetki verilen ofis evi üç ay içinde satamazsa yetki kendiliğinden düşecek. Düzenleme henüz yürürlüğe girmedi; amaç aynı evin internette farklı fiyatlarla görünmesinin önüne geçmek ve hem alıcıya hem satıcıya daha net bir süreç sunmak.",
+    "Merkez Bankası 10 Aralık'taki yılın son toplantısında politika faizini yüzde 36'da sabit tuttu. Konut kredisinde en düşük aylık faiz oranı yüzde 2,84 ile kamu bankalarında ve son günlerde bankaların oranlarında değişiklik olmadı. Kredi düşünenler için bankaları karşılaştırmak hâlâ ciddi fark yaratıyor.",
+    "Aralık ayında yenilenen konut ve iş yeri kira sözleşmelerinde yasal artış sınırı yüzde 31,13. Bu oran bir önceki aya göre 0,10 puan geriledi; kira artışları yavaş yavaş yumuşuyor.",
     "Türkiye genelinde kasım ayında 130 bin 167 konut satıldı. Toplam satışlar geçen yılın aynı ayına göre yüzde 11,4 azalsa da kredili satışlar yükseldi; finansmana erişebilen alıcılar piyasada aktif.",
     "İstanbul'da konut fiyatları bir yılda yüzde 24,3 arttı. Evini satmayı düşünenler için evin bugünkü değerini doğru bilmek, doğru fiyatla daha hızlı satış anlamına geliyor."
   ],
   "kaynaklar": [
+    {"ad": "Emlak Manşet", "url": "https://www.emlakmanset.com/emlak-ilanlarinda-tek-yetkili-ve-3-ay-donemi-hazirlaniyor.html"},
+    {"ad": "Emlak Haber Ajansı", "url": "https://www.emlakhaberajansi.com/emlak-ilanlarinda-tek-yetkili-ve-3-ay-donemi-hazirlaniyor.html"},
+    {"ad": "Kocaeli Gazetesi", "url": "https://www.kocaeligazetesi.com.tr/haber/29375030/evini-satacak-milyonlari-ilgilendiriyor-emlak-ilanlarinda-3-ay-sarti-gundemde"},
+    {"ad": "QNB Invest (TCMB faiz kararı)", "url": "https://www.qnbinvest.com.tr/investodak/qnbarastirma/tcmb-aralik-ayi-faiz-kararini-acikladi-politika-faizi-36da-sabit-tutuldu"},
+    {"ad": "Gazete Kritik (TCMB faiz kararı)", "url": "https://www.gazetekritik.com/ekonomi/merkez-bankasi-son-faiz-kararini-acikladi-politika-faizi-yuzde-36-seviyesinde-korundu/417549"},
+    {"ad": "Kamu1 konut kredisi oranları", "url": "https://www.kamu1.net/kredi-faiz-oranlari/konut-kredisi"},
     {"ad": "Memurlar.net (TÜİK)", "url": "https://www.memurlar.net/haber/1185985/aralik-2026-kira-artis-orani-yuzde-31-13-oldu.html"},
-    {"ad": "Emlak Manşet", "url": "https://www.emlakmanset.com/3-milyon-tl-konut-kredisi-20-aralik-2026-kamu-ve-ozel-makasi.html"},
-    {"ad": "Emlak Haber Ajansı", "url": "https://www.emlakhaberajansi.com/3-milyon-tl-konut-kredisi-20-aralik-2026-kamu-ve-ozel-makasi.html"},
     {"ad": "Ekonomi Politikası", "url": "https://ekonomipolitikasi.com.tr/gayrimenkul-sektoru-haftanin-gundemini-belirledi-2/"},
     {"ad": "EmlakDream", "url": "https://www.emlakdream.com/gayrimenkul-sektorunde-haftanin-gundemi-konut-fiyatlarinda-reel-kayip-insaatta-daralma-ve-donusum-destekleri-one-cikti/"}
   ]
