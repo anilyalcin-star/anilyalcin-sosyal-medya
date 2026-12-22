@@ -1,7 +1,8 @@
-/* Yumuşak kaydırma ve sahne geçişleri: Lenis + GSAP ScrollTrigger */
+/* Yumuşak kaydırma ve sahne geçişleri: Lenis + GSAP. Panelli sayfada (panel.js) efektler panel ya da sekme açılınca oynar. */
 (function () {
   var azHareket = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var perde = document.getElementById('perde');
+  var panelli = !!document.querySelector('.panel, .sp');
   function perdeKaldir() { if (perde) perde.classList.add('git'); }
   if (azHareket || !window.gsap || !window.ScrollTrigger || !window.Lenis) { perdeKaldir(); return; }
 
@@ -18,7 +19,7 @@
   // sayfa içi bağlantılar yumuşak gitsin
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href^="#"]');
-    if (!a) return;
+    if (!a || panelli) return;
     var id = a.getAttribute('href');
     if (id.length < 2) { e.preventDefault(); lenis.scrollTo(0, { duration: 1.4 }); return; }
     var hedef = document.querySelector(id);
@@ -33,7 +34,7 @@
 
   // 2. Menü: aşağı inerken gizlen, yukarı çıkarken görün
   var hd = document.querySelector('header');
-  if (hd) {
+  if (hd && !panelli) {
     var son = 0;
     lenis.on('scroll', function (l) {
       var y = l.scroll;
@@ -62,7 +63,25 @@
     })(el);
   }
 
-  var basliklar = gsap.utils.toArray('h1, h2');
+  // Panelli sayfa: açılan panelin başlığı kelime kelime, kartları akarak gelir
+  var SAHNE = '.eyebrow, .lead, .sub, .ticks, .award-chip, .me, .kutu > a, .fay, .lead-box, .acd, .sek, .kq, .res, .afford, .ktab-w, .rates, .news, .mkt > div, .gv, .ld, .more-in, .alarm, .ab-t > p, .ph, .vm > div, .soz > *, .yon-k, .faq details, .cc, .save, .map > *, .soc, .stats .in > *, .story > p, .big, .cta, .poster, .grid > .card, .tl > div';
+  function sahne(el, ilk) {
+    var h = gsap.utils.toArray(el.querySelectorAll('h1, h2')).filter(function (x) { return x.offsetParent; });
+    var k = gsap.utils.toArray(el.querySelectorAll(SAHNE)).filter(function (x) { return x.offsetParent; });
+    var g = ilk ? 0.45 : 0;
+    h.forEach(function (x) {
+      bol(x);
+      gsap.fromTo(x.querySelectorAll('.ki'), { yPercent: 115, rotate: 3 }, { yPercent: 0, rotate: 0, duration: 0.85, ease: 'expo.out', stagger: 0.035, delay: g, overwrite: true });
+    });
+    gsap.fromTo(k, { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.65, ease: 'power3.out', stagger: { each: 0.04, amount: Math.min(0.45, k.length * 0.04) }, delay: g + 0.05, overwrite: true, clearProps: 'transform,opacity' });
+  }
+  if (panelli) {
+    window.addEventListener('panel', function (e) { sahne(e.detail); requestAnimationFrame(function () { lenis.resize(); }); });
+    var acik = document.querySelector('.panel.on') || document.querySelector('main');
+    if (acik) sahne(acik, true);
+  }
+
+  var basliklar = panelli ? [] : gsap.utils.toArray('h1, h2');
   basliklar.forEach(function (h) {
     bol(h);
     var ic = h.querySelectorAll('.ki');
@@ -81,6 +100,7 @@
     });
   });
 
+  if (!panelli) {
   // 4. Küçük yazılar ve kartlar akarak gelsin
   gsap.utils.toArray('.eyebrow, .lead, .hero p.sub, .ticks, .award-chip, .me, .story > p, .big').forEach(function (el) {
     var ilk = el.closest('.hero');
@@ -110,6 +130,7 @@
   });
   var kutu = document.querySelector('.lead-box');
   if (kutu) gsap.from(kutu, { y: 60, opacity: 0, duration: 1.2, ease: 'expo.out', delay: 0.7 });
+  }
 
   // 7. Düğmeler imleci hafifçe takip etsin (masaüstü)
   if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
