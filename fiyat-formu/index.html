@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <meta name="description" content="Evinizin doğru fiyatını emsallere dayanarak hesaplayabilmem için kısa bilgi formu. Ücretsiz değerleme · Anıl Yalçın, Century 21 Nokta">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Dairenizin doğru fiyatı için bilgi formu · Anıl Yalçın">
+<meta property="og:title" content="Dairenizin değerini birlikte bulalım · Anıl Yalçın">
 <meta property="og:description" content="Ücretsiz değerleme · Century 21 Nokta · Birkaç dakikada doldurun, yazdıklarınız otomatik kaydedilir.">
 <meta property="og:url" content="https://anilyalcin-star.github.io/anilyalcin-sosyal-medya/fiyat-formu/">
 <meta property="og:image" content="https://anilyalcin-star.github.io/anilyalcin-sosyal-medya/fiyat-formu/onizleme.jpg">
@@ -59,8 +59,8 @@ textarea{min-height:76px;resize:vertical}
 <body>
 <div class="w">
  <div class="bas"><img class="l" src="c21.svg" alt="Century 21"><div class="r"><div><b>Anıl Yalçın</b><span>Century 21 Nokta</span></div><img src="anil.jpg" alt=""></div></div>
- <h1 id="selam">Dairenizin doğru fiyatı için bilgi formu</h1>
- <p class="giris">Evinizin değerini emsallere dayanarak hesaplayabilmem için birkaç kısa soru. Yazdıklarınız <b>otomatik kaydedilir</b>; bilmediğinizi boş bırakabilirsiniz.</p>
+ <h1 id="selam">Dairenizin değerini birlikte bulalım</h1>
+ <p class="giris">Birkaç kısa soruyu yanıtlayın, emsalleri inceleyip çalışmanızı hazırlayayım. Yazdıklarınız <b>otomatik kaydedilir</b>; emin olmadıklarınızı boş bırakabilirsiniz.</p>
 
 <form id="f" autocomplete="on" novalidate>
  <div class="kart"><h2><i>✓</i>SİZ</h2>
@@ -97,9 +97,9 @@ textarea{min-height:76px;resize:vertical}
   <div class="alan"><label class="a">Ne kadar sürede satılmasını istiyorsunuz?</label><div class="sec" data-n="Satış zamanı" data-tek="1" data-c="Hemen|1 ay içinde|3 ay içinde|Acelem yok"></div></div>
  </div>
 
- <div class="kutu"><b>Fotoğraflar:</b> Her odadan birer fotoğrafı WhatsApp'tan <b>0 536 321 29 96</b> numarasına gönderebilirsiniz.</div>
+ <div class="kutu"><b>Fotoğraflar:</b> Her odadan birer kare çekip WhatsApp'tan <b>0 536 321 29 96</b> numarasına gönderebilirsiniz.</div>
  <button class="gonder" type="submit">Formu tamamla ve gönder</button>
- <p class="alt">Bilgileriniz yalnızca fiyat çalışması için kullanılır ve yalnızca Anıl Yalçın tarafından görülür.<br><a href="tel:+905363212996">0 536 321 29 96</a> · <a href="mailto:anil.yalcin@century21.com.tr">anil.yalcin@century21.com.tr</a></p>
+ <p class="alt">Bilgilerinizi yalnızca ben görürüm, fiyat çalışması dışında kullanmam.<br><a href="tel:+905363212996">0 536 321 29 96</a> · <a href="mailto:anil.yalcin@century21.com.tr">anil.yalcin@century21.com.tr</a></p>
 </form>
  <div class="tesek" id="tesek"><h2>Teşekkürler!</h2><p class="giris">Bilgileriniz bana ulaştı. Fiyat çalışmasını hazırlayıp en kısa sürede size döneceğim.<br><br><b>Anıl Yalçın</b> · 0 536 321 29 96</p></div>
 </div>
@@ -123,7 +123,7 @@ const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzkVwTai5QYYeIW5PH3k
  function ilanGoster(){const e=f.querySelector('input[name="Daha önce ilanda"][value="Evet"]');document.getElementById('ilanFiyat').style.display=(e&&e.checked)?'block':'none';}
  f.addEventListener('change',ilanGoster);f.addEventListener('click',()=>setTimeout(ilanGoster,0));
  // kişiye özel selam: ?ad=Ahmet
- try{const ad=new URLSearchParams(location.search).get('ad');if(ad){const t=ad.replace(/[<>]/g,'').slice(0,40);document.getElementById('selam').textContent='Merhaba '+t+', dairenizin doğru fiyatı için bilgi formu';}}catch(e){}
+ try{const ad=new URLSearchParams(location.search).get('ad');if(ad){const t=ad.replace(/[<>]/g,'').slice(0,40);document.getElementById('selam').textContent='Merhaba '+t+', dairenizin değerini birlikte bulalım';}}catch(e){}
  const LS='c21_fiyat_formu_v3';
  let id='';
  try{const s=JSON.parse(localStorage.getItem(LS)||'{}');id=s.id||'';if(s.v)geriYukle(s.v);}catch(e){}
