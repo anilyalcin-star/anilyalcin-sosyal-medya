@@ -42,7 +42,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 ## Görsel tarzı
 - Siyah zemin istemiyor; renkli olsun. Century 21 renkleri: altın #beaf87, antrasit #252526, beyaz.
 - Gerçek Century 21 logosu: araclar/varlik/c21.svg (altın), c21-koyu.svg, c21-beyaz.svg.
-- RESMÎ OFİS LOGOSU (C21 amblemi + CENTURY 21 + Nokta Gayrimenkul; century21.com.tr/ofisler/nokta): araclar/varlik/nokta-altin.svg, nokta-koyu.svg, nokta-beyaz.svg. Basılı işlerde (branda, tabela, kartvizit) bu logo ve yalnız altın #beaf87, antrasit #252526, beyaz kullanılır (Anıl 22 Aralık).
+- RESMÎ OFİS LOGOSU (C21 amblemi + CENTURY 21 + Nokta Gayrimenkul; century21.com.tr/ofisler/nokta): araclar/varlik/nokta-altin.svg, nokta-koyu.svg, nokta-beyaz.svg. Basılı işlerde (branda, tabela, kartvizit) bu logo ve yalnız altın #beaf87, antrasit #252526, beyaz kullanılır (Anıl 22 Aralık). Mahalle tanıtımında mesaj KOMŞU ve GÜVEN üzerine kurulur (Anıl: "güven dedim komşu dedim"); branda yazısı "Komşunuza güvenin.", kaynak araclar/branda/.
 - Fotoğrafı her görselde: araclar/varlik/anil.jpg
 - Her gün farklı stil; aynı tarzı tekrar etme. Stiller: araclar/stiller/{kapak,gundem,renkli,blok,manset,klasik}.
 - ÇEŞİTLİLİK KURALI (Anıl 9 Aralık'ta "hep aynı renk, aynı yazı, aynı stil" diye haklı olarak uyardı):
