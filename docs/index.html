@@ -348,8 +348,8 @@ footer p{margin:0 0 6px}
   body{padding-bottom:74px}
 }
 </style>
-<link rel="stylesheet" href="css/hareket.css?v=22ara2">
-<link rel="stylesheet" href="css/panel.css?v=22ara2">
+<link rel="stylesheet" href="css/hareket.css?v=23ara">
+<link rel="stylesheet" href="css/panel.css?v=23ara">
 </head>
 <body>
 <div id="perde" aria-hidden="true"><img src="img/c21-beyaz.svg" alt=""></div>
@@ -460,18 +460,19 @@ footer p{margin:0 0 6px}
         <h3 class="only t-al">İçinize sinen evi birlikte bulalım</h3>
         <h3 class="only t-kira">Kirası da kiracısı da içinize sinsin</h3>
         <p class="only t-sat">Birkaç bilgi yeterli. Çalışmamı hazırlayıp sizi arayayım, ücreti yok.</p>
-        <p class="only t-al">Bütçenizi ve düşündüğünüz bölgeyi yazın, seçenekleri size ileteyim.</p>
+        <p class="only t-al">Nasıl bir ev istediğinizi anlatın, uygun seçenekleri size ileteyim.</p>
         <p class="only t-kira">Dairenizi kısaca anlatın, süreci beraber planlayalım.</p>
         <div class="fa fa1">
-          <p class="adim" style="--y:50%"><span class="only t-sat t-kira">1 / 2 · Konum ve özellikler</span><span class="only t-al">1 / 2 · Beklentiniz</span></p>
+          <p class="adim ad1"><span class="only t-sat t-kira">1 / 2 · Konum ve özellikler</span><span class="only t-al">1 / 3 · Konum ve bütçe</span></p>
         <div class="two">
           <div><label for="f-ilce">İlçe</label><input id="f-ilce" name="İlçe"></div>
           <div><label for="f-mah">Mahalle</label><input id="f-mah" name="Mahalle" placeholder="İsteğe bağlı"></div>
         </div>
         <div class="two">
           <div class="only t-sat t-kira"><label for="f-m2">Net m²</label><input id="f-m2" name="Net m²" inputmode="numeric" data-sayi="1" placeholder="Örn. 95"></div>
-          <div class="only t-al"><label for="f-butce">Bütçe (TL)</label><input id="f-butce" name="Bütçe" inputmode="numeric" data-para="1" placeholder="Örn. 10.000.000"></div>
-          <div><label for="f-oda">Oda sayısı</label><select id="f-oda" name="Oda"><option value="">Seçin</option><option>1+1</option><option>2+1</option><option>3+1</option><option>4+1</option><option>5+1 ve üzeri</option></select></div>
+          <div class="only t-al"><label for="f-bmin">Bütçe, en az (TL)</label><input id="f-bmin" inputmode="numeric" data-para="1" placeholder="İsteğe bağlı"></div>
+          <div class="only t-al"><label for="f-butce">Bütçe, en çok (TL)</label><input id="f-butce" inputmode="numeric" data-para="1" placeholder="Örn. 10.000.000"></div>
+          <div class="only t-sat t-kira"><label for="f-oda">Oda sayısı</label><select id="f-oda" name="Oda"><option value="">Seçin</option><option>1+1</option><option>2+1</option><option>3+1</option><option>4+1</option><option>5+1 ve üzeri</option></select></div>
         </div>
         <div class="two">
           <div class="only t-sat t-kira"><label for="f-yas">Bina yaşı</label><select id="f-yas" name="Bina yaşı"><option value="">Seçin</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option value="6-10 yıl">6-10</option><option value="11-15 yıl">11-15</option><option value="16-20 yıl">16-20</option><option value="21-25 yıl">21-25</option><option value="26-30 yıl">26-30</option><option>31 ve üzeri</option></select></div>
@@ -479,10 +480,21 @@ footer p{margin:0 0 6px}
           <div><label for="f-zam">Ne zaman?</label><select id="f-zam" name="Zaman"><option value="">Seçin</option><option>Hemen</option><option>1 ay içinde</option><option>3 ay içinde</option><option>Acelem yok</option></select></div>
         </div>
         <div class="only t-sat t-kira"><label for="f-dur">Evin durumu</label><select id="f-dur" name="Dairenin durumu"><option value="">Seçin</option><option>Yeni / yapılı</option><option>Bakımlı</option><option>Tadilat gerekli</option></select></div>
+        <div class="only t-al"><fieldset class="cs"><legend>Kaç oda olsun? <small>Birden fazla seçebilirsiniz</small></legend><div class="cps"><label class="cp"><input type="checkbox" name="Oda" value="1+1"><span>1+1</span></label><label class="cp"><input type="checkbox" name="Oda" value="2+1"><span>2+1</span></label><label class="cp"><input type="checkbox" name="Oda" value="3+1"><span>3+1</span></label><label class="cp"><input type="checkbox" name="Oda" value="4+1"><span>4+1</span></label><label class="cp"><input type="checkbox" name="Oda" value="5+1 ve üzeri"><span>5+1 ve üzeri</span></label></div></fieldset></div>
           <button class="btn b-dark" type="button" id="f-ileri">Devam et</button>
         </div>
+        <div class="fa fa3"><div class="only t-al">
+          <p class="adim" style="--y:66%"><span>2 / 3 · Evin özellikleri</span></p>
+          <fieldset class="cs"><legend>Bina yaşı <small>Birden fazla seçebilirsiniz</small></legend><div class="cps"><label class="cp"><input type="checkbox" name="Bina yaşı" value="0-5 yıl"><span>0-5</span></label><label class="cp"><input type="checkbox" name="Bina yaşı" value="6-10 yıl"><span>6-10</span></label><label class="cp"><input type="checkbox" name="Bina yaşı" value="11-15 yıl"><span>11-15</span></label><label class="cp"><input type="checkbox" name="Bina yaşı" value="16-20 yıl"><span>16-20</span></label><label class="cp"><input type="checkbox" name="Bina yaşı" value="21-25 yıl"><span>21-25</span></label><label class="cp"><input type="checkbox" name="Bina yaşı" value="26-30 yıl"><span>26-30</span></label><label class="cp"><input type="checkbox" name="Bina yaşı" value="31 ve üzeri"><span>31 ve üzeri</span></label></div></fieldset>
+          <fieldset class="cs"><legend>Hangi katlarda olsun? <small>Birden fazla seçebilirsiniz</small></legend><div class="cps"><label class="cp"><input type="checkbox" name="İstenen kat" value="Bahçe / giriş kat"><span>Bahçe / giriş</span></label><label class="cp"><input type="checkbox" name="İstenen kat" value="1-3. kat"><span>1-3</span></label><label class="cp"><input type="checkbox" name="İstenen kat" value="4-6. kat"><span>4-6</span></label><label class="cp"><input type="checkbox" name="İstenen kat" value="7-10. kat"><span>7-10</span></label><label class="cp"><input type="checkbox" name="İstenen kat" value="11. kat ve üzeri"><span>11 ve üzeri</span></label><label class="cp"><input type="checkbox" name="İstenen kat" value="En üst kat"><span>En üst kat</span></label></div></fieldset>
+          <fieldset class="cs yan"><legend>Balkon olsun mu?</legend><div class="cps"><label class="cp"><input type="radio" name="Balkon" value="Olsun"><span>Olsun</span></label><label class="cp"><input type="radio" name="Balkon" value="Fark etmez"><span>Fark etmez</span></label></div></fieldset>
+          <fieldset class="cs yan"><legend>Otopark olsun mu?</legend><div class="cps"><label class="cp"><input type="radio" name="Otopark" value="Olsun"><span>Olsun</span></label><label class="cp"><input type="radio" name="Otopark" value="Fark etmez"><span>Fark etmez</span></label></div></fieldset>
+          <fieldset class="cs yan"><legend>Asansör olsun mu?</legend><div class="cps"><label class="cp"><input type="radio" name="Asansör" value="Olsun"><span>Olsun</span></label><label class="cp"><input type="radio" name="Asansör" value="Fark etmez"><span>Fark etmez</span></label></div></fieldset>
+          <label for="f-not">Not</label><textarea id="f-not" name="Not" rows="2" maxlength="600" placeholder="Örn. Metroya yakın, Marmaray'a yakın olmalı"></textarea>
+          <div class="ikili"><button class="btn b-out geri2" type="button" id="f-geri3">Geri</button><button class="btn b-dark" type="button" id="f-ileri3">Devam et</button></div>
+        </div></div>
         <div class="fa fa2">
-          <p class="adim" style="--y:100%"><span>2 / 2 · Size nasıl ulaşayım?</span></p>
+          <p class="adim" style="--y:100%"><span><span class="only t-sat t-kira">2 / 2 · Size nasıl ulaşayım?</span><span class="only t-al">3 / 3 · Size nasıl ulaşayım?</span></span></p>
         <div class="two">
           <div><label for="f-ad">Ad soyad</label><input id="f-ad" name="Ad soyad" autocomplete="name"></div>
           <div><label for="f-tel">Telefon</label><input id="f-tel" name="Telefon" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx"></div>
@@ -852,19 +864,27 @@ footer p{margin:0 0 6px}
  const talep=document.getElementById('talep'),okk=document.getElementById('f-ok');
  function adim(n){f.dataset.a=n;err.style.display='none';if(innerWidth<681&&talep.classList.contains('on'))f.scrollIntoView({block:'start'});}
  function sekme(t){f.dataset.t=t;talep.dataset.t=t;tabs.forEach(b=>b.setAttribute('aria-selected',String(b.dataset.t===t)));
-  if(okk.style.display==='block'){okk.style.display='none';f.style.display='';document.querySelector('.tabs').style.display='';f.querySelectorAll('button[type=submit]').forEach(b=>{b.disabled=false;b.textContent=b.dataset.ad;});f.dataset.a='1';}}
+  if(okk.style.display==='block'){okk.style.display='none';f.style.display='';document.querySelector('.tabs').style.display='';f.querySelectorAll('button[type=submit]').forEach(b=>{b.disabled=false;b.textContent=b.dataset.ad;});f.dataset.a='1';}
+  if(t!=='al'&&f.dataset.a==='o')f.dataset.a='1';}
  f.querySelectorAll('button[type=submit]').forEach(b=>b.dataset.ad=b.textContent);
- document.getElementById('f-ileri').addEventListener('click',()=>{adim('2');document.getElementById('f-ad').focus({preventScroll:true});});
- document.getElementById('f-geri').addEventListener('click',()=>adim('1'));
+ // ev arayanlarda 3 adım (konum ve bütçe, özellikler, iletişim), diğerlerinde 2 adım
+ const SIRA=()=>f.dataset.t==='al'?['1','o','2']:['1','2'];
+ function ileri(){const s=SIRA(),n=s[s.indexOf(f.dataset.a)+1]||'2';adim(n);if(n==='2')document.getElementById('f-ad').focus({preventScroll:true});}
+ function geri(){const s=SIRA();adim(s[Math.max(0,s.indexOf(f.dataset.a)-1)]);}
+ ['f-ileri','f-ileri3'].forEach(i=>document.getElementById(i).addEventListener('click',ileri));
+ ['f-geri','f-geri3'].forEach(i=>document.getElementById(i).addEventListener('click',geri));
  window.addEventListener('talep',e=>sekme(e.detail));
  tabs.forEach(b=>b.addEventListener('click',()=>sekme(b.dataset.t)));
  document.querySelectorAll('[data-tab]').forEach(a=>a.addEventListener('click',()=>sekme(a.dataset.tab)));
 
  function hata(m){err.innerHTML=m;err.style.display='block';}
  f.addEventListener('submit',e=>{e.preventDefault();
-  if(f.dataset.a==='1')return adim('2'); // ilk adımda Enter'a basılırsa ikinci adıma geçer
+  if(f.dataset.a!=='2')return ileri(); // Enter'a basılırsa sonraki adıma geçer
   const a={'Talep türü':ADLAR[f.dataset.t]};
-  f.querySelectorAll('input[name],select[name]').forEach(el=>{const o=el.closest('.only');if(o&&getComputedStyle(o).display==='none')return;a[el.name]=el.value.trim();});
+  f.querySelectorAll('input[name],select[name],textarea[name]').forEach(el=>{const o=el.closest('.only');if(o&&getComputedStyle(o).display==='none')return;
+   if(/^(checkbox|radio)$/.test(el.type)){a[el.name]=a[el.name]||'';if(el.checked)a[el.name]+=(a[el.name]?', ':'')+el.value;}else a[el.name]=el.value.trim();});
+  if(f.dataset.t==='al'){let x=document.getElementById('f-bmin').value,y=document.getElementById('f-butce').value;const s=v=>+v.replace(/\D/g,'');if(x&&y&&s(x)>s(y))[x,y]=[y,x];
+   a['Bütçe']=x&&y?x+' - '+y+' TL':y?'En çok '+y+' TL':x?'En az '+x+' TL':'';}
   if(!a['Ad soyad']||a['Telefon'].replace(/\D/g,'').length<10)return hata('Lütfen adınızı ve telefon numaranızı yazın.');
   if(!document.getElementById('f-kvkk').checked)return hata('Devam etmek için aydınlatma metnini onaylayın.');
   err.style.display='none';a['Kaynak']='Web sitesi';
@@ -950,10 +970,10 @@ footer p{margin:0 0 6px}
  let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)goster(i+(d<0?1:-1));});
 })();
 </script>
-<script src="js/panel.js?v=22ara2"></script>
+<script src="js/panel.js?v=23ara"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="js/hareket.js?v=22ara2" defer></script>
+<script src="js/hareket.js?v=23ara" defer></script>
 </body>
 </html>
