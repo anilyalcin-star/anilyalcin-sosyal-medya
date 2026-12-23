@@ -87,6 +87,11 @@ nav a[aria-current=page]{opacity:1;color:var(--gold)}
 .cs.yan legend{float:left;margin:0;font-size:13px}
 .lf .two{align-items:end}
 @media(max-width:400px){.cs.yan{gap:6px}.cs.yan .cp span{padding:0 11px;font-size:14px}}
+[data-tur=s] .sk-k,[data-tur=k] .sk-s{display:none!important}
+[data-tur=k] [data-t=al] .tek{grid-template-columns:1fr}
+.cs.tur{margin:12px 0 14px}
+.cs.tur .cps{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cs.tur .cp span{min-height:50px;font-size:16px;font-weight:700}
 .fl textarea{width:100%;min-height:74px;border:1.5px solid var(--line);border-radius:10px;padding:11px 13px;font:inherit;font-size:16px;line-height:1.4;color:var(--ink);background:var(--paper);resize:vertical;display:block}
 .fl textarea:focus{outline:none;border-color:var(--gold);background:#fff}
 .ikili{display:grid;grid-template-columns:auto 1fr;gap:8px}
