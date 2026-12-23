@@ -119,6 +119,9 @@ nav a[aria-current=page]{opacity:1;color:var(--gold)}
 .yok{padding:18px 6px;color:var(--mut)}
 .yer-t{width:100%;min-height:50px;margin-top:12px;flex:none}
 @media(max-width:680px){.yer{align-items:flex-end;padding:0}.yer-k{width:100%;height:min(86svh,680px);border-radius:20px 20px 0 0;padding-bottom:calc(14px + env(safe-area-inset-bottom))}}
+/* boş bırakılan zorunlu alan */
+.fl .eks label:not(.cp),.fl .eks>legend{color:#b3261e}
+.fl .eks>input,.fl .eks>select,.fl .eks>.secd,.fl .eks .cp span{border-color:#d98a84}
 .fl textarea{width:100%;min-height:74px;border:1.5px solid var(--line);border-radius:10px;padding:11px 13px;font:inherit;font-size:16px;line-height:1.4;color:var(--ink);background:var(--paper);resize:vertical;display:block}
 .fl textarea:focus{outline:none;border-color:var(--gold);background:#fff}
 .ikili{display:grid;grid-template-columns:auto 1fr;gap:8px}
