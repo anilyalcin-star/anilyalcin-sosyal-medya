@@ -63,6 +63,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - Sözsüz, telifsiz, her seferinde farklı. TTS/robot seslendirme kesinlikle yok.
 - araclar/muzik.py stilleri: gitar, piyano_yayli, lofi, sinematik, enerjik, funk, tropikal, trap, derin_house.
 - Kullanılanlar: 9 Aralık trap, 10 Aralık sinematik (beğenilmedi) → derin_house. Her videoda bir öncekinden farklı stil seç.
+- BEĞENİLEN REELS TARZI (Anıl 23 Aralık: "Çok güzel olmuş"): 29 sn, 5 sakin sahne; üstte gerçek çekim, altta büyüyüp küçülen renkli panelde kısa başlık, bir rakam karşılaştırması (eskiden/şimdi), sonda fotoğrafı + telefon + site; sahneler müziğin ölçüsüne göre değişir. Gerçek müzik ve çekim kaynağı: Mixkit (müzik "Stock Music Free License", atıfsız; çekimde yalnız "Free License", "Restricted" ticari kullanıma kapalı). Renk, font, yerleşim her seferinde yine değişir. Kullanılan gerçek parçalar: "Inspired" (Kevin MacLeod), "Driving Ambition" (Ahjay Stelino).
 - Anıl "hep aynı müzik" demeyi sevmiyor; değiştir, eğlenceli olanları da kullan.
 
 ## Paylaşım altyapısı
