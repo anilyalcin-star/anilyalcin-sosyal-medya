@@ -180,3 +180,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - "Ev arıyorum" formunun başına Satılık / Kiralık seçimi eklendi (Anıl sordu, unutulmuştu); sekme adı "Almak" → "Ev aramak".
 - Site formlarında ilçe ve mahalle listeden seçiliyor (Anıl: "isteğe bağlı olmasın, seçenek sun, birden fazla işaretleyebilsin, en yukarıda tümü"). Ev arayanda çoklu + Tümü, satış/kiraya vermede tek seçim. Mahalle listesi TÜİK (961), PTT listesiyle karşılaştırıldı. Bütçe kutularına örnek tutar yazıldı.
 - "Ev arıyorum" formunda not dışında bütün alanlar zorunlu oldu, tuvalet sayısı eklendi; bina yaşı, kat ve tuvalete "Fark etmez" seçeneği kondu (Anıl'ın isteği: boş geçilemesin).
+- Site uygulama olarak telefona yüklenebilir hâle geldi (iPhone: Ana Ekrana Ekle, Android: Uygulamayı yükle). Yükleme sayfası #uygulama. Mağaza sürümü için Anıl'a koşullar anlatıldı, kararı bekleniyor.

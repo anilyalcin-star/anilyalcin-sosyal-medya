@@ -11,6 +11,11 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#252526">
 <link rel="icon" href="img/c21.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/uyg/apple.png">
+<meta name="apple-mobile-web-app-title" content="Anıl Yalçın">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -350,8 +355,8 @@ footer p{margin:0 0 6px}
   body{padding-bottom:74px}
 }
 </style>
-<link rel="stylesheet" href="css/hareket.css?v=23ara4">
-<link rel="stylesheet" href="css/panel.css?v=23ara4">
+<link rel="stylesheet" href="css/hareket.css?v=23ara5">
+<link rel="stylesheet" href="css/panel.css?v=23ara5">
 </head>
 <body>
 <div id="perde" aria-hidden="true"><img src="img/c21-beyaz.svg" alt=""></div>
@@ -395,6 +400,7 @@ footer p{margin:0 0 6px}
   <a href="basarilar/">Başarılarım</a>
   <a href="#sss">Sık sorulan sorular</a>
   <a href="#iletisim">İletişim</a>
+  <a class="uyg-l" href="#uygulama">Uygulamayı yükle</a>
 </div>
 
 <div class="tick" id="tick"><div class="in">
@@ -755,6 +761,21 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
+<section class="panel" id="uygulama" data-baslik="Uygulamayı yükle">
+  <div class="in">
+    <a class="geri" href="#ana">← Ana sayfa</a>
+    <div class="uyg">
+      <img src="img/uyg/192.png" alt="" width="84" height="84">
+      <div><h2>Uygulamamı telefonunuza ekleyin</h2><p class="lead">İlanlarım, kredi hesabı ve iletişim bilgilerim ana ekranınızda dursun. Ücretsizdir, telefonunuzda çok az yer kaplar.</p></div>
+    </div>
+    <p class="uyg-not" id="uyg-son" hidden>Uygulama telefonunuzda hazır. Ana ekranınızdaki “Anıl Yalçın” simgesinden açabilirsiniz.</p>
+    <p class="uyg-not" id="uyg-ic" hidden>Sayfayı bir sosyal medya uygulamasının içinde açtınız. Yükleyebilmek için sağ üstteki menüden “Tarayıcıda aç”ı seçin.</p>
+    <div class="sek"><button data-s="ios">iPhone</button><button data-s="android">Android</button></div>
+    <div class="sp on" data-s="ios"><ol class="uyg-a"><li>Bu sayfayı <b>Safari</b> ile açın.</li><li>Ekranın altındaki <b>Paylaş</b> simgesine dokunun <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M6 11H5v10h14V11h-1"/></svg>. Göremezseniz <b>⋯</b> menüsüne bakın.</li><li>Listeden <b>Ana Ekrana Ekle</b>’yi seçin.</li><li>Sağ üstteki <b>Ekle</b>’ye dokunun.</li></ol></div>
+    <div class="sp" data-s="android"><button type="button" class="btn b-gold" id="uyg-yukle" hidden>Uygulamayı yükle</button><ol class="uyg-a" id="uyg-adim"><li>Bu sayfayı <b>Chrome</b> ile açın.</li><li>Sağ üstteki <b>⋮</b> menüsüne dokunun.</li><li><b>Ana ekrana ekle</b> ya da <b>Uygulamayı yükle</b>’yi seçin.</li><li><b>Yükle</b>’ye dokunun.</li></ol></div>
+  </div>
+</section>
+
 <section class="panel" id="iletisim" data-baslik="İletişim">
   <div class="in">
     <a class="geri" href="#ana">← Ana sayfa</a>
@@ -804,7 +825,7 @@ footer p{margin:0 0 6px}
 
 <footer class="kisa">
   <div class="in">
-    <div class="fl2"><a href="#sss">Sık sorulan sorular</a><a href="basarilar/">Başarılarım</a><a href="fiyat-formu/">Detaylı fiyat formu</a><a href="kart/">Dijital kartvizit</a><a href="mailto:anil.yalcin@century21.com.tr">anil.yalcin@century21.com.tr</a><a href="tel:+902165651075">Ofis: 0216 565 10 75</a></div>
+    <div class="fl2"><a href="#sss">Sık sorulan sorular</a><a href="basarilar/">Başarılarım</a><a href="fiyat-formu/">Detaylı fiyat formu</a><a href="kart/">Dijital kartvizit</a><a class="uyg-l" href="#uygulama">Uygulamayı yükle</a><a href="mailto:anil.yalcin@century21.com.tr">anil.yalcin@century21.com.tr</a><a href="tel:+902165651075">Ofis: 0216 565 10 75</a></div>
     <p>Bağdat Cad. Bulvar Palas Apt. B Blok No:301 Kat:1 D:4, Caddebostan, Kadıköy / İstanbul</p>
     <p>Century 21 Nokta Gayrimenkul danışmanıyım. Her ofis bağımsız olarak sahiplenilir ve işletilir.</p>
     <p>Ticaret Yetki Belge No: 3408544 · Mesleki Yeterlilik Belge No: YB0162/17UY0333-5/00/4621 · <a href="https://www.century21.com.tr/kisisel-verilerin-korunmasi-kanunu" target="_blank" rel="noopener">KVKK aydınlatma metni</a> · Boğaz fotoğrafı: Pexels</p>
@@ -989,11 +1010,12 @@ footer p{margin:0 0 6px}
  let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)goster(i+(d<0?1:-1));});
 })();
 </script>
-<script src="js/yer.js?v=23ara4"></script>
-<script src="js/panel.js?v=23ara4"></script>
+<script src="js/yer.js?v=23ara5"></script>
+<script src="js/uygulama.js?v=23ara5"></script>
+<script src="js/panel.js?v=23ara5"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="js/hareket.js?v=23ara4" defer></script>
+<script src="js/hareket.js?v=23ara5" defer></script>
 </body>
 </html>

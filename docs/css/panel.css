@@ -181,6 +181,19 @@ nav a[aria-current=page]{opacity:1;color:var(--gold)}
 .js:not([data-p=ana]) .stats{display:none}
 
 /* kısa alt bilgi */
+/* uygulama olarak yükleme */
+.uyg{display:flex;gap:20px;align-items:center;max-width:760px;margin-bottom:20px}
+.uyg img{border-radius:20px;flex:none;box-shadow:0 10px 26px rgba(37,37,38,.22)}
+.uyg .lead{margin-top:10px}
+.uyg-a{list-style:none;margin:6px 0 0;padding:0;max-width:640px;counter-reset:u;display:grid;gap:10px}
+.uyg-a li{counter-increment:u;position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 18px 15px 62px;line-height:1.5}
+.uyg-a li::before{content:counter(u);position:absolute;left:16px;top:12px;width:32px;height:32px;border-radius:50%;background:var(--gold);color:var(--ink);font-weight:800;display:grid;place-items:center}
+.uyg-a svg{width:19px;height:19px;vertical-align:-3px}
+.uyg-not{max-width:640px;background:var(--cream);border-radius:14px;padding:14px 18px;margin:0 0 16px;font-weight:600}
+.uyg-not[hidden],#uyg-yukle[hidden],.uyg-a[hidden]{display:none}
+#uyg-yukle{min-height:56px;font-size:17px;padding:0 30px}
+.uygulamada .uyg-l{display:none!important}
+@media(max-width:680px){html:not(.uygulamada) .fl2 a.uyg-l{display:inline-block!important}.uyg{align-items:flex-start;gap:14px}.uyg img{width:62px;height:62px;border-radius:15px}#uyg-yukle{width:100%}}
 footer.kisa{padding:22px 0 calc(22px + env(safe-area-inset-bottom));font-size:12.5px;line-height:1.55}
 footer.kisa .fl2{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 10px;font-size:13.5px}
 footer.kisa .fl2 a{min-height:32px;display:inline-flex;align-items:center}
