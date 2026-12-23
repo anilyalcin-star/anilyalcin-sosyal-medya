@@ -26,10 +26,9 @@
    if(mahHepsi())b=bmz='Tümü';
    else if(mahVar()){const s=secili();b=s.length===1?[...cok.m[s[0]]].sort(tr).join(', '):s.map(i=>{const m=cok.m[i];return i+': '+(m&&m!=='T'&&m.size?[...m].sort(tr).join(', '):'Tümü');}).join('; ');bmz=kisa(mahOzet(),'yer');if(s.length===1&&cok.m[s[0]].size>2)bmz=cok.m[s[0]].size+' mahalle seçildi';}
   }else{a=ai=tek.i;b=bmz=tek.m;}
-  gi.value=a;gm.value=b;
+  const de=gi.value!==a||gm.value!==b;gi.value=a;gm.value=b;if(de)[gi,gm].forEach(g=>g.dispatchEvent(new Event('change',{bubbles:true})));
   bi.firstChild.textContent=ai||'İlçe seçin';bi.classList.toggle('dolu',!!ai);
-  const kapali=coklu()&&cok.hepsi;bm.disabled=kapali;bm.firstChild.textContent=bmz||(a?'Mahalle seçin':'Önce ilçe seçin');bm.classList.toggle('dolu',!!bmz);
-  const e=document.getElementById('f-err1');if(e&&a&&b)e.style.display='none';
+  const kapali=coklu()&&cok.hepsi;bm.disabled=kapali;bm.firstChild.textContent=bmz||'Mahalle seçin';bm.classList.toggle('dolu',!!bmz);
  }
  function satir(ad,on,tip,c,ek){const l=el('label','yr '+(c||''));const i=el('input');i.type=tip;i.name='yer-s';i.checked=on;l.append(i,el('span'));l.lastChild.textContent=ad;if(ek){const s=el('small');s.textContent=ek;l.lastChild.append(s);}l.dataset.a=sade(ad);return l;}
  function ciz(){
@@ -56,5 +55,4 @@
  k.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();kapat();}else if(e.key==='Enter'&&e.target===ara){e.preventDefault();const r=[...li.querySelectorAll('.yr')].filter(x=>!x.hidden);if(ara.value.trim()&&r.length)r[r.length>1&&r[0].classList.contains('grup')?1:0].firstChild.click();}
   else if(e.key==='Tab'){const a=[...k.querySelectorAll('button,input')].filter(x=>x.offsetParent),i=a.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();a[a.length-1].focus();}else if(!e.shiftKey&&i===a.length-1){e.preventDefault();a[0].focus();}}});
  new MutationObserver(yaz).observe(f,{attributes:true,attributeFilter:['data-t']});yaz();
- window.yerEksik=()=>!gi.value?'Lütfen ilçe seçin.':!gm.value?'Lütfen mahalle seçin.':'';
 })();

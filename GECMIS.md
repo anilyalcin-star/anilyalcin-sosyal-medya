@@ -179,3 +179,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Sitede "Ev arıyorum" formu genişletildi (Anıl'ın isteği): çoklu oda, bina yaşı ve kat seçimi, bütçe aralığı, balkon/otopark/asansör, not alanı; 3 adım. Satış ve kira formları değişmedi. Testler sahte sunucuyla yapıldı.
 - "Ev arıyorum" formunun başına Satılık / Kiralık seçimi eklendi (Anıl sordu, unutulmuştu); sekme adı "Almak" → "Ev aramak".
 - Site formlarında ilçe ve mahalle listeden seçiliyor (Anıl: "isteğe bağlı olmasın, seçenek sun, birden fazla işaretleyebilsin, en yukarıda tümü"). Ev arayanda çoklu + Tümü, satış/kiraya vermede tek seçim. Mahalle listesi TÜİK (961), PTT listesiyle karşılaştırıldı. Bütçe kutularına örnek tutar yazıldı.
+- "Ev arıyorum" formunda not dışında bütün alanlar zorunlu oldu, tuvalet sayısı eklendi; bina yaşı, kat ve tuvalete "Fark etmez" seçeneği kondu (Anıl'ın isteği: boş geçilemesin).
