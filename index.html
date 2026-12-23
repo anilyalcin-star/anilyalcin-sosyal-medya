@@ -81,6 +81,8 @@ nav a:hover{opacity:1;color:var(--gold)}
 .fl label{display:block;font-size:12.5px;font-weight:700;color:var(--ink2);margin:11px 0 5px}
 .fl input,.fl select{width:100%;height:48px;border:1.5px solid var(--line);border-radius:10px;padding:0 13px;font-size:16px;color:var(--ink);background:var(--paper);appearance:none}
 .fl select{background-image:linear-gradient(45deg,transparent 50%,var(--mut) 50%),linear-gradient(135deg,var(--mut) 50%,transparent 50%);background-position:calc(100% - 19px) 21px,calc(100% - 14px) 21px;background-size:5px 5px;background-repeat:no-repeat;padding-right:32px}
+.fl #f-bmin,.fl #f-butce{padding:0 10px}
+#f-bmin::placeholder,#f-butce::placeholder{font-size:min(14px,3.5vw)}
 .fl input:focus,.fl select:focus{outline:none;border-color:var(--gold);background:#fff}
 .fl input[type=range]{height:auto;border:0;padding:0;background:none;appearance:auto}
 .kvkk{display:flex!important;gap:9px;align-items:flex-start;font-size:12.5px!important;font-weight:500!important;color:var(--mut)!important;margin-top:14px!important;line-height:1.45}
@@ -471,8 +473,8 @@ footer p{margin:0 0 6px}
         </div>
         <div class="two">
           <div class="only t-sat t-kira"><label for="f-m2">Net m²</label><input id="f-m2" name="Net m²" inputmode="numeric" data-sayi="1" placeholder="Örn. 95"></div>
-          <div class="only t-al"><label for="f-bmin"><span class="sk-s">Bütçe</span><span class="sk-k">Aylık kira</span>, en az (TL)</label><input id="f-bmin" inputmode="numeric" data-para="1" placeholder="İsteğe bağlı"></div>
-          <div class="only t-al"><label for="f-butce"><span class="sk-s">Bütçe</span><span class="sk-k">Aylık kira</span>, en çok (TL)</label><input id="f-butce" inputmode="numeric" data-para="1" placeholder="Örn. 10.000.000"></div>
+          <div class="only t-al"><label for="f-bmin"><span class="sk-s">Bütçe</span><span class="sk-k">Aylık kira</span>, en az (TL)</label><input id="f-bmin" inputmode="numeric" data-para="1" placeholder="Örn: 8.000.000₺"></div>
+          <div class="only t-al"><label for="f-butce"><span class="sk-s">Bütçe</span><span class="sk-k">Aylık kira</span>, en çok (TL)</label><input id="f-butce" inputmode="numeric" data-para="1" placeholder="Örn: 10.000.000₺"></div>
           <div class="only t-sat t-kira"><label for="f-oda">Oda sayısı</label><select id="f-oda" name="Oda"><option value="">Seçin</option><option>1+1</option><option>2+1</option><option>3+1</option><option>4+1</option><option>5+1 ve üzeri</option></select></div>
         </div>
         <div class="two tek">
@@ -873,7 +875,7 @@ footer p{margin:0 0 6px}
  function ileri(){const s=SIRA(),n=s[s.indexOf(f.dataset.a)+1]||'2';adim(n);if(n==='2')document.getElementById('f-ad').focus({preventScroll:true});}
  function geri(){const s=SIRA();adim(s[Math.max(0,s.indexOf(f.dataset.a)-1)]);}
  // satılık ya da kiralık: bütçe satırı, kredi sorusu ve soldaki maddeler buna göre değişir
- f.querySelectorAll('input[name="Tür"]').forEach(r=>r.addEventListener('change',()=>{talep.dataset.tur=r.value;const b=document.getElementById('f-butce');b.placeholder=r.value==='k'?'Örn. 45.000':'Örn. 10.000.000';b.value='';document.getElementById('f-bmin').value='';}));
+ f.querySelectorAll('input[name="Tür"]').forEach(r=>r.addEventListener('change',()=>{talep.dataset.tur=r.value;const k=r.value==='k',m=document.getElementById('f-bmin'),b=document.getElementById('f-butce');m.placeholder=k?'Örn: 30.000₺':'Örn: 8.000.000₺';b.placeholder=k?'Örn: 45.000₺':'Örn: 10.000.000₺';m.value=b.value='';}));
  ['f-ileri','f-ileri3'].forEach(i=>document.getElementById(i).addEventListener('click',ileri));
  ['f-geri','f-geri3'].forEach(i=>document.getElementById(i).addEventListener('click',geri));
  window.addEventListener('talep',e=>sekme(e.detail));
