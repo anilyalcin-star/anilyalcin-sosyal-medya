@@ -70,7 +70,25 @@ nav a[aria-current=page]{opacity:1;color:var(--gold)}
 .adim{display:flex;gap:8px;align-items:center;margin:10px 0 2px;font-size:13px;font-weight:700;color:var(--goldd)}
 .adim::after{content:"";flex:1;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--gold) var(--y,50%),var(--line) var(--y,50%));transition:--y .3s}
 .js .fa{display:none}
-.js .lf[data-a="1"] .fa1,.js .lf[data-a="2"] .fa2{display:block}
+.js .lf[data-a="1"] .fa1,.js .lf[data-a="2"] .fa2,.js .lf[data-a="o"] .fa3{display:block}
+.ad1{--y:50%}[data-t=al] .ad1{--y:33%}
+/* çoklu seçim düğmeleri (ev arayan formu) */
+.cs{border:0;padding:0;margin:13px 0 0;min-width:0}
+.cs legend{padding:0;margin:0 0 7px;font-size:12.5px;font-weight:700;color:var(--ink2)}
+.cs legend small{font-size:12px;font-weight:500;color:var(--mut);margin-left:6px}
+.cps{display:flex;flex-wrap:wrap;gap:7px}
+.fl .cp{position:relative;margin:0;cursor:pointer}
+.fl .cp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.cp span{display:flex;align-items:center;justify-content:center;min-height:42px;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);font-size:14.5px;font-weight:600;color:var(--ink);white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
+.cp:hover span{border-color:var(--gold)}
+.cp input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.cp input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.cs.yan{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;margin-top:9px}
+.cs.yan legend{float:left;margin:0;font-size:13px}
+.lf .two{align-items:end}
+@media(max-width:400px){.cs.yan{gap:6px}.cs.yan .cp span{padding:0 11px;font-size:14px}}
+.fl textarea{width:100%;min-height:74px;border:1.5px solid var(--line);border-radius:10px;padding:11px 13px;font:inherit;font-size:16px;line-height:1.4;color:var(--ink);background:var(--paper);resize:vertical;display:block}
+.fl textarea:focus{outline:none;border-color:var(--gold);background:#fff}
 .ikili{display:grid;grid-template-columns:auto 1fr;gap:8px}
 .ikili .geri2{width:auto!important;padding:0 18px}
 
