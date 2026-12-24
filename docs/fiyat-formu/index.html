@@ -5,75 +5,81 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fiyat Çalışması Bilgi Formu · Anıl Yalçın</title>
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b6fb8">
+<link rel="icon" href="../img/c21.svg">
 <meta name="description" content="Evinizin doğru fiyatını emsallere dayanarak hesaplayabilmem için kısa bilgi formu. Ücretsiz değerleme · Anıl Yalçın, Century 21 Nokta">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Dairenizin değerini birlikte bulalım · Anıl Yalçın">
 <meta property="og:description" content="Ücretsiz değerleme · Century 21 Nokta · Birkaç dakikada doldurun, yazdıklarınız otomatik kaydedilir.">
-<meta property="og:url" content="https://anilyalcin-star.github.io/anilyalcin-sosyal-medya/fiyat-formu/">
-<meta property="og:image" content="https://anilyalcin-star.github.io/anilyalcin-sosyal-medya/fiyat-formu/onizleme.jpg">
+<meta property="og:url" content="https://www.anilyalcin.com/fiyat-formu/">
+<meta property="og:image" content="https://www.anilyalcin.com/fiyat-formu/onizleme.jpg?v=2">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--a:#beaf87;--k:#252526;--z:#f6f2e8;--c:#e4dccb}
+:root{color-scheme:light;--ink:#0f2f4a;--mut:#4d687c;--paper:#f4fafe;--cream:#e6f4fc;--gold:#ffc83d;--mavi:#0b6fb8;--goldd:#0b64a8;--wa:#0c8043;--line:#d5e7f2;--golge:0 14px 36px rgba(15,70,110,.10)}
+/* anilyalcin.com ile aynı görünüm (24 Aralık 2026) */
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Manrope,system-ui,sans-serif;background:#efe9dc;color:var(--k);-webkit-text-size-adjust:100%}
-.w{max-width:640px;margin:0 auto;padding:16px 16px 120px}
-.bas{background:var(--k);color:#fff;border-radius:22px;padding:22px 20px;display:flex;align-items:center;gap:14px}
-.bas img.l{height:22px}
-.bas .r{margin-left:auto;display:flex;align-items:center;gap:10px;text-align:right}
-.bas .r img{width:48px;height:48px;border-radius:50%;border:2px solid var(--a)}
-.bas .r b{font:400 18px 'DM Serif Display';display:block;white-space:nowrap}.bas .r span{font-size:12px;color:#d9d2c0;white-space:nowrap}
-h1{font:400 30px/1.1 'DM Serif Display';margin:22px 4px 8px}
-.giris{font-size:15px;line-height:1.55;color:#4a4a4a;margin:0 4px}
-.kart{background:#fff;border-radius:20px;padding:18px 18px 8px;margin-top:16px;box-shadow:0 1px 0 var(--c)}
-.kart h2{font:800 13px Manrope;letter-spacing:2px;color:#8a7a4f;margin-bottom:12px;display:flex;align-items:center;gap:8px}
-.kart h2 i{font-style:normal;background:var(--a);color:var(--k);width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;letter-spacing:0}
+body{font:500 16px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
+.w{max-width:680px;margin:0 auto;padding:14px 14px 110px}
+.bas{position:relative;height:300px;overflow:hidden;border-radius:24px;background:#58b4f7 url(../img/fon/kopru.webp) 100% 32%/cover no-repeat;box-shadow:var(--golge)}
+.bas .l{position:absolute;right:16px;bottom:16px;width:104px;height:auto;background:#fff;border-radius:16px;padding:10px 12px}
+.bas .ben{position:absolute;left:10px;bottom:0;height:282px;width:auto;filter:drop-shadow(0 14px 24px rgba(6,45,80,.28))}
+.bas div{position:absolute;left:220px;right:18px;top:26px;color:#08294a}
+h1{font-weight:800;font-size:33px;line-height:1.12;letter-spacing:-.03em}
+.bas p{font-weight:600;font-size:16px;margin-top:8px}
+.giris{font-size:16px;color:var(--mut);margin:16px 6px 0}
+.kart{background:#fff;border-radius:20px;padding:20px 20px 8px;margin-top:14px;box-shadow:var(--golge)}
+.kart h2{font-weight:800;font-size:19px;letter-spacing:-.02em;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.kart h2 i{font-style:normal;background:var(--gold);width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:15px;letter-spacing:0}
 label.a{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
-.alan{margin-bottom:14px}
-input[type=text],input[type=tel],input[type=number],textarea{width:100%;font:500 16px Manrope;padding:12px 14px;border:1.5px solid var(--c);border-radius:12px;background:var(--z);color:var(--k)}
-input:focus,textarea:focus{outline:none;border-color:var(--a);background:#fff}
-textarea{min-height:76px;resize:vertical}
-.iki{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.alan{margin-bottom:16px}
+input[type=text],input[type=tel],input[type=number],textarea{width:100%;min-height:50px;font:500 16px "Plus Jakarta Sans",system-ui,sans-serif;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);appearance:none}
+input::placeholder{color:#6d8799;opacity:1}
+input:focus,textarea:focus{outline:none;border-color:var(--mavi);background:#fff}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
 .sec{display:flex;flex-wrap:wrap;gap:8px}
 .sec label{position:relative}
 .sec input{position:absolute;opacity:0;pointer-events:none}
-.sec span{display:inline-block;padding:9px 14px;border:1.5px solid var(--c);border-radius:999px;font:700 14px Manrope;background:var(--z);cursor:pointer;user-select:none}
-.sec input:checked+span{background:var(--k);color:#fff;border-color:var(--k)}
-.sec input:focus-visible+span{outline:2px solid var(--a)}
-.ip{font-size:12.5px;color:#6a6a6a;margin:-6px 0 14px;line-height:1.45}
-.kutu{background:var(--z);border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.55;margin-top:16px}
+.sec span{display:flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 15px;border:1.5px solid var(--line);border-radius:12px;font-weight:600;font-size:14.5px;background:var(--paper);cursor:pointer;user-select:none;transition:background .15s,border-color .15s,color .15s}
+.sec span:hover{border-color:var(--mavi)}
+.sec input:checked+span{background:var(--mavi);color:#fff;border-color:var(--mavi)}
+.sec input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.kutu{background:var(--cream);border-radius:16px;padding:15px 18px;font-size:15px;margin-top:16px}
 .kutu b{font-weight:800}
-.gonder{display:block;width:100%;margin-top:20px;padding:16px;border:0;border-radius:16px;background:var(--a);color:var(--k);font:800 17px Manrope;cursor:pointer}
-.durum{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--k);color:#fff;font:700 13px Manrope;padding:10px 16px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.2);white-space:nowrap;transition:opacity .3s}
+.gonder{display:block;width:100%;margin-top:18px;min-height:58px;padding:0 16px;border:0;border-radius:999px;background:var(--gold);color:var(--ink);font:800 17px "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+.gonder:hover{filter:brightness(1.05)}
+.gonder:focus-visible{outline:3px solid var(--mavi);outline-offset:2px}
+.durum{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--mavi);color:#fff;font-weight:700;font-size:13.5px;padding:10px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(8,50,84,.3);white-space:nowrap;transition:opacity .3s}
 .durum.gizli{opacity:0}
-.tesek{display:none;text-align:center;padding:30px 10px}
-.tesek h2{font:400 28px 'DM Serif Display';margin-bottom:8px}
-.alt{text-align:center;font-size:12.5px;color:#777;margin-top:24px;line-height:1.6}
-.alt a{color:var(--k);font-weight:700}
-@media (max-width:420px){.iki{grid-template-columns:1fr}h1{font-size:27px}.bas{padding:18px 16px}.bas img.l{height:16px}.bas .r img{width:42px;height:42px}}
+.w:has(#f[style*="none"])>.giris{display:none}
+.tesek{display:none;text-align:center;background:#fff;border-radius:20px;box-shadow:var(--golge);margin-top:14px;padding:34px 20px}
+.tesek h2{font-weight:800;font-size:28px;letter-spacing:-.03em;color:var(--goldd)}
+.alt{text-align:center;font-size:13px;color:var(--mut);margin-top:22px;line-height:1.7}
+.alt a{color:var(--goldd);font-weight:700}
+@media (max-width:560px){.iki{grid-template-columns:1fr}.kart{padding:18px 16px 6px}
+.bas{display:flex;flex-direction:column;align-items:flex-start;height:auto;background-image:url(../img/fon/kopru-tel.webp);background-position:60% 3%}.bas div{position:static;order:-1;padding:18px 14px 14px 18px}h1{font-size:26px}.bas p{font-size:14.5px;margin-top:6px}.bas .ben{position:static;height:225px;margin-left:4px}.bas .l{width:88px;right:12px;bottom:12px}}
 </style>
 </head>
 <body>
 <div class="w">
- <div class="bas"><img class="l" src="c21.svg" alt="Century 21"><div class="r"><div><b>Anıl Yalçın</b><span>Century 21 Nokta</span></div><img src="anil.jpg" alt=""></div></div>
- <h1 id="selam">Dairenizin değerini birlikte bulalım</h1>
- <p class="giris">Birkaç kısa soruyu yanıtlayın, emsalleri inceleyip çalışmanızı hazırlayayım. Yazdıklarınız <b>otomatik kaydedilir</b>; emin olmadıklarınızı boş bırakabilirsiniz.</p>
+ <div class="bas"><img class="ben" src="../img/anil-buyuk.webp" alt="Anıl Yalçın" width="871" height="1400"><div><h1 id="selam">Dairenizin değerini birlikte bulalım</h1><p>Anıl Yalçın, Gayrimenkul Danışmanı</p></div><img class="l" src="../img/nokta-koyu.svg" alt="Century 21 Nokta Gayrimenkul" width="752" height="610"></div>
+ <p class="giris">Kısa soruları yanıtlayın, çalışmanızı hazırlayayım. Yazdıklarınız kendiliğinden kaydedilir; bilmediğinizi boş bırakın.</p>
 
 <form id="f" autocomplete="on" novalidate>
- <div class="kart"><h2><i>✓</i>SİZ</h2>
+ <div class="kart"><h2><i>✓</i>Siz</h2>
   <div class="iki"><div class="alan"><label class="a" for="ad">Ad soyad</label><input id="ad" type="text" name="Ad soyad" autocomplete="name"></div>
   <div class="alan"><label class="a" for="tel">Telefon</label><input id="tel" type="tel" name="Telefon" autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx"></div></div>
  </div>
 
- <div class="kart"><h2><i>1</i>KONUM</h2>
+ <div class="kart"><h2><i>1</i>Konum</h2>
   <div class="iki"><div class="alan"><label class="a">İlçe</label><input type="text" name="İlçe"></div><div class="alan"><label class="a">Mahalle</label><input type="text" name="Mahalle"></div></div>
   <div class="iki"><div class="alan"><label class="a">Sokak / cadde</label><input type="text" name="Sokak"></div><div class="alan"><label class="a">Site / bina adı</label><input type="text" name="Site / bina adı" placeholder="Varsa"></div></div>
  </div>
 
- <div class="kart"><h2><i>2</i>DAİRE</h2>
+ <div class="kart"><h2><i>2</i>Daire</h2>
   <div class="iki"><div class="alan"><label class="a">Net m²</label><input type="text" inputmode="numeric" data-sayi="1" name="Net m²" placeholder="Örn. 95"></div>
   <div class="alan"><label class="a">Bulunduğu kat</label><input type="text" inputmode="numeric" data-sayi="1" data-max="2" name="Bulunduğu kat" placeholder="Giriş için 0"></div></div>
   <div class="alan"><label class="a">Bina yaşı</label><div class="sec" data-n="Bina yaşı" data-tek="1" data-c="0|1|2|3|4|5|6-10 yıl|11-15 yıl|16-20 yıl|21-25 yıl|26-30 yıl|31 ve üzeri"></div></div>
@@ -83,14 +89,14 @@ textarea{min-height:76px;resize:vertical}
   <div class="alan"><label class="a">Cephe</label><div class="sec" data-n="Cephe" data-c="Kuzey|Güney|Doğu|Batı"></div></div>
  </div>
 
- <div class="kart"><h2><i>3</i>BİNA VE DURUM</h2>
+ <div class="kart"><h2><i>3</i>Bina ve durum</h2>
   <div class="alan"><label class="a">Binada olanlar</label><div class="sec" data-n="Bina" data-c="Asansör|Otopark|Site içinde|Havuz"></div></div>
   <div class="alan"><label class="a">Isıtma</label><div class="sec" data-n="Isıtma" data-tek="1" data-c="Kombi|Merkezi|Yerden ısıtma|Soba"></div></div>
   <div class="alan"><label class="a">Dairenin durumu</label><div class="sec" data-n="Dairenin durumu" data-tek="1" data-c="Yeni / yapılı|Bakımlı|Tadilat gerekli"></div></div>
   <div class="alan"><label class="a">Şu an kim oturuyor</label><div class="sec" data-n="Kullanım" data-tek="1" data-c="Boş|Ev sahibi|Kiracı"></div></div>
  </div>
 
- <div class="kart"><h2><i>4</i>FİYAT</h2>
+ <div class="kart"><h2><i>4</i>Fiyat</h2>
   <div class="alan"><label class="a">Aklınızdaki satış fiyatı (TL)</label><input type="text" inputmode="numeric" data-para="1" name="Beklenen fiyat" placeholder="Örn. 12.500.000"></div>
   <div class="alan"><label class="a">Daha önce ilana çıktı mı?</label><div class="sec" data-n="Daha önce ilanda" data-tek="1" data-c="Hayır|Evet"></div></div>
   <div class="alan" id="ilanFiyat" style="display:none"><label class="a">İlandaki fiyat (TL)</label><input type="text" inputmode="numeric" data-para="1" name="Önceki ilan fiyatı"></div>
