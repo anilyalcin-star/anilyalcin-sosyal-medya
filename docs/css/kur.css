@@ -13,3 +13,9 @@ body{padding-bottom:var(--kur)}
 @media(max-width:350px){.kur{padding-left:6px;padding-right:6px;font-size:10.5px}.kur span{gap:3px}.kur svg{width:13px;height:13px}.kur svg.kulce{width:17px}}
 .kur i{font-style:normal}
 @media print{.kur{display:none}}
+
+/* Durmadan dalgalanan bayrak (img/bayrak.webp: gerçek çekim, saydam, sonsuz döngü). Direk kutunun altına kadar iner. */
+.bayrak{--b:180px;--d:5px;position:absolute;top:0;bottom:0;width:var(--b);pointer-events:none}
+.bayrak img{position:absolute;left:0;top:0;width:100%;height:auto;max-width:none;display:block}
+.bayrak::before{content:"";position:absolute;left:calc(var(--b)*.03 - var(--d));width:var(--d);top:calc(var(--b)*.15);bottom:0;border-radius:9px 9px 0 0;background:linear-gradient(90deg,#fff,#e3e9ee 45%,#93a0ab)}
+.bayrak::after{content:"";position:absolute;left:calc(var(--b)*.03 - var(--d)*1.5);top:calc(var(--b)*.15 - var(--d)*1.5);width:calc(var(--d)*2);height:calc(var(--d)*2);border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9a8,#e0a21a)}
