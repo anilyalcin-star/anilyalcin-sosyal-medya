@@ -181,3 +181,7 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Site formlarında ilçe ve mahalle listeden seçiliyor (Anıl: "isteğe bağlı olmasın, seçenek sun, birden fazla işaretleyebilsin, en yukarıda tümü"). Ev arayanda çoklu + Tümü, satış/kiraya vermede tek seçim. Mahalle listesi TÜİK (961), PTT listesiyle karşılaştırıldı. Bütçe kutularına örnek tutar yazıldı.
 - "Ev arıyorum" formunda not dışında bütün alanlar zorunlu oldu, tuvalet sayısı eklendi; bina yaşı, kat ve tuvalete "Fark etmez" seçeneği kondu (Anıl'ın isteği: boş geçilemesin).
 - Site uygulama olarak telefona yüklenebilir hâle geldi (iPhone: Ana Ekrana Ekle, Android: Uygulamayı yükle). Yükleme sayfası #uygulama. Mağaza sürümünü (App Store / Google Play) Anıl istemedi.
+
+## 24 Aralık 2026
+- Kaydırmalı gönderi hazırlandı (Anıl'ın konusu: asgari ücret zammı): "Maaşınız artıyor, eviniz yaklaşıyor", 6 sayfa + hikâye, gorseller/2026-12-24/maas-1..6.jpg, maas-story.jpg. Rakamlar: asgari ücret net 28.075 → 36.521 TL (%30,08, 1 Ocak), memurda 5 aylık kesinleşen %7,45 (en düşük 70.224 → 75.456 TL, son oran 4 Ocak), kredi hesabı %2,84 / 120 ay / taksit gelirin yarısı (iki asgari ücret 954 bin → 1,24 milyon; iki memur 2,39 → 2,56 milyon; +10.000 TL gelir = +170.000 TL kredi), İstanbul yıllık %24,3. Güneş sarısı + lacivert, Red Hat Display + Red Hat Text, Pexels fotoğrafları (36729704, 17842695, 8837201, 27086242, 7641900). ONAY BEKLİYOR.
+- Sitenin saatlik, günlük ve m² görevleri 22 Aralık 10.49'dan beri duraklatılmış; site haberleri 22 Aralık tarihli kaldı. Anıl'a soruldu.
