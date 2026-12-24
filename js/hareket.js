@@ -1,8 +1,7 @@
-/* Yumuşak kaydırma ve sahne geçişleri: Lenis + GSAP. Panelli sayfada (panel.js) efektler panel ya da sekme açılınca oynar. */
+/* Yumuşak kaydırma ve sahne geçişleri: Lenis + GSAP. Efektler panel ya da sekme açılınca (panel.js) oynar. */
 (function () {
   var azHareket = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var perde = document.getElementById('perde');
-  var panelli = !!document.querySelector('.panel, .sp');
   function perdeKaldir() { if (perde) perde.classList.add('git'); }
   if (azHareket || !window.gsap || !window.ScrollTrigger || !window.Lenis) { perdeKaldir(); return; }
 
@@ -16,34 +15,11 @@
   gsap.ticker.lagSmoothing(0);
   window.lenis = lenis;
 
-  // sayfa içi bağlantılar yumuşak gitsin
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest('a[href^="#"]');
-    if (!a || panelli) return;
-    var id = a.getAttribute('href');
-    if (id.length < 2) { e.preventDefault(); lenis.scrollTo(0, { duration: 1.4 }); return; }
-    var hedef = document.querySelector(id);
-    if (!hedef) return;
-    e.preventDefault();
-    lenis.scrollTo(hedef, { offset: -96, duration: 1.4, easing: function (x) { return 1 - Math.pow(1 - x, 4); } });
-  });
-
   // fotoğraf penceresi açıkken arka plan kaymasın
   var lb = document.getElementById('lb');
   if (lb) new MutationObserver(function () { lb.classList.contains('on') ? lenis.stop() : lenis.start(); }).observe(lb, { attributes: true, attributeFilter: ['class'] });
 
-  // 2. Menü: aşağı inerken gizlen, yukarı çıkarken görün
-  var hd = document.querySelector('header');
-  if (hd && !panelli) {
-    var son = 0;
-    lenis.on('scroll', function (l) {
-      var y = l.scroll;
-      hd.classList.toggle('gizli', y > 260 && y > son);
-      son = y;
-    });
-  }
-
-  // 3. Başlıkları kelime kelime böl (iç içe <em>, <br> korunur)
+  // 2. Başlıkları kelime kelime böl (iç içe <em>, <br> korunur)
   function bol(el) {
     if (el.dataset.bol) return; el.dataset.bol = '1';
     (function yuru(n) {
@@ -64,7 +40,7 @@
   }
 
   // Panelli sayfa: açılan panelin başlığı kelime kelime, kartları akarak gelir
-  var SAHNE = '.eyebrow, .lead, .sub, .ticks, .award-chip, .me, .kutu > a, .fay, .lead-box, .acd, .sek, .kq, .res, .afford, .ktab-w, .rates, .news, .mkt > div, .gv, .ld, .more-in, .alarm, .ab-t > p, .ph, .vm > div, .soz > *, .yon-k, .faq details, .cc, .save, .map > *, .soc, .stats .in > *, .story > p, .big, .cta, .poster, .grid > .card, .tl > div';
+  var SAHNE = '.kim, .git, .odul, .kap > a, .bant p, .bant .ben, .kahraman .ben, .ben-b > img, .ben-y, .lead-box, .adm > li, .sek, .kq, .res, .afford, .ktab-w, .news, .mkt > div, .gv, .ld, .more-in, .alarm, .soz > *, .kart, .faq details, .cc, .map > *, .soc, .zirve > img, .grid > .card, .uyg-a > li';
   function sahne(el, ilk) {
     var h = gsap.utils.toArray(el.querySelectorAll('h1, h2')).filter(function (x) { return x.offsetParent; });
     var k = gsap.utils.toArray(el.querySelectorAll(SAHNE)).filter(function (x) { return x.offsetParent; });
@@ -75,64 +51,11 @@
     });
     gsap.fromTo(k, { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.65, ease: 'power3.out', stagger: { each: 0.04, amount: Math.min(0.45, k.length * 0.04) }, delay: g + 0.05, overwrite: true, clearProps: 'transform,opacity' });
   }
-  if (panelli) {
-    window.addEventListener('panel', function (e) { sahne(e.detail); requestAnimationFrame(function () { lenis.resize(); }); });
-    var acik = document.querySelector('.panel.on') || document.querySelector('main');
-    if (acik) sahne(acik, true);
-  }
+  window.addEventListener('panel', function (e) { sahne(e.detail); requestAnimationFrame(function () { lenis.resize(); }); });
+  var acik = document.querySelector('.panel.on') || document.querySelector('main');
+  if (acik) sahne(acik, true);
 
-  var basliklar = panelli ? [] : gsap.utils.toArray('h1, h2');
-  basliklar.forEach(function (h) {
-    bol(h);
-    var ic = h.querySelectorAll('.ki');
-    var ilk = h.closest('.hero');
-    gsap.from(ic, {
-      yPercent: 115, rotate: 3, duration: 1.1, ease: 'expo.out', stagger: 0.045,
-      delay: ilk ? 0.55 : 0,
-      scrollTrigger: ilk ? null : { trigger: h, start: 'top 88%' }
-    });
-    // altın vurgu: başlığın arkasından geçen ışık şeridi
-    var serit = document.createElement('span'); serit.className = 'serit'; h.appendChild(serit);
-    gsap.fromTo(serit, { scaleX: 0, transformOrigin: 'left center' }, {
-      scaleX: 1, duration: 0.55, ease: 'power3.inOut', delay: ilk ? 0.45 : 0,
-      scrollTrigger: ilk ? null : { trigger: h, start: 'top 88%' },
-      onComplete: function () { gsap.to(serit, { scaleX: 0, transformOrigin: 'right center', duration: 0.55, ease: 'power3.inOut' }); }
-    });
-  });
-
-  if (!panelli) {
-  // 4. Küçük yazılar ve kartlar akarak gelsin
-  gsap.utils.toArray('.eyebrow, .lead, .hero p.sub, .ticks, .award-chip, .me, .story > p, .big').forEach(function (el) {
-    var ilk = el.closest('.hero');
-    gsap.from(el, { y: 26, opacity: 0, duration: 1, ease: 'power3.out', delay: ilk ? 0.8 : 0,
-      scrollTrigger: ilk ? null : { trigger: el, start: 'top 90%' } });
-  });
-  var kartSec = '.card, .soz > div, .mkt > div, .cc, .vm > div, .step, .faq details, .rc, .news, .save, .mapbox, .alarm, .ld, .kq, .res, .afford, .ktab-w, .stats .in > div, .stats .in > a, .yon-k, .grid > .card, .tl > div';
-  ScrollTrigger.batch(kartSec, {
-    start: 'top 92%',
-    onEnter: function (b) { gsap.fromTo(b, { y: 48, opacity: 0 }, { y: 0, opacity: 1, duration: 1, ease: 'expo.out', stagger: 0.08, overwrite: true }); }
-  });
-  gsap.set(kartSec, { opacity: 0 });
-
-  // 5. Fotoğraflar perde açılır gibi, hafif yakınlaşmayla
-  gsap.utils.toArray('.gv-st, .ph img, .poster, .map iframe').forEach(function (el) {
-    gsap.fromTo(el, { clipPath: 'inset(12% 8% 12% 8% round 16px)' }, {
-      clipPath: 'inset(0% 0% 0% 0% round 16px)', duration: 1.3, ease: 'expo.out',
-      scrollTrigger: { trigger: el, start: 'top 90%' }
-    });
-    var img = (el.tagName === 'IMG' || el.classList.contains('gv-st')) ? null : el.querySelector('img');
-    if (img) gsap.fromTo(img, { scale: 1.18 }, { scale: 1, duration: 1.6, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 90%' } });
-  });
-
-  // 6. Arka plan fotoğrafları kaydırdıkça derinlik versin
-  gsap.utils.toArray('.hero .bg, .hero-bg').forEach(function (bg) {
-    gsap.to(bg, { yPercent: 14, scale: 1.06, ease: 'none', scrollTrigger: { trigger: bg.closest('section'), start: 'top top', end: 'bottom top', scrub: true } });
-  });
-  var kutu = document.querySelector('.lead-box');
-  if (kutu) gsap.from(kutu, { y: 60, opacity: 0, duration: 1.2, ease: 'expo.out', delay: 0.7 });
-  }
-
-  // 7. Düğmeler imleci hafifçe takip etsin (masaüstü)
+  // 3. Düğmeler imleci hafifçe takip etsin (masaüstü)
   if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
     document.querySelectorAll('.btn').forEach(function (b) {
       b.addEventListener('mousemove', function (e) {
@@ -143,7 +66,7 @@
     });
   }
 
-  // 8. Sayfalar arası geçiş: perde iner, yeni sayfada kalkar
+  // 4. Sayfalar arası geçiş: perde iner, yeni sayfada kalkar
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href]');
     if (!a || a.target === '_blank' || e.metaKey || e.ctrlKey || e.shiftKey) return;

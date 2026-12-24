@@ -1,25 +1,61 @@
 {
-  "tarih": "2026-12-24",
-  "tarihYazi": "24 Aralık 2026",
-  "paragraflar": [
-    "İmar kuralları bugün Resmî Gazete'de yenilendi. Açılır kapanır cam balkon için ruhsat gerekmiyor; can güvenliğini sağlamak, binanın görünümüne uymak, balkonun kullanım amacını korumak ve diğer mevzuat şartlarını karşılamak gerekiyor. Müstakil evlerde ise ilgili idareden izin alınarak çatı terasının en fazla yüzde 40'ına cam sistem yapılabiliyor.",
-    "Konut kredisinde en düşük aylık oran bugün de yüzde 2,84. 22 bankanın listesi bu hafta değişmedi, Merkez Bankası'nın politika faizi de yüzde 36'da duruyor. Oranlar bankadan bankaya epey farklı olduğundan, kısa bir karşılaştırma taksitinizi hafifletebilir.",
-    "Tek evi olup ikincisini almak isteyenlerin önü kasımda açıldı. BDDK, kredi üst sınırını yüzde 75 azaltan kuralı artık yalnızca en az iki konutu bulunanlara uyguluyor. Daha büyük bir eve geçmeyi düşünüyorsanız bütçenizi yeniden hesaplamanızı öneririm.",
-    "Merkez Bankası'nın aralık anketinde her 100 kişiden yaklaşık 37'si ev, dükkân ya da arsa almayı tercih edeceğini söyledi. Bu pay bir ayda 0,2 puan yükseldi, altını seçenlerinki 2 puan geriledi. Satışa hazırlananlar için gayrimenkule ilginin sürmesi sevindirici.",
-    "İstanbul'da konut fiyatları kasımda bir yıl öncesine göre yüzde 24,3 yükseldi. Aralıkta yenilenen kira sözleşmelerinde artış sınırı yüzde 31,13. Güncel rakamları bilmek, mülk sahibiyle kiracının ortak noktada buluşmasını kolaylaştırır."
-  ],
-  "kaynaklar": [
-    {"ad": "Emlak Haber Ajansı (imar yönetmeliği)", "url": "https://www.emlakhaberajansi.com/imar-yonetmeligi-degisti-cati-terasi-ve-tadilatta-yeni-kurallar.html"},
-    {"ad": "Emlak Manşet (imar yönetmeliği)", "url": "https://www.emlakmanset.com/cam-balkondan-cati-terasina-yeni-kurallar-imar-yonetmeligi-degisti.html"},
-    {"ad": "Kamu1 konut kredisi oranları", "url": "https://www.kamu1.net/kredi-faiz-oranlari/konut-kredisi"},
-    {"ad": "Hesapkurdu", "url": "https://www.hesapkurdu.com/konut-kredisi"},
-    {"ad": "QNB Invest (TCMB faiz kararı)", "url": "https://www.qnbinvest.com.tr/investodak/qnbarastirma/tcmb-aralik-ayi-faiz-kararini-acikladi-politika-faizi-36da-sabit-tutuldu"},
-    {"ad": "Emlak Haber Ajansı (BDDK kuralları)", "url": "https://www.emlakhaberajansi.com/konut-kredisinde-2026-yil-sonu-bddk-limitleri-ve-pesinat-hesabi.html"},
-    {"ad": "Foreks (BDDK kararı)", "url": "https://www.foreks.com/haber/detay/6b0046f6333e6b7995ff4f93/PICNEWS/tr/bddk-en-az-iki-konutu-olanlar-icin-kredi-oranini-yuzde-75-azaltacak-20-11-26/"},
-    {"ad": "CNN Türk (TCMB anketi)", "url": "https://www.cnnturk.com/ekonomi/hanehalkinin-enflasyon-beklentisi-yukseldi-dolar-ve-konut-tahmini-belli-oldu-3511066"},
-    {"ad": "RayHaber (TCMB anketi)", "url": "https://rayhaber.com/2026/12/tcmb-hanehalki-aralik-2026-dolar-konut-altin-beklentileri/"},
-    {"ad": "Endeks24 (konut fiyat endeksi)", "url": "https://www.endeks24.com/konut-fiyatlarinda-reel-kayip-kasimda-yuzde-8-1-e-derinlesti"},
-    {"ad": "Alomaliye (konut fiyat endeksi)", "url": "https://www.alomaliye.com/2026/12/16/kasim-2026-konut-fiyatlari-ve-kira-artis-oranlari-aciklandi/"},
-    {"ad": "Memurlar.net (TÜİK)", "url": "https://www.memurlar.net/haber/1185985/aralik-2026-kira-artis-orani-yuzde-31-13-oldu.html"}
-  ]
+ "tarih": "2026-12-24",
+ "tarihYazi": "24 Aralık 2026",
+ "paragraflar": [
+  "İmar kuralları Resmî Gazete'de yenilendi. Açılır kapanır cam balkon; güvenlik, görünüm ve kullanım şartlarına uyuyorsa ruhsat istemiyor. Müstakil evlerde çatı terasının en fazla yüzde 40'ına izinle cam sistem yapılabiliyor.",
+  "En düşük konut kredisi oranı yüzde 2,84. Bankalar arasında büyük fark var; karşılaştırmak taksitinizi hafifletebilir.",
+  "Tek evi olana ikinci ev kredisi kolaylaştı. BDDK'nın kısıtlaması artık yalnızca en az iki konutu bulunanlara uygulanıyor.",
+  "Her 100 kişiden yaklaşık 37'si gayrimenkulü tercih ediyor. Merkez Bankası'nın aralık anketinde bu pay 0,2 puan yükseldi, altınınki 2 puan geriledi.",
+  "İstanbul'da konut fiyatları bir yılda yüzde 24,3 arttı. Rakam kasım ayına ait. Aralıkta yenilenen kira sözleşmelerinde üst sınır yüzde 31,13."
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Emlak Haber Ajansı (imar yönetmeliği)",
+   "url": "https://www.emlakhaberajansi.com/imar-yonetmeligi-degisti-cati-terasi-ve-tadilatta-yeni-kurallar.html"
+  },
+  {
+   "ad": "Emlak Manşet (imar yönetmeliği)",
+   "url": "https://www.emlakmanset.com/cam-balkondan-cati-terasina-yeni-kurallar-imar-yonetmeligi-degisti.html"
+  },
+  {
+   "ad": "Kamu1 konut kredisi oranları",
+   "url": "https://www.kamu1.net/kredi-faiz-oranlari/konut-kredisi"
+  },
+  {
+   "ad": "Hesapkurdu",
+   "url": "https://www.hesapkurdu.com/konut-kredisi"
+  },
+  {
+   "ad": "QNB Invest (TCMB faiz kararı)",
+   "url": "https://www.qnbinvest.com.tr/investodak/qnbarastirma/tcmb-aralik-ayi-faiz-kararini-acikladi-politika-faizi-36da-sabit-tutuldu"
+  },
+  {
+   "ad": "Emlak Haber Ajansı (BDDK kuralları)",
+   "url": "https://www.emlakhaberajansi.com/konut-kredisinde-2026-yil-sonu-bddk-limitleri-ve-pesinat-hesabi.html"
+  },
+  {
+   "ad": "Foreks (BDDK kararı)",
+   "url": "https://www.foreks.com/haber/detay/6b0046f6333e6b7995ff4f93/PICNEWS/tr/bddk-en-az-iki-konutu-olanlar-icin-kredi-oranini-yuzde-75-azaltacak-20-11-26/"
+  },
+  {
+   "ad": "CNN Türk (TCMB anketi)",
+   "url": "https://www.cnnturk.com/ekonomi/hanehalkinin-enflasyon-beklentisi-yukseldi-dolar-ve-konut-tahmini-belli-oldu-3511066"
+  },
+  {
+   "ad": "RayHaber (TCMB anketi)",
+   "url": "https://rayhaber.com/2026/12/tcmb-hanehalki-aralik-2026-dolar-konut-altin-beklentileri/"
+  },
+  {
+   "ad": "Endeks24 (konut fiyat endeksi)",
+   "url": "https://www.endeks24.com/konut-fiyatlarinda-reel-kayip-kasimda-yuzde-8-1-e-derinlesti"
+  },
+  {
+   "ad": "Alomaliye (konut fiyat endeksi)",
+   "url": "https://www.alomaliye.com/2026/12/16/kasim-2026-konut-fiyatlari-ve-kira-artis-oranlari-aciklandi/"
+  },
+  {
+   "ad": "Memurlar.net (TÜİK)",
+   "url": "https://www.memurlar.net/haber/1185985/aralik-2026-kira-artis-orani-yuzde-31-13-oldu.html"
+  }
+ ]
 }
