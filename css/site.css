@@ -48,13 +48,14 @@ h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.12;margin:0}
 .panel.hero{padding:0}
 .kahraman{position:relative;overflow:hidden;min-height:max(540px,calc(100svh - 176px - var(--kur)));background:#58b4f7;isolation:isolate}
 .kahraman .fon{position:absolute;inset:0;z-index:-2}
-.kahraman .fon img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.kahraman .fon img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.kahraman .bayrak{--b:clamp(150px,17.5vw,300px);z-index:-1;left:34%;top:10px}
 .kahraman .ben{position:absolute;left:-10px;bottom:0;height:94%;max-height:760px;width:auto;max-width:none;z-index:-1;filter:drop-shadow(0 18px 30px rgba(6,45,80,.28))}
-.kahraman .soz1{position:absolute;left:54%;top:clamp(30px,6.5vh,76px);width:44%}
-.kahraman h1{font-size:clamp(38px,4.5vw,62px);color:#08294a}
-.kahraman .kim{margin:14px 0 0;font-size:18px;line-height:1.45;font-weight:600;color:#08294a}
+.kahraman .soz1{position:absolute;right:24px;bottom:72px;width:41.5%;max-width:640px;background:#fff;border-radius:26px;padding:26px 28px;box-shadow:0 24px 50px rgba(8,50,84,.24)}
+.kahraman h1{font-size:clamp(32px,3.5vw,56px);color:#08294a}
+.kahraman .kim{margin:12px 0 0;font-size:17px;line-height:1.45;font-weight:600;color:#08294a}
 .kahraman .git{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.kahraman .git .btn{min-height:54px}
+.kahraman .git .btn{min-height:54px;flex:1 1 auto;padding:0 14px;font-size:16px;white-space:nowrap}
 .odul{position:absolute;right:22px;bottom:20px;display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--ink);border-radius:999px;padding:9px 17px;font-size:13.5px;font-weight:700;text-decoration:none;box-shadow:var(--golge)}
 .odul i{font-style:normal;color:#e59a00}
 .kap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-top:18px;padding-bottom:26px}
@@ -74,8 +75,9 @@ h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.12;margin:0}
 .bant p{margin:8px 0 0;font-size:16.5px;max-width:56%;font-weight:500}
 .bant .ben{position:absolute;right:44px;top:12px;width:210px;max-width:none;height:auto;z-index:-1;filter:drop-shadow(0 10px 22px rgba(4,40,72,.35))}
 .f-cati{background-image:url(../img/fon/catilar.webp)}
-.f-manzara{background-image:url(../img/fon/manzara-bant.webp);background-position:50% 8%}
-.f-manzara::before{background:linear-gradient(90deg,rgba(11,112,190,.96) 0%,rgba(12,118,198,.78) 30%,rgba(20,136,216,0) 58%)}
+.f-manzara{background-image:url(../img/fon/istanbul-bant.webp);background-position:50% 12%}
+.f-manzara .bayrak{--b:150px;--d:4px;z-index:-1;left:62%;top:6px}
+.f-manzara::before{background:linear-gradient(90deg,rgba(11,112,190,.96) 0%,rgba(12,118,198,.74) 26%,rgba(20,136,216,0) 50%)}
 .f-gok{background-image:url(../img/fon/gok.webp)}
 .f-sahil{background-image:url(../img/fon/sahil.webp)}
 
@@ -265,8 +267,9 @@ details[open]:not(.nk)>summary::after{content:"–"}
 .mkt small{color:var(--mut);font-size:13px}
 
 /* hakkımda */
-.ben-b{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:36px;align-items:end;min-height:min(560px,calc(100svh - 90px - var(--kur)));background:#58b4f7 url(../img/fon/manzara.webp) 50% 22%/cover no-repeat;margin-bottom:26px;padding:26px 36px 0}
-.ben-b>img{width:100%;height:auto;align-self:end;filter:drop-shadow(0 18px 30px rgba(6,45,80,.28))}
+.ben-b{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:36px;align-items:end;min-height:min(560px,calc(100svh - 90px - var(--kur)));background:#2f7fae url(../img/fon/istanbul.webp) 50% 0/cover no-repeat;margin-bottom:26px;padding:26px 36px 0}
+.ben-b .bayrak{--b:clamp(150px,17vw,270px);left:39%;top:10px;z-index:-1}
+.ben-b>.ben{width:100%;height:auto;align-self:end;filter:drop-shadow(0 18px 30px rgba(6,45,80,.28))}
 .ben-y{align-self:end;background:#fff;border-radius:24px;padding:30px 32px;margin-bottom:26px;box-shadow:0 24px 50px rgba(8,50,84,.22)}
 .ben-y h2{font-size:clamp(28px,3vw,40px)}
 .ben-y p{margin:12px 0 0;font-size:17px}
@@ -328,7 +331,7 @@ footer .fl2 a{min-height:36px;display:inline-flex;align-items:center;text-decora
 footer p{margin:0}
 .mbar{display:none}
 
-@media (max-width:1240px){.kahraman .soz1{left:54%;width:44%}.kahraman .kim{max-width:300px}.kap a{grid-template-columns:72px minmax(0,1fr);gap:0 12px}.kap :is(img,i){width:72px;height:72px}.kap i{font-size:23px}}
+@media (max-width:1240px){.kap a{grid-template-columns:72px minmax(0,1fr);gap:0 12px}.kap :is(img,i){width:72px;height:72px}.kap i{font-size:23px}}
 
 /* tablet ve telefon: soldaki şerit daralır ama açık kalır */
 @media (max-width:1000px){
@@ -349,20 +352,23 @@ footer p{margin:0}
  body{padding-bottom:calc(63px + var(--kur))}
 }
 @media (min-width:681px) and (max-width:1000px) and (orientation:portrait){
- .kahraman .soz1{left:30px;right:30px;top:44px;width:auto}.kahraman .kim{max-width:none}
- .kahraman .ben{height:calc(100% - 290px);max-height:820px;left:-20px}
- .kahraman .fon img{object-position:0 0}
+ .kahraman{display:flex;flex-direction:column;min-height:0;background:#fff}
+ .kahraman .soz1{order:-1;position:static;width:auto;max-width:none;border-radius:0;box-shadow:none;padding:30px 30px 24px}
+ .kahraman .fon{position:relative;inset:auto;aspect-ratio:1/1.02;min-height:0;overflow:hidden}
+ .kahraman .ben{height:calc((100vw - var(--yan))*.95);max-height:none;left:-20px}
+ .kahraman .bayrak{--b:220px;left:66%;top:auto;height:calc((100vw - var(--yan))*1.02 + 16px)}
 }
 @media (max-width:680px){
  :root{--yan:74px}
  .in{padding-left:15px;padding-right:max(15px,env(safe-area-inset-right))}
  .panel{padding-bottom:26px}
- .kahraman{min-height:max(500px,calc(100svh - 63px - var(--kur)))}
- .kahraman .fon img{object-position:0 0}
- .kahraman .soz1{position:static;width:auto;padding:22px 12px 0 16px}
+ .kahraman{display:flex;flex-direction:column;min-height:0;background:#fff}
+ .kahraman .fon{position:relative;inset:auto;aspect-ratio:1080/1457}
+ .kahraman .soz1{order:-1;position:static;width:auto;max-width:none;border-radius:0;box-shadow:none;padding:18px 12px 14px 16px}
+ .kahraman .bayrak{--b:32vw;--d:4px;left:60%;top:auto;height:calc((100vw - var(--yan))*1.349 + 12px)}
  .kahraman h1{font-size:clamp(27px,9vw,38px)}
  .kahraman .kim{font-size:15px;margin-top:9px;max-width:none}
- .kahraman .ben{left:-58px;height:calc(100% - 172px);max-height:545px;bottom:0}
+ .kahraman .ben{left:-15vw;height:calc((100vw - var(--yan))*1.2);max-height:none;bottom:0}
  .kahraman .git{position:absolute;left:14px;right:14px;bottom:14px;margin:0;display:grid;gap:8px}
  .kahraman .git .btn{min-height:50px;width:100%;box-shadow:0 8px 22px rgba(6,45,80,.25)}
  .kahraman .odul{right:12px;bottom:134px;max-width:128px;border-radius:14px;padding:9px 12px;font-size:12px;line-height:1.3;display:block;text-align:left}
@@ -373,6 +379,7 @@ footer p{margin:0}
  .bant h2{font-size:23px;max-width:100%}.bant:has(.ben) h2{max-width:64%}
  .bant p{font-size:14px;line-height:1.35;margin-top:6px;max-width:100%}.bant:has(.ben) p{max-width:62%}
  .bant .ben{width:136px;right:-14px;top:14px}
+ .f-manzara .bayrak{--b:112px;--d:3px;left:auto;right:6px;top:6px}
  .js .sek{gap:7px;margin-bottom:14px}
  .sek :is(button,a){padding:0 14px;font-size:13.5px}
  .lf{padding:16px 14px 18px}
@@ -396,8 +403,9 @@ footer p{margin:0}
  .soz div{padding:14px 16px;display:grid;grid-template-columns:26px minmax(0,1fr);gap:0 12px;align-items:center}.soz svg{grid-row:1/3}.soz h3{margin:0 0 2px;font-size:16px}
  .mkt div{padding:16px 18px}.mkt b{font-size:28px}
  .cc{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 12px;padding:13px 14px;align-items:center}.cc .ico{margin:0;width:44px;height:44px;grid-row:1/4}.cc span{font-size:15.5px}
- .ben-b{display:block;min-height:0;padding:34px 0 0;background-image:url(../img/fon/manzara-dik.webp);background-position:100% 0;margin-bottom:16px}
- .ben-b>img{width:80%;margin:0 0 0 -16px}
+ .ben-b{display:block;min-height:0;padding:18px 0 0;background:var(--paper) url(../img/fon/istanbul-dik.webp) 0 0/100% auto no-repeat;margin-bottom:16px}
+ .ben-b>.ben{width:80%;margin:0 0 0 -16px}
+ .ben-b .bayrak{--b:34vw;--d:4px;left:62%;top:0;bottom:auto;height:calc((100vw - var(--yan))*1.3)}
  .ben-y{position:relative;margin:-52px 14px 16px;padding:20px 18px;border-radius:20px}
  .ben-y p{font-size:15.5px}.ben-y .btn{flex:1 1 100%}
  .map iframe{min-height:250px}
