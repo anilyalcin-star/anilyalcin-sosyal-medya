@@ -1,7 +1,7 @@
 # Web sitesi günlük güncelleme (Anıl 20 Aralık: "sitemde yazdığın bilgileri her zaman güncel tut")
 
 Site: https://www.anilyalcin.com (gh-pages kökündeki CNAME dosyasını SİLME).
-GÖRÜNÜM (24 Aralık'ta baştan yenilendi; Anıl: "iç bayan bir site değil, insanların içini açacak, huzurla gezinmelerini sağlayacak renkler", "daha minimalize, daha canlı"): açık mavi zemin, deniz mavisi, güneş sarısı (css/site.css başındaki değişkenler), yazı tipi Plus Jakarta Sans, arkada gündüz çekilmiş Boğaz köprüsü (img/fon/, Pexels 18761761, 28601284, 39599986, 37962695). Siyah ve altın tonlu zemin YOK; Century 21 logosu durur (img/nokta-koyu.svg).
+GÖRÜNÜM (24 Aralık'ta baştan yenilendi; Anıl: "iç bayan bir site değil, insanların içini açacak, huzurla gezinmelerini sağlayacak renkler", "daha minimalize, daha canlı"): açık mavi zemin, deniz mavisi, güneş sarısı (css/site.css başındaki değişkenler), yazı tipi Plus Jakarta Sans, ana sayfada Rumeli Hisarı'ndaki Türk bayrağı ve Boğaz manzarası (img/fon/manzara.webp, telefon ve dik tablette manzara-tel.webp; Pexels 5246076; bayrak hep açıkta kalır), diğer bölümlerde İstanbul fotoğrafları (img/fon/, Pexels 18761761, 28601284, 39599986, 37962695). Siyah ve altın tonlu zemin YOK; Century 21 logosu durur (img/nokta-koyu.svg).
 - Soldaki şerit (.yan) HER ZAMAN AÇIKTIR; telefonda simge + kısa ad olarak yine solda durur. "Menü" kelimesi ve açılır menü KULLANILMAZ.
 - Döviz ve altın şeridi (js/kur.js, css/kur.css) HER SAYFADA ekranın en altında SABİT durur: küçük, simgeli ($, €, külçe, çeyrek, tam). Üste taşınmaz. Yeni sayfa eklenirse bu iki dosya da eklenir; altta sabit duran öğeler --kur kadar yukarıda olmalı.
 - Anıl'ın fotoğrafı büyük durur: ana sayfa ve Hakkımda img/anil-buyuk.webp, diğer başlıklarda img/anil-kucuk.webp.
