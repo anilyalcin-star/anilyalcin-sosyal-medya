@@ -1,0 +1,15 @@
+/* Döviz ve altın şeridi (Anıl 24 Aralık: "her sayfanın en altında bulunsun, küçük, göz yormadan, simgeli").
+   Ekranın en altında sabit durur; js/kur.js oluşturur. Yüksekliği --kur, altta duran diğer öğeler buna göre yukarıda kalır. */
+:root{--kur:calc(30px + env(safe-area-inset-bottom))}
+.kur{position:fixed;left:0;right:0;bottom:0;z-index:95;height:var(--kur);padding:0 14px env(safe-area-inset-bottom);display:flex;align-items:center;justify-content:center;gap:26px;background:#fff;border-top:1px solid #d5e7f2;color:#26465f;font:600 12.5px/1 "Plus Jakarta Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kur span{display:inline-flex;align-items:center;gap:6px}
+.kur [hidden]{display:none}
+.kur svg{width:17px;height:17px;flex:none;display:block}
+.kur svg.kulce{width:23px}
+.kur em{font-style:normal;font-weight:500;color:#5b7589}
+.kur time{font-weight:500;color:#5b7589;font-size:11.5px}
+body{padding-bottom:var(--kur)}
+@media(max-width:760px){.kur{gap:0;justify-content:space-between;padding-left:10px;padding-right:10px;font-size:11.5px}.kur span{gap:4px}.kur svg{width:15px;height:15px}.kur svg.kulce{width:20px}.kur :is(em,time,i){display:none}}
+@media(max-width:350px){.kur{padding-left:6px;padding-right:6px;font-size:10.5px}.kur span{gap:3px}.kur svg{width:13px;height:13px}.kur svg.kulce{width:17px}}
+.kur i{font-style:normal}
+@media print{.kur{display:none}}

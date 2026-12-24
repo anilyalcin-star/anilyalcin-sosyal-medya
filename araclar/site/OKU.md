@@ -3,7 +3,7 @@
 Site: https://www.anilyalcin.com (gh-pages kökündeki CNAME dosyasını SİLME).
 GÖRÜNÜM (24 Aralık'ta baştan yenilendi; Anıl: "iç bayan bir site değil, insanların içini açacak, huzurla gezinmelerini sağlayacak renkler", "daha minimalize, daha canlı"): açık mavi zemin, deniz mavisi, güneş sarısı (css/site.css başındaki değişkenler), yazı tipi Plus Jakarta Sans, arkada gündüz çekilmiş Boğaz köprüsü (img/fon/, Pexels 18761761, 28601284, 39599986, 37962695). Siyah ve altın tonlu zemin YOK; Century 21 logosu durur (img/nokta-koyu.svg).
 - Soldaki şerit (.yan) HER ZAMAN AÇIKTIR; telefonda simge + kısa ad olarak yine solda durur. "Menü" kelimesi ve açılır menü KULLANILMAZ.
-- Döviz ve altın satırı (.tick) sayfanın EN ALTINDADIR, üste taşınmaz.
+- Döviz ve altın şeridi (js/kur.js, css/kur.css) HER SAYFADA ekranın en altında SABİT durur: küçük, simgeli ($, €, külçe, çeyrek, tam). Üste taşınmaz. Yeni sayfa eklenirse bu iki dosya da eklenir; altta sabit duran öğeler --kur kadar yukarıda olmalı.
 - Anıl'ın fotoğrafı büyük durur: ana sayfa ve Hakkımda img/anil-buyuk.webp, diğer başlıklarda img/anil-kucuk.webp.
 - Yazılar kısa: başlık + tek kısa cümle. Yeni metin eklerken bu ölçüyü koru.
 Düzen (Anıl 22 Aralık: "aşağıya doğru çok fazla kaymasın, panel olarak kısa alanlara böl"): ana sayfa PANELLİDİR, aynı anda tek panel görünür. Paneller `<section class="panel" id="...">`: ana, talep (sat/kira formu 2 adım; al formu 3 adım, en üstte Satılık/Kiralık seçimi (#talep data-tur s/k; .sk-s ve .sk-k buna göre görünür); zorunlu alanlar data-zor="Ad" (data-hep: satış ve kira formunda da zorunlu), "Fark etmez" data-tek ile diğer seçimleri kaldırır; ilçe/mahalle listesi js/yer.js (al: çoklu + Tümü, sat/kira: tek seçim; mahalle adı değişirse V nesnesi güncellenir): konum ve bütçe, evin özellikleri, iletişim), portfoy, kredi, gundem, hakkimda, yonlendir, sss, iletisim. Panel içi sekmeler `.sek` + `.sp[data-s]`. Kod: js/panel.js, css/site.css (eski css/panel.css kaldırıldı); her panelin üstünde fotoğraflı .bant başlığı var. Yeni içerik eklerken alt alta uzun bölüm AÇMA; ilgili panelin sekmesine koy. Ölçü: bir panel bilgisayarda en çok ~1,5, telefonda ~2 ekran boyu. js/css değişirse iki sayfadaki `?v=` sürümünü değiştir.
@@ -30,7 +30,7 @@ Commit: user.name "Anıl Yalçın", email noreply@users.noreply.github.com.
    - Her rakam EN AZ İKİ kaynakla doğrulanır; uydurma, tahmin, garanti, yatırım tavsiyesi yok.
    - Ton olumlu ve cesaret verici (olumsuz veride fırsat tarafı), korku dili yok. Emoji/hashtag yok. Semt/ilçe sayma.
    - sahibinden.com'a doğrudan erişme.
-2. **Canlı kur/altın** kendiliğinden güncelleniyor (finans.truncgil.com/v4/today.json, tarayıcıdan 5 sn'de bir). Sadece kaynağın çalıştığını kontrol et (Selling değerleri 0 değil). Bozulduysa index.html'deki RURL için yeni ücretsiz, CORS açık bir kaynak bul.
+2. **Canlı kur/altın** kendiliğinden güncelleniyor (finans.truncgil.com/v4/today.json, tarayıcıdan 15 sn'de bir, yedek: open.er-api.com). Sadece kaynağın çalıştığını kontrol et (Selling değerleri 0 değil). Update_Date bugünün tarihi mi, dolar TCMB kuruna yakın mı (en çok %2 fark) bak. Bozulduysa js/kur.js'deki ANA için yeni ücretsiz, CORS açık bir kaynak bul.
 
 3. **Banka konut kredisi oranları** → `data/bankalar.json` (iki yerde). Kaynak: https://www.kamu1.net/kredi-faiz-oranlari/konut-kredisi tablosu (Banka, Aylık faiz) + Emlak Haber Ajansı / Emlak Manşet günlük "konut kredisi" haberi ve hesapkurdu ile çapraz kontrol. Alanlar: ad, oran (aylık %), kar (katılım bankası ise true), not (tutar/vade sınırı, ek ürün şartı). tarih ve tarihYazi güncellenir. Oran bulunamayan banka listeden çıkarılmaz, eski oranıyla kalır ve özette belirtilir.
 
@@ -41,6 +41,6 @@ Commit: user.name "Anıl Yalçın", email noreply@users.noreply.github.com.
 - **Başarılar** (basarilar/index.html): yeni başarı bilgisi Anıl'dan gelmeden ekleme.
 
 ## Kontrol ve rapor
-- Playwright ile sayfayı aç: hata yok, yatay taşma yok, gundem bölümü dolu, en alttaki döviz satırında sayı var.
+- Playwright ile sayfayı aç: hata yok, yatay taşma yok, gundem bölümü dolu, en alttaki döviz şeridinde sayı ve bugünün saati var.
 - Yayından 1-2 dk sonra canlı adresi curl ile kontrol et (200).
 - Sonunda kısa Türkçe özet: bugünün gündem başlıkları, değişen rakamlar, kontrol sonucu. Bir şey başarısızsa yayınlama, nedenini yaz.
