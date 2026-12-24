@@ -281,6 +281,9 @@ details[open]:not(.nk)>summary::after{content:"–"}
 .soz p{margin:0;color:var(--mut);font-size:14.5px;line-height:1.4}
 
 /* yönlendir, sorular, iletişim */
+.yon-aciklama{margin-top:14px;background:var(--cream);border-radius:16px;padding:18px 20px}
+.yon-aciklama b{font-size:16.5px;font-weight:800;letter-spacing:-.015em}
+.yon-aciklama p{margin:7px 0 0;font-size:15px;line-height:1.5}
 .yon-ornek p{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin:0;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.35}
 .yon-ornek b{white-space:nowrap;flex:none}
 .yon-ornek .son{border-bottom:0;font-weight:700}.yon-ornek .son b{font-size:23px;font-weight:800;letter-spacing:-.03em;color:var(--goldd)}
@@ -364,7 +367,7 @@ footer p{margin:0}
  .kahraman .odul i{display:block;font-size:15px;line-height:1.1}
  .kap{grid-template-columns:minmax(0,1fr);gap:10px;padding-top:14px;padding-bottom:18px}
  .kap a{grid-template-columns:64px minmax(0,1fr)}.kap :is(img,i){width:64px;height:64px}.kap i{font-size:20px}
- .bant{height:150px;margin-bottom:16px}
+ .bant{height:auto;min-height:150px;display:grid;margin-bottom:16px}.bant .in{height:auto;width:100%;padding-top:14px;padding-bottom:14px}
  .bant h2{font-size:23px;max-width:100%}.bant:has(.ben) h2{max-width:64%}
  .bant p{font-size:14px;line-height:1.35;margin-top:6px;max-width:100%}.bant:has(.ben) p{max-width:62%}
  .bant .ben{width:136px;right:-14px;top:14px}
