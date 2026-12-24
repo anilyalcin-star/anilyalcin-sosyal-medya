@@ -186,6 +186,8 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - Rapor verirken: verinin ne kadar güncel olduğunu, kısmi günü ve "Şimdi Ara" sayısının gerçek görüşme olmadığını belirt; Anıl'dan gerçekleşen arama/randevu/yetki sayısını iste ve gerçek maliyeti (yetki başına) hesapla.
 - Kampanya bitmeden 1 gün önce sonuç özeti + bir sonraki tur önerisi (yeni görseller hazır) sun; Anıl'ın sormasını bekleme.
 
+- KARTTAN ÇIKAN TUTAR bütçeden fazladır (24 Aralık, Anıl "2800 lirayı ne zaman nasıl ödeyeceğim?" diye sordu): Meta'nın resmî sayfalarına göre Türkiye'de %5 konum ücreti (1 Ocak 2027'den itibaren %2,5) ve hesapta KDV numarası yoksa %20 KDV eklenir; 2.800 TL bütçe ≈ 3.528 TL. Ödeme otomatik: ödeme düzeyine ulaşınca ve aylık fatura tarihinde karttan çekilir. Bütçe önerirken bu tutarı baştan söyle.
+
 ## Ekip görevleri (raporlar)
 - Her gün: Türkiye emlak haberleri + gündem bülteni (kaynak linkli).
 - Pazartesi: Sosyal medya trend raporu (başarılı emlakçı gönderi türleri ve nedenleri).
