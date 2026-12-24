@@ -20,7 +20,7 @@ for n,t in T.items():
     ara=f'''<div style="position:absolute;left:56px;top:430px;width:530px;height:400px;border-radius:32px;border:6px solid #fff;background:url({P}{t['ph']}) {t['pos']}/cover;box-shadow:0 20px 40px rgba(0,0,0,.25)"></div>
 <img src="{P}anil_kesik.png" style="position:absolute;right:-6px;bottom:0;height:650px">'''
     open(f'kare/{n}-1-ara.html','w').write(page(t,t['h'],ara,phone+'<div><small>Hemen arayın, ücretsiz değerleme</small><b>0 536 321 29 96</b></div>'))
-    site=f'''<div style="position:absolute;right:64px;top:420px;width:380px;height:760px;border-radius:48px;border:12px solid #1a1a1a;background:url({P}site-ana.png) top center/100% auto #252526;box-shadow:0 24px 50px rgba(0,0,0,.4)"></div>
+    site=f'''<div style="position:absolute;right:64px;top:420px;width:380px;height:760px;border-radius:48px;border:12px solid #1a1a1a;background:url({P}site-ana.png) top center/100% auto #fff;box-shadow:0 24px 50px rgba(0,0,0,.4)"></div>
 <div style="position:absolute;left:56px;top:440px;width:500px;font-size:35px;font-weight:800;line-height:1.35">Birkaç soruyu yanıtlayın, çalışmamı hazırlayıp sizi arayayım.</div>
 <div style="position:absolute;left:56px;top:690px;display:flex;align-items:center;gap:22px"><div style="width:140px;height:140px;border-radius:50%;border:5px solid #fff;background:url({P}anil.jpg) center 18%/cover"></div><div style="font-size:22px;font-weight:700"><b style="font-size:34px;font-weight:800;display:block">Anıl Yalçın</b>Century 21 Nokta</div></div>'''
     open(f'kare/{n}-2-site.html','w').write(page(t,'Önce incelemek isterseniz<br><i>sitem</i> size açık.',site,GL+'<div><small>Sitemi ziyaret edin</small><b style="font-size:36px">www.anilyalcin.com</b></div>'))
