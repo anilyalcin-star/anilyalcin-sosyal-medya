@@ -30,7 +30,7 @@ Commit: user.name "Anıl Yalçın", email noreply@users.noreply.github.com.
    - Her rakam EN AZ İKİ kaynakla doğrulanır; uydurma, tahmin, garanti, yatırım tavsiyesi yok.
    - Ton olumlu ve cesaret verici (olumsuz veride fırsat tarafı), korku dili yok. Emoji/hashtag yok. Semt/ilçe sayma.
    - sahibinden.com'a doğrudan erişme.
-2. **Canlı kur/altın** kendiliğinden güncelleniyor (finans.truncgil.com/v4/today.json, tarayıcıdan 15 sn'de bir, yedek: open.er-api.com). Sadece kaynağın çalıştığını kontrol et (Selling değerleri 0 değil). Update_Date bugünün tarihi mi, dolar TCMB kuruna yakın mı (en çok %2 fark) bak. Bozulduysa js/kur.js'deki ANA için yeni ücretsiz, CORS açık bir kaynak bul.
+2. **Canlı kur/altın** kendiliğinden güncelleniyor (finans.truncgil.com/v4/today.json, tarayıcıdan 15 sn'de bir, kaynak bazen yanıtın sonunu kesiyor, bu yüzden JSON.parse yerine fiyatlar metinden okunur; yedekler: aynı kaynağın /v3/today.json adresi, sonra open.er-api.com). Sadece kaynağın çalıştığını kontrol et (Selling değerleri 0 değil). Update_Date bugünün tarihi mi, dolar TCMB kuruna yakın mı (en çok %2 fark) bak. Bozulduysa js/kur.js'deki ANA için yeni ücretsiz, CORS açık bir kaynak bul.
 
 3. **Banka konut kredisi oranları** → `data/bankalar.json` (iki yerde). Kaynak: https://www.kamu1.net/kredi-faiz-oranlari/konut-kredisi tablosu (Banka, Aylık faiz) + Emlak Haber Ajansı / Emlak Manşet günlük "konut kredisi" haberi ve hesapkurdu ile çapraz kontrol. Alanlar: ad, oran (aylık %), kar (katılım bankası ise true), not (tutar/vade sınırı, ek ürün şartı). tarih ve tarihYazi güncellenir. Oran bulunamayan banka listeden çıkarılmaz, eski oranıyla kalır ve özette belirtilir.
 
