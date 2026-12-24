@@ -128,7 +128,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 ## Dijital kartvizit (artifact, 16 Aralık)
 - ASIL KART (Anıl 16 Aralık: "QR okutunca Claude açılıyor, istemiyorum"): bağımsız sayfa docs/kart/index.html + docs/kart/anil-yalcin.vcf → GitHub Pages https://anilyalcin-star.github.io/anilyalcin-sosyal-medya/kart/ YAYINDA (16 Aralık test edildi: sayfa 200, vCard text/x-vcard, QR bu adresi açıyor). Pages kaynağı gh-pages DALI (push ile otomatik açıldı): kartı güncellerken gh-pages dalındaki kart/index.html ve kart/anil-yalcin.vcf güncellenir (docs/kart main'de kopya). QR bu adrese gider. İş e-postası: anil.yalcin@century21.com.tr (kartta ve vCard'da).
 - https://claude.ai/artifact/Wo7cgG794FfTiG8TJBd75y : Ara, WhatsApp, Rehbere kaydet (kart/anil-yalcin.vcf, jsDelivr üzerinden), iletişim, ofis adresi + harita, yorum butonu, sosyal medya, %20 rozeti, iki QR (kart linki + vCard). QR'lar statik SVG (python qrcode).
-- Ofis: Bağdat Cad. No:301B/14 Kadıköy, İstanbul (harita linki, vCard ADR). Yorum butonu: https://www.century21.com.tr/danismanlar/anil-yalcin-4686 . Anıl paylaşımı "linke sahip herkes" yapmalı.
+- Ofis adresi her yerde aynı yazılır (Anıl 24 Aralık: "Adresi aynı yap"): Bağdat Cad. Bulvar Palas Apt. B Blok No:301 Kat:1 D:4, Caddebostan, Kadıköy / İstanbul (kart, vCard ADR, site; eski "301B/14" yazılmaz). Yorum butonu: https://www.century21.com.tr/danismanlar/anil-yalcin-4686 . Anıl paylaşımı "linke sahip herkes" yapmalı.
 
 ## Satıcı fiyat çalışması formu (Anıl 18 Aralık)
 - Canlı web formu: https://anilyalcin-star.github.io/anilyalcin-sosyal-medya/fiyat-formu/ (kişiye özel: ?ad=Ahmet). Kaynak docs/fiyat-formu/ (main) ve gh-pages dalı fiyat-formu/ (yayın; güncellerken ikisini de değiştir).
