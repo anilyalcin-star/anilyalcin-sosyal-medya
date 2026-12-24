@@ -74,7 +74,8 @@ h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.12;margin:0}
 .bant p{margin:8px 0 0;font-size:16.5px;max-width:56%;font-weight:500}
 .bant .ben{position:absolute;right:44px;top:12px;width:210px;max-width:none;height:auto;z-index:-1;filter:drop-shadow(0 10px 22px rgba(4,40,72,.35))}
 .f-cati{background-image:url(../img/fon/catilar.webp)}
-.f-kopru{background-image:url(../img/fon/kopru-bant.webp)}
+.f-manzara{background-image:url(../img/fon/manzara-bant.webp);background-position:50% 8%}
+.f-manzara::before{background:linear-gradient(90deg,rgba(11,112,190,.96) 0%,rgba(12,118,198,.78) 30%,rgba(20,136,216,0) 58%)}
 .f-gok{background-image:url(../img/fon/gok.webp)}
 .f-sahil{background-image:url(../img/fon/sahil.webp)}
 
@@ -264,9 +265,9 @@ details[open]:not(.nk)>summary::after{content:"–"}
 .mkt small{color:var(--mut);font-size:13px}
 
 /* hakkımda */
-.ben-b{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:36px;align-items:end;min-height:min(560px,calc(100svh - 90px - var(--kur)));background:#58b4f7 url(../img/fon/kopru.webp) 100% 40%/cover no-repeat;margin-bottom:26px;padding:26px 36px 0}
+.ben-b{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:36px;align-items:end;min-height:min(560px,calc(100svh - 90px - var(--kur)));background:#58b4f7 url(../img/fon/manzara.webp) 50% 22%/cover no-repeat;margin-bottom:26px;padding:26px 36px 0}
 .ben-b>img{width:100%;height:auto;align-self:end;filter:drop-shadow(0 18px 30px rgba(6,45,80,.28))}
-.ben-y{align-self:center;background:#fff;border-radius:24px;padding:30px 32px;margin-bottom:26px;box-shadow:0 24px 50px rgba(8,50,84,.22)}
+.ben-y{align-self:end;background:#fff;border-radius:24px;padding:30px 32px;margin-bottom:26px;box-shadow:0 24px 50px rgba(8,50,84,.22)}
 .ben-y h2{font-size:clamp(28px,3vw,40px)}
 .ben-y p{margin:12px 0 0;font-size:17px}
 .ben-y .git{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
@@ -395,8 +396,8 @@ footer p{margin:0}
  .soz div{padding:14px 16px;display:grid;grid-template-columns:26px minmax(0,1fr);gap:0 12px;align-items:center}.soz svg{grid-row:1/3}.soz h3{margin:0 0 2px;font-size:16px}
  .mkt div{padding:16px 18px}.mkt b{font-size:28px}
  .cc{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 12px;padding:13px 14px;align-items:center}.cc .ico{margin:0;width:44px;height:44px;grid-row:1/4}.cc span{font-size:15.5px}
- .ben-b{display:block;min-height:0;padding:14px 0 0;background-image:url(../img/fon/kopru-tel.webp);background-position:58% 6%;margin-bottom:16px}
- .ben-b>img{width:92%;margin:0 auto}
+ .ben-b{display:block;min-height:0;padding:34px 0 0;background-image:url(../img/fon/manzara-dik.webp);background-position:100% 0;margin-bottom:16px}
+ .ben-b>img{width:80%;margin:0 0 0 -16px}
  .ben-y{position:relative;margin:-52px 14px 16px;padding:20px 18px;border-radius:20px}
  .ben-y p{font-size:15.5px}.ben-y .btn{flex:1 1 100%}
  .map iframe{min-height:250px}
