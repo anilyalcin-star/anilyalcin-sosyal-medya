@@ -20,8 +20,8 @@ fonts=f"""
 P='file://'+S+'/foto/'
 
 phone='<svg viewBox="0 0 24 24" width="40" height="40"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>'
-def cta(bg,fg,b):
-    return f'<div class=cta style="position:absolute;left:64px;bottom:{b}px;background:{bg};color:{fg};border-radius:999px;padding:20px 32px;display:flex;align-items:center;gap:14px;box-shadow:0 14px 30px rgba(0,0,0,.25)">{phone}<div><small style="display:block;font-size:21px;font-weight:700">Hemen arayın, ücretsiz değerleme</small><b style="font-size:42px;font-weight:800;white-space:nowrap">0 536 321 29 96</b></div></div>'
+def cta(bg,fg,b,site='#fff'):
+    return f'<div class=cta style="position:absolute;left:64px;bottom:{b}px;background:{bg};color:{fg};border-radius:999px;padding:20px 32px;display:flex;align-items:center;gap:14px;box-shadow:0 14px 30px rgba(0,0,0,.25)">{phone}<div><small style="display:block;font-size:21px;font-weight:700">Hemen arayın, ücretsiz değerleme</small><b style="font-size:42px;font-weight:800;white-space:nowrap">0 536 321 29 96</b></div></div><div style="position:absolute;left:68px;bottom:{b+146}px;display:flex;align-items:center;gap:12px;font-family:Man;font-weight:800;font-size:34px;color:{site}"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3 3 3.8 6 3.8 9.5s-.8 6.500-3.800 9.500c-3-3-3.800-6-3.800-9.500S9 5.500 12 2.500z"/></svg>www.anilyalcin.com</div>'
 def rozet(bg,fg,acc,top,right=64):
     return f'<div style="position:absolute;right:{right}px;top:{top}px;background:{bg};color:{fg};border-radius:18px;padding:12px 18px;text-align:center;font-weight:800;font-size:18px;line-height:1.2;border:3px solid #e8c766"><b style="font-family:Bri;font-size:48px;display:block;line-height:1;color:{acc}">%20</b>Satılık portföylerde<br>kazanç paylaşımı</div>'
 
@@ -74,7 +74,7 @@ h1{{position:absolute;left:64px;right:64px;top:{t+(165 if st else 145)}px;font-f
 <h1>Evinizi satmak mı?<br><i>İlk adımı birlikte</i> atalım.</h1>
 <img class=an src="{P}anil_kesik.png"><div class=ev></div>
 <div class=sub>Fiyat, süreç ve masraflar baştan açık. Tek telefonla ücretsiz değerleme.</div>
-{cta('#2a0b1a','#fff',b)}
+{cta('#2a0b1a','#fff',b,'#2a0b1a')}
 </body></html>"""
 for n,f in [('1-anahtar',v1),('2-deger',v2),('3-ilk-adim',v3)]:
     for k,h in [('post',1350),('story',1920)]:
