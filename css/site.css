@@ -48,9 +48,9 @@ h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.12;margin:0}
 .panel.hero{padding:0}
 .kahraman{position:relative;overflow:hidden;min-height:max(540px,calc(100svh - 176px - var(--kur)));background:#58b4f7;isolation:isolate}
 .kahraman .fon{position:absolute;inset:0;z-index:-2}
-.kahraman .fon img{width:100%;height:100%;object-fit:cover;object-position:100% 38%}
+.kahraman .fon img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
 .kahraman .ben{position:absolute;left:-10px;bottom:0;height:94%;max-height:760px;width:auto;max-width:none;z-index:-1;filter:drop-shadow(0 18px 30px rgba(6,45,80,.28))}
-.kahraman .soz1{position:absolute;left:clamp(350px,42%,560px);top:clamp(38px,8.5vh,92px);width:min(470px,54%)}
+.kahraman .soz1{position:absolute;left:54%;top:clamp(30px,6.5vh,76px);width:44%}
 .kahraman h1{font-size:clamp(38px,4.5vw,62px);color:#08294a}
 .kahraman .kim{margin:14px 0 0;font-size:18px;line-height:1.45;font-weight:600;color:#08294a}
 .kahraman .git{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
@@ -327,7 +327,7 @@ footer .fl2 a{min-height:36px;display:inline-flex;align-items:center;text-decora
 footer p{margin:0}
 .mbar{display:none}
 
-@media (max-width:1240px){.kahraman .soz1{left:40%;width:57%}.kahraman .kim{max-width:300px}.kap a{grid-template-columns:72px minmax(0,1fr);gap:0 12px}.kap :is(img,i){width:72px;height:72px}.kap i{font-size:23px}}
+@media (max-width:1240px){.kahraman .soz1{left:54%;width:44%}.kahraman .kim{max-width:300px}.kap a{grid-template-columns:72px minmax(0,1fr);gap:0 12px}.kap :is(img,i){width:72px;height:72px}.kap i{font-size:23px}}
 
 /* tablet ve telefon: soldaki şerit daralır ama açık kalır */
 @media (max-width:1000px){
@@ -349,18 +349,19 @@ footer p{margin:0}
 }
 @media (min-width:681px) and (max-width:1000px) and (orientation:portrait){
  .kahraman .soz1{left:30px;right:30px;top:44px;width:auto}.kahraman .kim{max-width:none}
- .kahraman .ben{height:calc(100% - 290px);max-height:820px;left:-6px}
+ .kahraman .ben{height:calc(100% - 290px);max-height:820px;left:-20px}
+ .kahraman .fon img{object-position:0 0}
 }
 @media (max-width:680px){
  :root{--yan:74px}
  .in{padding-left:15px;padding-right:max(15px,env(safe-area-inset-right))}
  .panel{padding-bottom:26px}
  .kahraman{min-height:max(500px,calc(100svh - 63px - var(--kur)))}
- .kahraman .fon img{object-position:58% 0}
+ .kahraman .fon img{object-position:0 0}
  .kahraman .soz1{position:static;width:auto;padding:22px 12px 0 16px}
  .kahraman h1{font-size:clamp(27px,9vw,38px)}
  .kahraman .kim{font-size:15px;margin-top:9px;max-width:none}
- .kahraman .ben{left:-34px;height:calc(100% - 172px);max-height:545px;bottom:0}
+ .kahraman .ben{left:-58px;height:calc(100% - 172px);max-height:545px;bottom:0}
  .kahraman .git{position:absolute;left:14px;right:14px;bottom:14px;margin:0;display:grid;gap:8px}
  .kahraman .git .btn{min-height:50px;width:100%;box-shadow:0 8px 22px rgba(6,45,80,.25)}
  .kahraman .odul{right:12px;bottom:134px;max-width:128px;border-radius:14px;padding:9px 12px;font-size:12px;line-height:1.3;display:block;text-align:left}
