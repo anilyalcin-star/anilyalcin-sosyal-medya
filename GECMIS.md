@@ -195,3 +195,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Fiyat formundan "Cephe" sorusu silindi (Anıl istedi).
 - Site fotoğrafı yine değişti (Anıl: İstanbul'u anlatan en güzel fotoğraf, yakınlaştırma yok, az gökyüzü, durmadan dalgalanan bayrak): bilgisayarda Galata Kulesi ve tarihî yarımada, telefonda Sultanahmet; gerçek çekimden kesilmiş hareketli bayrak bütün sayfalarda. Paylaşım resimleri de yenilendi.
 - Altıntepe portföyü için havadan görüntü istendi. Harita verisinden üç boyutlu canlandırma yapıldı, Anıl "oyun gibi" diye beğenmedi, kullanılmıyor. Gerçek kaynaklar araştırıldı: Google'da sokağın yalnız düz uydu görüntüsü var ve tanıtımda yasak; Esri uydu görüntüsü ücretsiz anahtarla ve kaynak yazılarak kullanılabilir; en iyisi gerçek drone pilotu.
+- Altıntepe için havadan / uydu görüntülü video işinden Anıl vazgeçti ("Tamam, vazgeçtim, istemiyorum"). Hiçbir şey paylaşılmadı.
