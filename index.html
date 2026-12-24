@@ -22,8 +22,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"RealEstateAgent","name":"Anıl Yalçın - Century 21 Nokta Gayrimenkul","telephone":"+905363212996","email":"anil.yalcin@century21.com.tr","image":"https://www.anilyalcin.com/img/anil.jpg","address":{"@type":"PostalAddress","streetAddress":"Bağdat Cad. Bulvar Palas Apt. B Blok No:301 Kat:1 D:4","addressLocality":"Kadıköy","addressRegion":"İstanbul","addressCountry":"TR"},"areaServed":"İstanbul","sameAs":["https://www.instagram.com/anilyalcin_c21","https://www.tiktok.com/@anilyalcinnn","https://www.facebook.com/1486993944488331","https://www.century21.com.tr/danismanlar/anil-yalcin-4686"]}
 </script>
-<link rel="stylesheet" href="css/hareket.css?v=24ara1">
-<link rel="stylesheet" href="css/site.css?v=24ara1">
+<link rel="stylesheet" href="css/hareket.css?v=24ara2">
+<link rel="stylesheet" href="css/kur.css?v=24ara2">
+<link rel="stylesheet" href="css/site.css?v=24ara2">
 </head>
 <body>
 <div id="perde" aria-hidden="true"><img src="img/nokta-koyu.svg" alt=""></div>
@@ -268,7 +269,6 @@
     <p>Ticaret Yetki Belge No: 3408544 · Mesleki Yeterlilik Belge No: YB0162/17UY0333-5/00/4621 · <a href="https://www.century21.com.tr/kisisel-verilerin-korunmasi-kanunu" target="_blank" rel="noopener">KVKK aydınlatma metni</a> · İstanbul fotoğrafları: Pexels</p>
   </div>
 </footer>
-<div class="tick" id="tick"><div class="in"><span>Dolar <b data-k="USD">…</b></span><span>Euro <b data-k="EUR">…</b></span><span>Gram altın <b data-k="GRA">…</b></span><span>Çeyrek <b data-k="CEYREKALTIN">…</b></span><span>Tam altın <b data-k="TAMALTIN">…</b></span></div></div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Fotoğraflar">
   <img id="lb-a" alt=""><img id="lb-b" alt="">
@@ -282,23 +282,6 @@
 
 <script>
 (function(){
-
- // canlı kur ve altın
- const RURL='https://finans.truncgil.com/v4/today.json';
- const tl=(n,d)=>Number(n).toLocaleString('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d});
- let kurT=null;
- function kurGoster(d){
-   const dg={USD:2,EUR:2,GRA:0,CEYREKALTIN:0,TAMALTIN:0};
-   Object.keys(dg).forEach(k=>{const v=d[k];if(!v||!+v.Selling)return;const ch=+v.Change||0;
-    document.querySelectorAll('.tick [data-k="'+k+'"]').forEach(b=>{b.textContent=tl(v.Selling,dg[k])+' ₺';b.className=ch>0?'up':ch<0?'dn':'';});});
- }
- try{const c=JSON.parse(localStorage.getItem('kur_son')||'null');if(c)kurGoster(c);}catch(e){}
- function kur(){
-  clearTimeout(kurT);
-  fetch(RURL+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{kurGoster(d);try{localStorage.setItem('kur_son',JSON.stringify(d));}catch(e){}kurT=setTimeout(kur,5000);})
-  .catch(()=>{kurT=setTimeout(kur,1500);});
- }
- kur();
 
  // günün gayrimenkul gündemi
  fetch('data/gundem.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(g=>{
@@ -440,12 +423,13 @@
  let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)goster(i+(d<0?1:-1));});
 })();
 </script>
-<script src="js/yer.js?v=24ara1"></script>
-<script src="js/uygulama.js?v=24ara1"></script>
-<script src="js/panel.js?v=24ara1"></script>
+<script src="js/yer.js?v=24ara2"></script>
+<script src="js/uygulama.js?v=24ara2"></script>
+<script src="js/kur.js?v=24ara2"></script>
+<script src="js/panel.js?v=24ara2"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="js/hareket.js?v=24ara1" defer></script>
+<script src="js/hareket.js?v=24ara2" defer></script>
 </body>
 </html>
