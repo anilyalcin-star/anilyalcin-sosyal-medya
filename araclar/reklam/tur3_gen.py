@@ -64,10 +64,10 @@ def v3(h):  # mercan-pembe, anıl büyük + maket ev
     st=h>1500; t=150 if st else 60; b=230 if st else 56
     return f"""<!doctype html><html lang=tr><head><meta charset=utf-8><style>{fonts}
 :root{{--h:{h}px}} body{{font-family:Man;color:#2a0b1a;position:relative;background:radial-gradient(90% 70% at 80% 60%,#ffd1dc 0%,#ff7a8a 55%,#ff4f6d 100%)}}
-h1{{position:absolute;left:64px;right:64px;top:{t+(150 if st else 110)}px;font-family:Ant;font-weight:400;font-size:{'120' if st else '104'}px;line-height:.95;text-transform:uppercase;color:#fff;text-shadow:0 6px 0 rgba(120,0,40,.18)}} h1 i{{font-style:normal;color:#2a0b1a}}
-.ev{{position:absolute;left:64px;top:{t+(560 if st else 440)}px;width:{'420' if st else '380'}px;height:{'420' if st else '330'}px;border-radius:36px;background:url({P}p7578939.jpg) center/cover;border:6px solid #fff;transform:rotate(-4deg);box-shadow:0 24px 40px rgba(120,0,40,.3)}}
-.sub{{position:absolute;left:64px;width:{'470' if st else '430'}px;top:{t+(1030 if st else 820)}px;font-size:{'32' if st else '27'}px;font-weight:800;line-height:1.3}}
-.an{{position:absolute;right:-10px;bottom:{b-10}px;height:{'1000' if st else '780'}px}}
+h1{{position:absolute;left:64px;right:64px;top:{t+(165 if st else 145)}px;font-family:Ant;font-weight:400;font-size:{'108' if st else '92'}px;line-height:1.18;text-transform:uppercase;color:#fff;text-shadow:0 6px 0 rgba(120,0,40,.18)}} h1 i{{font-style:normal;color:#2a0b1a}}
+.ev{{position:absolute;left:64px;top:{t+(600 if st else 510)}px;width:{'400' if st else '370'}px;height:{'400' if st else '300'}px;border-radius:36px;background:url({P}p7578939.jpg) center/cover;border:6px solid #fff;transform:rotate(-4deg);box-shadow:0 24px 40px rgba(120,0,40,.3)}}
+.sub{{position:absolute;left:64px;width:{'400' if st else '430'}px;top:{t+(1050 if st else 860)}px;font-size:{'32' if st else '27'}px;font-weight:800;line-height:1.3}}
+.an{{position:absolute;right:-10px;bottom:{b-10}px;height:{'880' if st else '760'}px}}
 .ad{{position:absolute;right:64px;bottom:{b+20}px;text-align:right;color:#fff;font-weight:700;font-size:20px;text-shadow:0 2px 8px rgba(0,0,0,.4)}} .ad b{{font-family:Ant;font-weight:400;font-size:38px;display:block}}
 </style></head><body>
 <img src="{P}c21-beyaz.svg" style="position:absolute;left:64px;top:{t+20}px;height:34px">{rozet('#2a0b1a','#fff','#ff9fb0',t)}
