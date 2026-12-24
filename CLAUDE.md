@@ -57,6 +57,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - İçerik GÜNDEM HABERLERİNE bağlı olmalı. Ayrıca Anıl'ı tanıtan bir bölüm olsun.
 - Gönderi 1080x1350 (4:5), story 1080x1920.
 - HAREKETLİ VİDEO YAPMA (Anıl 14-15 Aralık: "Hareketli video olarak paylaşma", "Bunları video olarak yapmıyorsun değil mi?"). Günlük içerik yalnızca sabit gönderi (4:5) + sabit story (9:16). Video sadece Anıl açıkça isterse hazırlanır.
+- HAVADAN GÖRÜNÜM / DRONE (Anıl 24 Aralık: "Neden bunu oyun gibi gösteriyorsun gerçek görselleri kullan"): üç boyutlu canlandırma, çizilmiş bina ve sokak YAPILMAZ; yalnız gerçek drone çekimi, kaynak yazılan uydu görüntüsü ya da gerçek fotoğraf. Seçenekler ve izin durumu .claude/skills/drone/SKILL.md.
 - Harita/uydu videolarında GERÇEK görüntü kullan; çizgi film/oyun (neon HUD, tarama çizgisi) havası yok (Anıl 10 Aralık). Kaynaklar: NASA GIBS Blue Marble (gibs.earthdata.nasa.gov) ve Sentinel-2 cloudless 2016 (tiles.maps.eox.at, CC BY 4.0, videoda küçük atıf yaz). Seçim efekti sade beyaz köşe çizgileriyle.
 
 ## Müzik

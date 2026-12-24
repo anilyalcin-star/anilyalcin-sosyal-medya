@@ -1,1 +1,0 @@
-cd "$(dirname "$0")"; python3 -I -m http.server 8990 --bind 127.0.0.1 -d . >/dev/null 2>&1 & P=$!; sleep 1; A=(); for k in 0 1 2 3; do node cek.js $k 4 & A+=($!); done; wait "${A[@]}"; kill $P; ls ../kare/f_*.jpg | wc -l
