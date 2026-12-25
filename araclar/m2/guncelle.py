@@ -2,7 +2,7 @@
 # piyasa.json: python3 piyasa.py piyasa.json (emlakjet/Endeksa mahalle ortalamaları)
 # sah.json: BETAM sahibindex aylık İstanbul satılık/kiralık m² ortancası (s,k) ve aynı ayın Endeksa İstanbul değeri (eS,eK)
 # model.json: python3 model.py ... (özellik katsayıları + mahalle düzeltmesi; Endeksa brüt ortalamasını net m² fiyatına çevirir; ağaçlar)
-import json,sys,re,collections,os,math
+import json,sys,re,collections,os,math,datetime
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 P=json.load(open(sys.argv[1]));MOD=json.load(open('model.json'));ILCE=json.load(open('ilce.json'));SAH=json.load(open('sah.json'))
 iad=lambda s:ILCE.get(s.replace('istanbul-',''),s)
@@ -25,7 +25,8 @@ il={iad(sl):[net(v['satilik'].get('m2'),'satilik',sl),net(v.get('kiralik',{}).ge
 nm=sum(len(v) for v in d.values()); no=sum(len(v) for v in old['m'].values())
 if nm<0.9*no: sys.exit(f'HATA: mahalle sayısı düştü ({nm} < {no}); yayınlanmadı')
 don=collections.Counter(r['satilik'].get('donem') for r in P['mahalle'] if r['satilik'].get('donem')).most_common(1)[0][0]
-D={'m':d,'i':il,'mod':{t:{'sd':m['sd'],'n':m['n'],'c':m['c'],'yas':m['yas'],'g':MOD['girdi'][t],'dm':m['dm'],'a':m['agac']} for t,m in MOD.items() if t in('satilik','kiralik')},'donem':don,'sah':SAH}
+G=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3)))  # ilanların toplandığı gün, sayfada görünür
+D={'m':d,'i':il,'mod':{t:{'sd':m['sd'],'n':m['n'],'c':m['c'],'yas':m['yas'],'g':MOD['girdi'][t],'dm':m['dm'],'a':m['agac']} for t,m in MOD.items() if t in('satilik','kiralik')},'donem':don,'sah':SAH,'gun':f"{G.day} {'Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık'.split()[G.month-1]} {G.year}"}
 L[i]='const D='+json.dumps(D,ensure_ascii=False,separators=(',',':'))+';'
 open('sablon.html','w').write('\n'.join(L))
 print(f'tamam: {nm} mahalle, dönem {don}, sahibinden {SAH["donem"]}')
