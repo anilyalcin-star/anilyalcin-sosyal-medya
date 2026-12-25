@@ -46,7 +46,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.12;margin:0}
 
 /* ana sayfa: köprü ve büyük portre */
 .panel.hero{padding:0}
-.kahraman{position:relative;overflow:hidden;min-height:max(540px,calc(100svh - 176px - var(--kur)));background:#58b4f7;isolation:isolate}
+.kahraman{position:relative;overflow:hidden;min-height:max(520px,calc(100svh - 230px - var(--kur)));background:#58b4f7;isolation:isolate}
 .kahraman .fon{position:absolute;inset:0;z-index:-2}
 .kahraman .fon img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
 .kahraman .bayrak{--b:clamp(150px,17.5vw,300px);z-index:-1;left:34%;top:10px}
@@ -58,7 +58,11 @@ h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.12;margin:0}
 .kahraman .git .btn{min-height:54px;flex:1 1 auto;padding:0 14px;font-size:16px;white-space:nowrap}
 .odul{position:absolute;right:22px;bottom:20px;display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--ink);border-radius:999px;padding:9px 17px;font-size:13.5px;font-weight:700;text-decoration:none;box-shadow:var(--golge)}
 .odul i{font-style:normal;color:#e59a00}
-.kap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-top:18px;padding-bottom:26px}
+.gunluk{display:flex;align-items:center;gap:14px;margin-top:16px;padding:7px 18px 7px 7px;background:#fff;border-radius:999px;box-shadow:var(--golge);text-decoration:none;font-size:15px;line-height:1.3}
+.gunluk b{flex:none;background:#e3f2fc;color:#0b5f9f;border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:700}
+.gunluk span{flex:1;min-width:0;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gunluk em{flex:none;font-style:normal;font-weight:700;color:#0b6fb8}
+.kap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-top:14px;padding-bottom:26px}
 .kap a{display:grid;grid-template-columns:92px minmax(0,1fr);gap:0 14px;align-items:center;background:#fff;border-radius:var(--r);padding:10px;text-decoration:none;box-shadow:var(--golge);transition:transform .25s cubic-bezier(.22,1,.36,1)}
 .kap a:hover{transform:translateY(-4px)}
 .kap :is(img,i){width:92px;height:92px;border-radius:12px;object-fit:cover}
@@ -373,13 +377,14 @@ footer p{margin:0}
  .kahraman .git .btn{min-height:50px;width:100%;box-shadow:0 8px 22px rgba(6,45,80,.25)}
  .kahraman .odul{right:12px;bottom:134px;max-width:128px;border-radius:14px;padding:9px 12px;font-size:12px;line-height:1.3;display:block;text-align:left}
  .kahraman .odul i{display:block;font-size:15px;line-height:1.1}
+ .gunluk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;margin-top:14px;padding:12px 16px 13px;border-radius:var(--r);font-size:15.5px}.gunluk b{justify-self:start;padding:5px 11px;font-size:12.5px}.gunluk em{grid-row:1;grid-column:2;align-self:center}.gunluk span{grid-column:1/-1;white-space:normal;margin-top:3px}
  .kap{grid-template-columns:minmax(0,1fr);gap:10px;padding-top:14px;padding-bottom:18px}
  .kap a{grid-template-columns:64px minmax(0,1fr)}.kap :is(img,i){width:64px;height:64px}.kap i{font-size:20px}
  .bant{height:auto;min-height:150px;display:grid;margin-bottom:16px}.bant .in{height:auto;width:100%;padding-top:14px;padding-bottom:14px}
  .bant h2{font-size:23px;max-width:100%}.bant:has(.ben) h2{max-width:64%}
  .bant p{font-size:14px;line-height:1.35;margin-top:6px;max-width:100%}.bant:has(.ben) p{max-width:62%}
  .bant .ben{width:136px;right:-14px;top:14px}
- .f-manzara .bayrak{--b:112px;--d:3px;left:auto;right:6px;top:6px}
+ .f-manzara .bayrak{--b:112px;--d:3px;left:auto;right:6px;top:6px}.f-manzara p{max-width:calc(100% - 118px)}
  .js .sek{gap:7px;margin-bottom:14px}
  .sek :is(button,a){padding:0 14px;font-size:13.5px}
  .lf{padding:16px 14px 18px}
