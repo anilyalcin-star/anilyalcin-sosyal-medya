@@ -24,7 +24,7 @@
 </script>
 <link rel="stylesheet" href="css/hareket.css?v=24ara2">
 <link rel="stylesheet" href="css/kur.css?v=24ara8">
-<link rel="stylesheet" href="css/site.css?v=24ara8">
+<link rel="stylesheet" href="css/site.css?v=25ara1">
 </head>
 <body>
 <div id="perde" aria-hidden="true"><img src="img/nokta-koyu.svg" alt=""></div>
@@ -58,6 +58,7 @@
     </div>
     <a class="odul" href="basarilar/"><i>★</i> Günün Ciro Şampiyonu, 7 Aralık 2026</a>
   </div>
+  <div class="in"><a class="gunluk" href="#gundem"><b id="g-gun">Bugünün haberi</b><span id="g-ozet">Gayrimenkulde bugün</span><em>Oku</em></a></div>
   <div class="in kap">
     <a href="#ilanlarim"><img src="img/ilan/k/01.jpg" alt="" width="240" height="180"><span><b>Altıntepe’de 3+1 daire</b><span>11.550.000 ₺</span></span></a>
     <a href="#kredi"><i class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 12 4l9 5.5zM5 10v8M10 10v8M14 10v8M19 10v8M3 20.5h18"/></svg></i><span><b>Taksitinizi hesaplayın</b><span>22 banka bir arada</span></span></a>
@@ -188,7 +189,7 @@
 </section>
 
 <section class="panel" id="gundem" data-baslik="Haberler">
-  <div class="bant f-manzara"><span class="bayrak"><picture><source media="(max-width:680px)" srcset="img/bayrak-k.webp"><img src="img/bayrak.webp" alt="Dalgalanan Türk bayrağı" width="380" height="265" loading="lazy"></picture></span><div class="in"><h2>Haberler</h2><p>Gayrimenkulde bugün.</p></div></div>
+  <div class="bant f-manzara"><span class="bayrak"><picture><source media="(max-width:680px)" srcset="img/bayrak-k.webp"><img src="img/bayrak.webp" alt="Dalgalanan Türk bayrağı" width="380" height="265" loading="lazy"></picture></span><div class="in"><h2>Haberler</h2><p id="g-bant">Gayrimenkulde bugün.</p></div></div>
   <div class="in">
     <div class="sek"><button data-s="haber">Bugün</button><button data-s="rakam">Rakamlarla İstanbul</button></div>
     <div class="sp on" data-s="haber"><article class="news"><p class="nd" id="g-tarih"></p><div id="g-metin"><p>Yükleniyor…</p></div><details class="nk"><summary>Kaynaklar</summary><p id="g-kaynak"></p></details></article></div>
@@ -287,7 +288,11 @@
 
  // günün gayrimenkul gündemi
  fetch('data/gundem.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(g=>{
-  document.getElementById('g-tarih').textContent=g.tarihYazi;
+  // haberin tarihi hep görünür; bugüne ait değilse "bugün" yazmaz
+  const gn=new Date(g.tarih+'T12:00:00+03:00').toLocaleDateString('tr-TR',{weekday:'long',timeZone:'Europe/Istanbul'}),bu=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Istanbul'})===g.tarih,tam=g.tarihYazi+' '+gn;
+  document.getElementById('g-tarih').textContent=tam;document.getElementById('g-gun').textContent=tam;
+  document.getElementById('g-bant').textContent=(bu?'Gayrimenkulde bugün: ':'Son güncelleme: ')+tam;
+  document.getElementById('g-ozet').textContent=(g.paragraflar[0].match(/^.{12,}?[.!?](?=\s|$)/)||[g.paragraflar[0]])[0].replace(/\.$/,'');
   // ilk cümle başlık olur, devamı dokununca açılır
   const m=document.getElementById('g-metin');m.innerHTML='';
   g.paragraflar.forEach(t=>{const c=t.match(/^(.{12,}?[.!?])\s+(?=[A-ZÇĞİÖŞÜ0-9“"])(.+)$/s),k=document.createElement(c?'details':'div');k.className='hb';
@@ -427,7 +432,7 @@
 </script>
 <script src="js/yer.js?v=24ara2"></script>
 <script src="js/uygulama.js?v=24ara2"></script>
-<script src="js/kur.js?v=24ara3"></script>
+<script src="js/kur.js?v=25ara1"></script>
 <script src="js/panel.js?v=24ara2"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>

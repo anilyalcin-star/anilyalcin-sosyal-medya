@@ -1,29 +1,21 @@
 {
- "tarih": "2026-12-24",
- "tarihYazi": "24 Aralık 2026",
+ "tarih": "2026-12-25",
+ "tarihYazi": "25 Aralık 2026",
  "paragraflar": [
-  "İmar kuralları Resmî Gazete'de yenilendi. Açılır kapanır cam balkon; güvenlik, görünüm ve kullanım şartlarına uyuyorsa ruhsat istemiyor. Apartmanlarda kural olarak kat maliklerinin beşte dördünün yazılı onayı da gerekiyor. Müstakil evlerde çatı terasının en fazla yüzde 40'ına izinle cam sistem yapılabiliyor.",
+  "Eski binalarda tadilat kuralı kolaylaştı. İlk ruhsatı 1 Ocak 2023'ten önce alınan binalar, esaslı tadilatta yenilenebilir enerji şartına girmiyor. Değişiklik 25 Aralık tarihli Resmî Gazete'de yayımlandı.",
   "En düşük konut kredisi oranı yüzde 2,84. Bankalar arasında büyük fark var; karşılaştırmak taksitinizi hafifletebilir.",
-  "Tek evi olana ikinci ev kredisi kolaylaştı. BDDK'nın kısıtlaması artık yalnızca en az iki konutu bulunanlara uygulanıyor.",
+  "İstanbul'da riskli evini yenileyene destek 2027 sonuna dek sürüyor. Konut başına 875 bin TL hibe veriliyor. Kredi ve taşınma yardımı eklenince toplam 1 milyon 875 bin TL'ye ulaşıyor.",
   "Her 100 kişiden yaklaşık 37'si gayrimenkulü tercih ediyor. Merkez Bankası'nın aralık anketinde bu pay 0,2 puan yükseldi, altınınki 2 puan geriledi.",
   "İstanbul'da konut fiyatları bir yılda yüzde 24,3 arttı. Rakam kasım ayına ait. Aralıkta yenilenen kira sözleşmelerinde üst sınır yüzde 31,13."
  ],
  "kaynaklar": [
   {
-   "ad": "Emlak Haber Ajansı (imar yönetmeliği)",
-   "url": "https://www.emlakhaberajansi.com/imar-yonetmeligi-degisti-cati-terasi-ve-tadilatta-yeni-kurallar.html"
+   "ad": "Resmî Gazete (25 Aralık 2026)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-2.htm"
   },
   {
-   "ad": "Emlak Manşet (imar yönetmeliği)",
-   "url": "https://www.emlakmanset.com/cam-balkondan-cati-terasina-yeni-kurallar-imar-yonetmeligi-degisti.html"
-  },
-  {
-   "ad": "Resmî Gazete (24 Aralık 2026)",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-2.htm"
-  },
-  {
-   "ad": "Kat Mülkiyeti Kanunu, madde 19",
-   "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.634.pdf"
+   "ad": "Endeks24 (enerji kuralı)",
+   "url": "https://www.endeks24.com/tadilatta-sifir-enerji-kurali-2023-oncesi-ruhsatli-binalari-kapsamiyor"
   },
   {
    "ad": "Kamu1 konut kredisi oranları",
@@ -34,16 +26,12 @@
    "url": "https://www.hesapkurdu.com/konut-kredisi"
   },
   {
-   "ad": "QNB Invest (TCMB faiz kararı)",
-   "url": "https://www.qnbinvest.com.tr/investodak/qnbarastirma/tcmb-aralik-ayi-faiz-kararini-acikladi-politika-faizi-36da-sabit-tutuldu"
+   "ad": "Endeks24 (dönüşüm desteği)",
+   "url": "https://www.endeks24.com/kentsel-donusumde-kaynak-artti-istanbul-da-konuta-875-bin-lira-hibe-var"
   },
   {
-   "ad": "Emlak Haber Ajansı (BDDK kuralları)",
-   "url": "https://www.emlakhaberajansi.com/konut-kredisinde-2026-yil-sonu-bddk-limitleri-ve-pesinat-hesabi.html"
-  },
-  {
-   "ad": "Foreks (BDDK kararı)",
-   "url": "https://www.foreks.com/haber/detay/6b0046f6333e6b7995ff4f93/PICNEWS/tr/bddk-en-az-iki-konutu-olanlar-icin-kredi-oranini-yuzde-75-azaltacak-20-11-26/"
+   "ad": "Sözcü (dönüşüm desteği)",
+   "url": "https://www.sozcu.com.tr/amp/istanbullulara-1-milyon-875-bin-lira-icin-sure-uzatildi-karar-bugun-resmilesti-p370870"
   },
   {
    "ad": "CNN Türk (TCMB anketi)",
