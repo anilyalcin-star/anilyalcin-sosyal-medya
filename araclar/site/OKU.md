@@ -40,6 +40,7 @@ Commit: user.name "Anıl Yalçın", email noreply@users.noreply.github.com.
 ## Değiştiyse güncelle (index.html, iki yerde)
 - **Kredi**: oranlar ve tarih data/bankalar.json'dan gelir, index.html'de elle değişecek faiz yazısı yok.
 - **Rakamlarla İstanbul** (`.mkt`): TCMB KFE İstanbul yıllık artış (her ay ~3. hafta), sahibindex İstanbul m² ortancası (BETAM, ayın ~20-23'ü), TCMB ekspertiz İstanbul m² (çeyreklik). Kaynak satırındaki dönemi de güncelle.
+- **İlan mesajları**: "Görmek istiyorum" ve "Teklif ver" WhatsApp metni sayfadaki ilandan oluşur (#ilan data-adres, data-oda, .spec, .price; Anıl 26 Aralık: ilan numarası değil adres ve bilgiler yazsın). Yeni ilanda data-adres ve data-oda da değişir; adrese bina ve daire numarası yazılmaz, yalnız resmî ilanda görünen sokak.
 - **İlan** (`#portfoy`): https://www.century21.com.tr/danismanlar/anil-yalcin-4686 sayfasındaki portföyleri kontrol et. Fiyat/özellik değiştiyse güncelle; ilan kalktıysa ya da yeni ilan eklendiyse siteyi DEĞİŞTİRME, Anıl'a özetle bildir (onay gerekir).
 - **Başarılar** (basarilar/index.html): yeni başarı bilgisi Anıl'dan gelmeden ekleme.
 
