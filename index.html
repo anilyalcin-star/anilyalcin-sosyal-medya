@@ -21,7 +21,7 @@
 </script>
 <link rel="stylesheet" href="css/hareket.css?v=24ara2">
 <link rel="stylesheet" href="css/kur.css?v=24ara8">
-<link rel="stylesheet" href="css/site.css?v=26ara1">
+<link rel="stylesheet" href="css/site.css?v=26ara2">
 </head>
 <body>
 <div id="perde" aria-hidden="true"><img src="img/nokta-koyu.svg" alt=""></div>
@@ -176,7 +176,7 @@
       <div class="kq fl"><div><label for="k-tutar">Kredi tutarı (TL)</label><input id="k-tutar" inputmode="numeric" data-para="1" value="3.000.000"></div><div><label for="k-vade">Vade (ay)</label><select id="k-vade"><option>12</option><option>24</option><option>36</option><option>48</option><option>60</option><option>72</option><option>84</option><option>96</option><option>108</option><option selected>120</option></select></div><div><label for="k-banka">Banka</label><select id="k-banka"></select></div></div>
       <div>
         <div class="sek"><button data-s="taksit">Taksit</button><button data-s="gelir">Gelirime göre</button><button data-s="banka">Bankalar</button></div>
-        <div class="sp on" data-s="taksit"><div class="res"><span id="k-bad">Seçilen banka</span><b id="k-taksit">-</b><div class="row"><span>Aylık faiz</span><strong id="k-oran">-</strong></div><div class="row"><span>Toplam geri ödeme</span><strong id="k-toplam">-</strong></div><div class="row"><span>Toplam faiz</span><strong id="k-faizt">-</strong></div><p class="knot" id="k-not"></p><a class="btn b-gold" id="k-wa" href="https://wa.me/905363212996" target="_blank" rel="noopener">Bu bütçeyle ev bul</a></div></div>
+        <div class="sp on" data-s="taksit"><div class="res"><span id="k-bad">Seçilen banka</span><b id="k-taksit">-</b><div class="row"><span>Aylık faiz</span><strong id="k-oran">-</strong></div><div class="row"><span>Toplam geri ödeme</span><strong id="k-toplam">-</strong></div><div class="row"><span>Toplam faiz</span><strong id="k-faizt">-</strong></div><p class="knot" id="k-not"></p><div class="k-ara" id="k-ara" hidden><p>Bu kredi hakkında bilgi almak için <b id="k-tad"></b> müşteri hizmetlerini arayabilirsiniz.</p><a class="btn b-gold" id="k-tel" href="#kredi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span id="k-telno"></span></a></div></div></div>
         <div class="sp" data-s="gelir"><div class="afford"><h3>Ne kadar kredi çekebilirim?</h3><p>Taksit genellikle hane gelirinin yarısını geçemez.</p><div class="fl"><label for="k-gelir">Aylık hane geliri (TL)</label><input id="k-gelir" inputmode="numeric" data-para="1" placeholder="Örn. 150.000"></div><div class="aff-out"><span>En yüksek taksit</span><b id="a-taksit">-</b><span>Yaklaşık kredi</span><b id="a-kredi">-</b></div></div></div>
         <div class="sp" data-s="banka"><div class="ktab-w" data-lenis-prevent tabindex="0" role="region" aria-label="Banka karşılaştırma tablosu"><table class="ktab" id="ktab"><thead><tr><th>#</th><th>Banka</th><th>Oran</th><th>Taksit</th><th>Toplam</th></tr></thead><tbody></tbody></table></div></div>
       </div>
@@ -369,7 +369,7 @@
   document.getElementById('k-toplam').textContent=P?nf(t*n)+' ₺':'-';
   document.getElementById('k-faizt').textContent=P?nf(t*n-P)+' ₺':'-';
   document.getElementById('k-not').textContent=sel.not?'Koşul: '+sel.not:'';
-  document.getElementById('k-wa').href='https://wa.me/905363212996?text='+encodeURIComponent('Merhaba, '+sel.ad+' ile '+(P?nf(P)+' TL':'')+' '+n+' ay vadeli kredi kullanarak ev almak istiyorum.');
+  document.getElementById('k-ara').hidden=!sel.tel;if(sel.tel){const t=document.getElementById('k-tel');document.getElementById('k-tad').textContent=sel.ad;document.getElementById('k-telno').textContent=sel.tel;t.href='tel:'+sel.tel.replace(/\D/g,'');t.setAttribute('aria-label',sel.ad+' müşteri hizmetlerini ara: '+sel.tel);}
   const G=+kg.value.replace(/\D/g,'')||0,r=sel.oran/100,mt=G/2;
   document.getElementById('a-taksit').textContent=G?nf(mt)+' ₺':'-';
   document.getElementById('a-kredi').textContent=G?nf(r?mt*(1-Math.pow(1+r,-n))/r:mt*n)+' ₺':'-';
