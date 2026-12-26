@@ -205,3 +205,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - İkinci reklam kampanyası (25 Aralık – 1 Ocak): ilk iki günde ~453 TL, 34 tıklama, arama/form/WhatsApp yok. Paranın %75'i Instagram hikâyelerine gittiği için Anıl'ın onayıyla hikâyeler kapatıldı; pazartesi akşamı yeniden bakılacak.
 - Sitedeki "Yönlendir, kazan" örneği Anıl'ın isteğiyle 10 milyon yerine 20 milyon TL üzerinden yazıldı: yönlendirene düşen pay 40.040 TL.
 - Reklamda form ve site kartı istemediğini söyledi; yalnız "Şimdi Ara" düğmeli üç taslak hazırlandı (gorseller/reklam/tur4/), onay bekliyor. Sitedeki DASK bilgisi yeni kurala göre düzeltildi (5 Eylül 2026).
+- Sitedeki kredi hesabında WhatsApp düğmesi kaldırıldı; seçilen bankanın resmî müşteri hizmetleri numarası gösteriliyor (22 banka).
