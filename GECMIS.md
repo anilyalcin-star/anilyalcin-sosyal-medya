@@ -202,3 +202,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 
 ## 26 Aralık 2026
 - Sitedeki "Uygulamayı yükle" bölümü kaldırıldı. Anıl "o ne" diye sordu, sonra "Kaldır onu siteden" dedi; 23 Aralık'taki "Tamam istemiyorum" sözü yalnız mağaza sürümü sanılmıştı.
+- İkinci reklam kampanyası (25 Aralık – 1 Ocak): ilk iki günde ~453 TL, 34 tıklama, arama/form/WhatsApp yok. Paranın %75'i Instagram hikâyelerine gittiği için Anıl'ın onayıyla hikâyeler kapatıldı; pazartesi akşamı yeniden bakılacak.
