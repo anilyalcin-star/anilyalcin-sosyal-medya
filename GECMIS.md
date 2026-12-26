@@ -203,3 +203,5 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 ## 26 Aralık 2026
 - Sitedeki "Uygulamayı yükle" bölümü kaldırıldı. Anıl "o ne" diye sordu, sonra "Kaldır onu siteden" dedi; 23 Aralık'taki "Tamam istemiyorum" sözü yalnız mağaza sürümü sanılmıştı.
 - İkinci reklam kampanyası (25 Aralık – 1 Ocak): ilk iki günde ~453 TL, 34 tıklama, arama/form/WhatsApp yok. Paranın %75'i Instagram hikâyelerine gittiği için Anıl'ın onayıyla hikâyeler kapatıldı; pazartesi akşamı yeniden bakılacak.
+- Sitedeki "Yönlendir, kazan" örneği Anıl'ın isteğiyle 10 milyon yerine 20 milyon TL üzerinden yazıldı: yönlendirene düşen pay 40.040 TL.
+- Reklamda form ve site kartı istemediğini söyledi; yalnız "Şimdi Ara" düğmeli üç taslak hazırlandı (gorseller/reklam/tur4/), onay bekliyor. Sitedeki DASK bilgisi yeni kurala göre düzeltildi (5 Eylül 2026).
