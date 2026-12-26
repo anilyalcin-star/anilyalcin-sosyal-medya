@@ -2,7 +2,7 @@
 (function(){
  const paneller=[...document.querySelectorAll('.panel')],html=document.documentElement;html.classList.add('js');
  // eski ve anlaşılır adresler -> [panel, sekme]
- const YOL={ana:['ana'],satmak:['talep','sat'],talep:['talep'],almak:['talep','al'],kiraya:['talep','kira'],hizmetler:['talep'],ilanlarim:['portfoy','ilan'],portfoy:['portfoy'],'ilan-haberi':['portfoy','haber'],kredi:['kredi'],gundem:['gundem'],kur:['gundem'],rakamlar:['gundem','rakam'],hakkimda:['hakkimda'],sozler:['hakkimda','soz'],hikayem:['hakkimda','ben'],yonlendir:['yonlendir'],sss:['sss'],iletisim:['iletisim'],ofis:['iletisim','ofis'],uygulama:['uygulama']};
+ const YOL={ana:['ana'],satmak:['talep','sat'],talep:['talep'],almak:['talep','al'],kiraya:['talep','kira'],hizmetler:['talep'],ilanlarim:['portfoy','ilan'],portfoy:['portfoy'],'ilan-haberi':['portfoy','haber'],kredi:['kredi'],gundem:['gundem'],kur:['gundem'],rakamlar:['gundem','rakam'],hakkimda:['hakkimda'],sozler:['hakkimda','soz'],hikayem:['hakkimda','ben'],yonlendir:['yonlendir'],sss:['sss'],iletisim:['iletisim'],ofis:['iletisim','ofis']};
  const haber=el=>window.dispatchEvent(new CustomEvent('panel',{detail:el}));
  function sekmeAc(kok,ad,sessiz){
   const d=kok.querySelectorAll('.sek [data-s]'),p=kok.querySelectorAll('.sp');if(![...p].some(x=>x.dataset.s===ad))return;

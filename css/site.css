@@ -319,14 +319,6 @@ details[open]:not(.nk)>summary::after{content:"–"}
 .mapbox h3{font-size:22px}
 .mapbox p{margin:0 0 6px;color:var(--mut)}
 
-/* uygulama olarak yükleme */
-.uyg-a{list-style:none;margin:6px 0 0;padding:0;max-width:640px;counter-reset:u;display:grid;gap:10px}
-.uyg-a li{counter-increment:u;position:relative;background:#fff;box-shadow:var(--golge);border-radius:16px;padding:15px 18px 15px 62px}
-.uyg-a li::before{content:counter(u);position:absolute;left:16px;top:12px;width:32px;height:32px;border-radius:50%;background:var(--gold);font-weight:800;display:grid;place-items:center}
-.uyg-a svg{width:19px;height:19px;vertical-align:-3px}
-.uyg-not{max-width:640px;background:var(--cream);border-radius:14px;padding:14px 18px;margin:0 0 16px;font-weight:600}
-#uyg-yukle{min-height:56px;font-size:17px;padding:0 30px}
-.uygulamada .uyg-l{display:none!important}
 
 /* alt bilgi (döviz şeridi: kur.css, js/kur.js) */
 footer{border-top:1px solid var(--line);background:#fff;padding:22px 0 20px;font-size:12.5px;line-height:1.6;color:var(--mut)}
@@ -415,7 +407,6 @@ footer p{margin:0}
  .ben-y p{font-size:15.5px}.ben-y .btn{flex:1 1 100%}
  .map iframe{min-height:250px}
  .yer{align-items:flex-end;padding:0}.yer-k{width:100%;height:min(86svh,680px);border-radius:22px 22px 0 0;padding-bottom:calc(14px + env(safe-area-inset-bottom))}
- #uyg-yukle{width:100%}
  footer .fl2{gap:0 16px}
 }
 @media (max-width:350px){.lf:not([data-t=al]) .fa1>.two:not(:first-of-type){grid-template-columns:minmax(0,1fr)}:root{--yan:64px}.yan nav a{font-size:10.5px}.yan-logo img{width:52px}.in{padding-left:11px;padding-right:11px}.lf{padding:14px 11px}.bant h2{font-size:20px}.kahraman .odul{display:none}}
