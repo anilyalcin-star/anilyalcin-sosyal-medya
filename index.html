@@ -140,14 +140,14 @@
           </div>
           <div class="gv-th" id="gv-th" data-lenis-prevent><button type="button" data-i="0" aria-label="Salon, fotoğraf 1"><img src="img/ilan/k/01.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="1" aria-label="Salon, fotoğraf 2"><img src="img/ilan/k/02.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="2" aria-label="Mutfak, fotoğraf 3"><img src="img/ilan/k/03.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="3" aria-label="Balkon, fotoğraf 4"><img src="img/ilan/k/04.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="4" aria-label="Balkon ve manzara, fotoğraf 5"><img src="img/ilan/k/05.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="5" aria-label="Yatak odası, fotoğraf 6"><img src="img/ilan/k/06.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="6" aria-label="Yatak odası, fotoğraf 7"><img src="img/ilan/k/07.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="7" aria-label="Oda, fotoğraf 8"><img src="img/ilan/k/08.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="8" aria-label="Oda, fotoğraf 9"><img src="img/ilan/k/09.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="9" aria-label="Oda, fotoğraf 10"><img src="img/ilan/k/10.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="10" aria-label="Banyo, fotoğraf 11"><img src="img/ilan/k/11.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="11" aria-label="Banyo, fotoğraf 12"><img src="img/ilan/k/12.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="12" aria-label="Giriş, fotoğraf 13"><img src="img/ilan/k/13.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="13" aria-label="Giriş, fotoğraf 14"><img src="img/ilan/k/14.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="14" aria-label="Koridor, fotoğraf 15"><img src="img/ilan/k/15.jpg" alt="" width="240" height="180" loading="lazy"></button><button type="button" data-i="15" aria-label="Oda, fotoğraf 16"><img src="img/ilan/k/16.jpg" alt="" width="240" height="180" loading="lazy"></button></div>
         </div>
-        <div class="ld">
+        <div class="ld" id="ilan" data-adres="Altıntepe Mahallesi, Kevser Sokak, Maltepe / İstanbul" data-oda="3+1">
           <h3>3+1 geniş satılık daire</h3>
           <p class="loc">Altıntepe, Maltepe, İstanbul</p>
           <div class="price">11.550.000 ₺</div>
           <div class="spec"><div><b>85 m²</b><span>Net</span></div><div><b>1. kat</b><span>4 katlı bina</span></div><div><b>13</b><span>Bina yaşı</span></div></div>
           <div class="ld-act">
-            <a class="btn b-gold" href="https://wa.me/905363212996?text=Merhaba%2C%2037825%20no'lu%20Alt%C4%B1ntepe%203%2B1%20daireyi%20g%C3%B6rmek%20istiyorum." target="_blank" rel="noopener">Görmek istiyorum</a>
-            <a class="btn b-dark" href="https://wa.me/905363212996?text=Merhaba%2C%2037825%20no'lu%20Alt%C4%B1ntepe%203%2B1%20daire%20i%C3%A7in%20teklif%20vermek%20istiyorum." target="_blank" rel="noopener">Teklif ver</a>
+            <a class="btn b-gold" id="il-gor" href="https://wa.me/905363212996?text=Merhaba%20An%C4%B1l%20Bey%2C%20Alt%C4%B1ntepe%20Mahallesi%2C%20Kevser%20Sokak%2C%20Maltepe%20%2F%20%C4%B0stanbul%20adresindeki%203%2B1%20daireyi%20g%C3%B6rmek%20istiyorum." target="_blank" rel="noopener">Görmek istiyorum</a>
+            <a class="btn b-dark" id="il-teklif" href="https://wa.me/905363212996?text=Merhaba%20An%C4%B1l%20Bey%2C%20Alt%C4%B1ntepe%20Mahallesi%2C%20Kevser%20Sokak%2C%20Maltepe%20%2F%20%C4%B0stanbul%20adresindeki%203%2B1%20daire%20i%C3%A7in%20teklif%20vermek%20istiyorum." target="_blank" rel="noopener">Teklif ver</a>
             <a class="btn b-out wide" href="#kredi" data-kredi="11550000">Kredisini hesapla</a>
           </div>
           <small>Mülk sahibi içeride, kısa sürede teslim edilir. <a href="https://www.century21.com.tr/istanbul-anadolu-maltepe-altintepe-satilik/daire/37825" target="_blank" rel="noopener">Century 21 ilanı</a></small>
@@ -383,6 +383,13 @@
  document.querySelectorAll('[data-kredi]').forEach(a=>a.addEventListener('click',()=>{kt.value=nf(+a.dataset.kredi*0.5);hesap();}));
 
 
+ // İlan mesajları: adres ve bilgiler sayfadaki ilandan alınır, ilan değişince mesaj da değişir (portföy numarası yazılmaz)
+ (()=>{const il=document.getElementById('ilan');if(!il)return;const o=il.querySelectorAll('.spec>div'),v=k=>[...o].map(d=>[d.querySelector('b').textContent.trim(),d.querySelector('span').textContent.trim()]).find(x=>k.test(x[0]+' '+x[1]))||['',''];
+  const net=v(/m²/)[0],kat=v(/kat/),yas=v(/yaş/i)[0],fiyat=il.querySelector('.price').textContent.replace('₺','TL').trim();
+  const bilgi='Adres: '+il.dataset.adres+'\nDaire: '+il.dataset.oda+', net '+net+', '+kat[0]+'\nBina: '+kat[1].replace(' bina','')+', '+yas+' yaşında\nFiyat: '+fiyat;
+  const yaz=(id,t)=>document.getElementById(id).href='https://wa.me/905363212996?text='+encodeURIComponent(t);
+  yaz('il-gor','Merhaba Anıl Bey, sitenizdeki bu daireyi görmek istiyorum.\n\n'+bilgi+'\n\nSize uygun gün ve saati yazar mısınız?');
+  yaz('il-teklif','Merhaba Anıl Bey, sitenizdeki bu daire için teklif vermek istiyorum.\n\n'+bilgi+'\n\nTeklifim (TL): ');})();
  const FOTO=["Salon", "Salon", "Mutfak", "Balkon", "Balkon ve manzara", "Yatak odası", "Yatak odası", "Oda", "Oda", "Oda", "Banyo", "Banyo", "Giriş", "Giriş", "Koridor", "Oda"];
  const N=FOTO.length,src=k=>'img/ilan/'+String(k+1).padStart(2,'0')+'.jpg';
  FOTO.forEach((c,k)=>{if(k<4){const im=new Image();im.src=src(k);}});
