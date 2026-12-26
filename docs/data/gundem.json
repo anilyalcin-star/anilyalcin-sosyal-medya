@@ -1,21 +1,29 @@
 {
- "tarih": "2026-12-25",
- "tarihYazi": "25 Aralık 2026",
+ "tarih": "2026-12-26",
+ "tarihYazi": "26 Aralık 2026",
  "paragraflar": [
-  "Eski binalarda tadilat kuralı kolaylaştı. İlk ruhsatı 1 Ocak 2023'ten önce alınan binalar, esaslı tadilatta yenilenebilir enerji şartına girmiyor. Değişiklik 25 Aralık tarihli Resmî Gazete'de yayımlandı.",
-  "En düşük konut kredisi oranı yüzde 2,84. Bankalar arasında büyük fark var; karşılaştırmak taksitinizi hafifletebilir.",
+  "İskân ve ruhsat belgeleri dijitale geçiyor. Yeni sistem 1 Temmuz 2027'de başlıyor. Bugün 7-10 gün süren imza aşaması bir güne inebilecek, belgeler karekodla doğrulanacak.",
+  "Krediyle alınan ev sayısı bu yıl yüzde 19,1 arttı. Türkiye genelinde ocak-kasım döneminde 258 bin 950 satış bu yolla yapıldı.",
+  "En düşük konut kredisi oranı yüzde 2,84. Bu oranla 1 milyon TL'nin 120 aylık taksiti 29.421 TL. Bankaları karşılaştırmak ödemenizi hafifletebilir.",
   "İstanbul'da riskli evini yenileyene destek 2027 sonuna dek sürüyor. Konut başına 875 bin TL hibe veriliyor. Kredi ve taşınma yardımı eklenince toplam 1 milyon 875 bin TL'ye ulaşıyor.",
-  "Her 100 kişiden yaklaşık 37'si gayrimenkulü tercih ediyor. Merkez Bankası'nın aralık anketinde bu pay 0,2 puan yükseldi, altınınki 2 puan geriledi.",
   "İstanbul'da konut fiyatları bir yılda yüzde 24,3 arttı. Rakam kasım ayına ait. Aralıkta yenilenen kira sözleşmelerinde üst sınır yüzde 31,13."
  ],
  "kaynaklar": [
   {
-   "ad": "Resmî Gazete (25 Aralık 2026)",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-2.htm"
+   "ad": "Sözcü (e-Ruhsat)",
+   "url": "https://www.sozcu.com.tr/imar-islemlerinde-e-ruhsat-donemi-basliyor-onay-suresi-1-gune-dusecek-p393526"
   },
   {
-   "ad": "Endeks24 (enerji kuralı)",
-   "url": "https://www.endeks24.com/tadilatta-sifir-enerji-kurali-2023-oncesi-ruhsatli-binalari-kapsamiyor"
+   "ad": "Son Dakika (e-Ruhsat)",
+   "url": "https://www.sondakika.com/haber/haber-e-ruhsat-nedir-ne-zaman-basliyor-imza-suresi-1-20561174/"
+  },
+  {
+   "ad": "Forbes Türkiye (TÜİK konut satışı)",
+   "url": "https://www.forbes.com.tr/ekonomi/konut-satislari-kasimda-yuzde-11-4-azaldi-is-yeri-satislari-yuzde-9-8-artti"
+  },
+  {
+   "ad": "Emlak Haber Ajansı (TÜİK konut satışı)",
+   "url": "https://www.emlakhaberajansi.com/konut-satislari-kasimda-geriledi-ipotekli-satislarin-payi-artti.html"
   },
   {
    "ad": "Kamu1 konut kredisi oranları",
@@ -32,14 +40,6 @@
   {
    "ad": "Sözcü (dönüşüm desteği)",
    "url": "https://www.sozcu.com.tr/amp/istanbullulara-1-milyon-875-bin-lira-icin-sure-uzatildi-karar-bugun-resmilesti-p370870"
-  },
-  {
-   "ad": "CNN Türk (TCMB anketi)",
-   "url": "https://www.cnnturk.com/ekonomi/hanehalkinin-enflasyon-beklentisi-yukseldi-dolar-ve-konut-tahmini-belli-oldu-3511066"
-  },
-  {
-   "ad": "RayHaber (TCMB anketi)",
-   "url": "https://rayhaber.com/2026/12/tcmb-hanehalki-aralik-2026-dolar-konut-altin-beklentileri/"
   },
   {
    "ad": "Endeks24 (konut fiyat endeksi)",
