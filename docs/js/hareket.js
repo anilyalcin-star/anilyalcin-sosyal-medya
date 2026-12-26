@@ -40,7 +40,7 @@
   }
 
   // Panelli sayfa: açılan panelin başlığı kelime kelime, kartları akarak gelir
-  var SAHNE = '.kim, .git, .odul, .kap > a, .bant p, .bant .ben, .kahraman .ben, .ben-b > img, .ben-y, .lead-box, .adm > li, .sek, .kq, .res, .afford, .ktab-w, .news, .mkt > div, .gv, .ld, .more-in, .alarm, .soz > *, .kart, .faq details, .cc, .map > *, .soc, .zirve > img, .grid > .card, .uyg-a > li';
+  var SAHNE = '.kim, .git, .odul, .kap > a, .bant p, .bant .ben, .kahraman .ben, .ben-b > img, .ben-y, .lead-box, .adm > li, .sek, .kq, .res, .afford, .ktab-w, .news, .mkt > div, .gv, .ld, .more-in, .alarm, .soz > *, .kart, .faq details, .cc, .map > *, .soc, .zirve > img, .grid > .card';
   function sahne(el, ilk) {
     var h = gsap.utils.toArray(el.querySelectorAll('h1, h2')).filter(function (x) { return x.offsetParent; });
     var k = gsap.utils.toArray(el.querySelectorAll(SAHNE)).filter(function (x) { return x.offsetParent; });
