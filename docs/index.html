@@ -388,7 +388,7 @@
   const net=v(/m²/)[0],kat=v(/kat/),yas=v(/yaş/i)[0],fiyat=il.querySelector('.price').textContent.replace('₺','TL').trim();
   const bilgi='Adres: '+il.dataset.adres+'\nDaire: '+il.dataset.oda+', net '+net+', '+kat[0]+'\nBina: '+kat[1].replace(' bina','')+', '+yas+' yaşında\nFiyat: '+fiyat;
   const yaz=(id,t)=>document.getElementById(id).href='https://wa.me/905363212996?text='+encodeURIComponent(t);
-  yaz('il-gor','Merhaba Anıl Bey, sitenizdeki bu daireyi görmek istiyorum.\n\n'+bilgi+'\n\nSize uygun gün ve saati yazar mısınız?');
+  yaz('il-gor','Merhaba Anıl Bey, sitenizdeki bu daireyi görmek istiyorum.\n\n'+bilgi+'\n\nMüsait olduğunuzda bana geri dönerseniz sevinirim.');
   yaz('il-teklif','Merhaba Anıl Bey, sitenizdeki bu daire için teklif vermek istiyorum.\n\n'+bilgi+'\n\nTeklifim (TL): ');})();
  const FOTO=["Salon", "Salon", "Mutfak", "Balkon", "Balkon ve manzara", "Yatak odası", "Yatak odası", "Oda", "Oda", "Oda", "Banyo", "Banyo", "Giriş", "Giriş", "Koridor", "Oda"];
  const N=FOTO.length,src=k=>'img/ilan/'+String(k+1).padStart(2,'0')+'.jpg';
