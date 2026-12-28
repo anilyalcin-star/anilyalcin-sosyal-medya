@@ -211,4 +211,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 ## 28 Aralık 2026
 - Reklamdan siteye giden 35 kişinin izi araştırıldı (belgeler/site-ziyaretci-arastirmasi.md): sitede ölçüm yok, ev arayan formu 13 zorunlu soru soruyordu. Anıl'ın onayıyla ev arayan formu dört soruya indi; evini satan, isim ve telefon vermeden tahmini fiyat aralığını görüyor (m² hesaplayıcıyla aynı rakam).
 - Ziyaretçi ölçümü (Microsoft Clarity) için kod hazır, kapalı; Anıl'ın açacağı hesabın proje kodunu bekliyor.
-- Yalnız "Şimdi Ara" düğmeli üç yeni reklam Meta'da kapalı kuruldu, açılması onay bekliyor.
+- Yalnız "Şimdi Ara" düğmeli üç yeni reklam Anıl'ın onayıyla 11:33'te açıldı, site kartlı eski üç reklam kapatıldı. Karar günü 30 Aralık akşamı.
