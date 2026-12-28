@@ -1,14 +1,22 @@
 {
- "tarih": "2026-12-27",
- "tarihYazi": "27 Aralık 2026",
+ "tarih": "2026-12-28",
+ "tarihYazi": "28 Aralık 2026",
  "paragraflar": [
-  "İstanbul'da 1.071 kiralık daire için kura yaklaşıyor. Bakanlık, TOKİ kurasının yıl bitmeden çekileceğini ve anahtarların aynı gün verileceğini duyurdu. Aylık kiralar 10 bin TL'den başlıyor.",
-  "Evi geç teslim eden firmaya ceza 1 Ocak'ta artıyor. Projeden satılan her konut için tutar 446 bin 627 TL'den 570 bin 923 TL'ye çıkıyor.",
+  "Bu yıl ev alanların bildiriminde son gün 31 Aralık. Ocak-eylül arasında ev alanlar emlak vergisi bildirimini perşembeye kadar belediyeye verir. Ekimden sonra alanların tapu tarihinden itibaren üç ayı var.",
+  "İstanbul'da 1.071 kiralık daire için kura bekleniyor. Bakanlık, TOKİ kurasının yıl bitmeden çekileceğini açıklamıştı; kesin gün henüz duyurulmadı.",
+  "Merkez Bankası'nın ilk faiz kararı 21 Ocak'ta. 2027'de toplam sekiz toplantı yapılacak. Kredi kullanmayı düşünenler bu tarihi takvimine ekleyebilir.",
   "En düşük konut kredisi oranı yüzde 2,84. Bu oranla 1 milyon TL'nin 120 aylık taksiti 29.421 TL. Bankaları karşılaştırmak ödemenizi hafifletebilir.",
-  "Krediyle alınan ev sayısı bu yıl yüzde 19,1 arttı. Türkiye genelinde ocak-kasım döneminde 258 bin 950 satış bu yolla yapıldı.",
   "İstanbul'da konut fiyatları bir yılda yüzde 24,3 arttı. Rakam kasım ayına ait. Aralıkta yenilenen kira sözleşmelerinde üst sınır yüzde 31,13."
  ],
  "kaynaklar": [
+  {
+   "ad": "Endeks24 (emlak vergisi bildirimi)",
+   "url": "https://www.endeks24.com/ilk-dokuz-ayda-ev-alanlarin-emlak-vergisi-bildirimi-icin-son-gun-31-aralik"
+  },
+  {
+   "ad": "Çankaya Belediyesi (emlak vergisi bildirimi)",
+   "url": "https://www.cankaya.bel.tr/hizmetler/emlak-vergisi-bildirimi"
+  },
   {
    "ad": "Emlak Haber Ajansı (TOKİ kurası)",
    "url": "https://www.emlakhaberajansi.com/istanbulda-toki-kiralik-konut-kurasinda-geri-sayim-1-071-daire.html"
@@ -18,12 +26,12 @@
    "url": "https://www.endeks24.com/toki-nin-istanbul-daki-15-bin-kiralik-konutuna-kimler-basvurabilecek"
   },
   {
-   "ad": "Resmî Gazete (25 Aralık 2026, cezalar)",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-9.htm"
+   "ad": "Merkez Bankası takvimi",
+   "url": "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/takvim"
   },
   {
-   "ad": "Emlak Haber Ajansı (geç teslim cezası)",
-   "url": "https://www.emlakhaberajansi.com/konutu-gec-teslim-eden-muteahhide-570-bin-tl-ceza-2027-tarife.html"
+   "ad": "Emlak Haber Ajansı (faiz takvimi)",
+   "url": "https://www.emlakhaberajansi.com/tcmb-2027-ppk-takvimi-belli-oldu-konut-kredisinde-8-kritik-tarih.html"
   },
   {
    "ad": "Kamu1 konut kredisi oranları",
@@ -32,14 +40,6 @@
   {
    "ad": "Hesapkurdu",
    "url": "https://www.hesapkurdu.com/konut-kredisi"
-  },
-  {
-   "ad": "Forbes Türkiye (TÜİK konut satışı)",
-   "url": "https://www.forbes.com.tr/ekonomi/konut-satislari-kasimda-yuzde-11-4-azaldi-is-yeri-satislari-yuzde-9-8-artti"
-  },
-  {
-   "ad": "Emlak Haber Ajansı (TÜİK konut satışı)",
-   "url": "https://www.emlakhaberajansi.com/konut-satislari-kasimda-geriledi-ipotekli-satislarin-payi-artti.html"
   },
   {
    "ad": "Endeks24 (konut fiyat endeksi)",
