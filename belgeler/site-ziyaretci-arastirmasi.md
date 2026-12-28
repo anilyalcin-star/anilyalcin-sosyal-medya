@@ -16,7 +16,7 @@
 - Serhant: al / kirala / sat ve tek arama kutusu, büyük kanıt cümlesi.
 - Redfin, Hepsiemlak, Endeksa, The Agency otomatik ziyareti kapattı; aşılmadı.
 
-## Öneri (Anıl'ın onayı bekleniyor)
+## Öneri (1 ve 2 aynı gün yapıldı; 3'ün kodu hazır, Anıl'ın Clarity proje kodunu bekliyor)
 1. Ev alma formu 4 soru: ilçe, en çok bütçe, oda, telefon; gerisi telefonda sorulur.
 2. Satıcıya formdan önce karşılık: m² hesaplayıcının fiyat aralığı.
 3. Ölçüm: Microsoft Clarity (ücretsiz; Anıl hesap açar, gizlilik metnine eklenir, onay gereği önce KVKK'ya göre kontrol edilir).

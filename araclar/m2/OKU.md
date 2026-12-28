@@ -20,6 +20,7 @@ Sayfa: https://claude.ai/artifact/XHRpCkZBMTVRJTn1zRNbZG (sabitlenmiş; link de�
    Mahalle sayısı %10'dan fazla düşerse durur; o zaman yayınlama, nedenini bildir.
 3b. `git show HEAD:araclar/m2/sablon.html > <scratchpad>/onceki.html && node araclar/m2/sina.js <scratchpad>/onceki.html`
    "SONUÇ: uygun" yazmalı (sayfa model.py ile aynı hesabı yapıyor mu, büyük ev/yaşlı bina/site gibi yön kuralları tutuyor mu, fiyatlar önceki sürüme göre aşırı oynadı mı). Yazmıyorsa yayınlama, bildir.
+3c. Sitedeki fiyat aralığı da aynı veriyle yenilenir: `python3 araclar/m2/sitefiyat.py` → docs/data/fiyat.json; dosyayı gh-pages köküne de kopyala (data/fiyat.json) ve ikisini de push et. Anıl'ın sitesi (#satmak) ile hesaplayıcı aynı eve aynı rakamı vermeli. sablon.html içindeki fiyatE() değişirse docs/js/fiyat.js de değişir.
 4. Sayfayı aç (Playwright) ve bir örnek hesap yap (ör. Kadıköy / Bostancı, 100 m²); sonuç makul mü kontrol et.
 5. Artifact'i oku (action read, url yukarıda) ve araclar/m2/sablon.html ile aynı url'ye yayınla.
 6. sablon.html, model.json, sah.json değişikliklerini commit + push et (`git -c push.negotiate=true push origin main`).

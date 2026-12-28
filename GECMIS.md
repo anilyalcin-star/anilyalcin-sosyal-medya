@@ -207,3 +207,8 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Reklamda form ve site kartı istemediğini söyledi; yalnız "Şimdi Ara" düğmeli üç taslak hazırlandı (gorseller/reklam/tur4/), onay bekliyor. Sitedeki DASK bilgisi yeni kurala göre düzeltildi (5 Eylül 2026).
 - Sitedeki kredi hesabında WhatsApp düğmesi kaldırıldı; seçilen bankanın resmî müşteri hizmetleri numarası gösteriliyor (22 banka).
 - Sitedeki ilanın WhatsApp mesajları değişti: ilan numarası yerine adres, daire bilgileri ve fiyat kendiliğinden yazılıyor.
+
+## 28 Aralık 2026
+- Reklamdan siteye giden 35 kişinin izi araştırıldı (belgeler/site-ziyaretci-arastirmasi.md): sitede ölçüm yok, ev arayan formu 13 zorunlu soru soruyordu. Anıl'ın onayıyla ev arayan formu dört soruya indi; evini satan, isim ve telefon vermeden tahmini fiyat aralığını görüyor (m² hesaplayıcıyla aynı rakam).
+- Ziyaretçi ölçümü (Microsoft Clarity) için kod hazır, kapalı; Anıl'ın açacağı hesabın proje kodunu bekliyor.
+- Yalnız "Şimdi Ara" düğmeli üç yeni reklam Meta'da kapalı kuruldu, açılması onay bekliyor.
