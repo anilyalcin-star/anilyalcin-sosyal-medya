@@ -1,14 +1,30 @@
 {
- "tarih": "2026-12-28",
- "tarihYazi": "28 Aralık 2026",
+ "tarih": "2026-12-29",
+ "tarihYazi": "29 Aralık 2026",
  "paragraflar": [
+  "Yeni evlilere özel konut kredisinde aylık faiz yüzde 2,60. Halkbank'ta 1 milyon TL'nin 120 ay vadeli taksiti 27.252 TL; genel listedeki en düşük oran ise yüzde 2,84. Eşlerden en az birinin 35 yaşını doldurmamış, nikâhın üç yılı geçmemiş olması ve çiftin üzerine kayıtlı taşınmaz bulunmaması gerekiyor.",
   "Bu yıl ev alanların bildiriminde son gün 31 Aralık. Ocak-eylül arasında ev alanlar emlak vergisi bildirimini perşembeye kadar belediyeye verir. Ekimden sonra alanların tapu tarihinden itibaren üç ayı var.",
+  "İstanbul'da 1 milyondan fazla ev ve iş yeri yenilendi. Kentsel dönüşümde 1.065.376 bağımsız bölüm tamamlandı, 324 bininde çalışma sürüyor.",
   "İstanbul'da 1.071 kiralık daire için kura bekleniyor. Bakanlık, TOKİ kurasının yıl bitmeden çekileceğini açıklamıştı; kesin gün henüz duyurulmadı.",
-  "Merkez Bankası'nın ilk faiz kararı 21 Ocak'ta. 2027'de toplam sekiz toplantı yapılacak. Kredi kullanmayı düşünenler bu tarihi takvimine ekleyebilir.",
-  "En düşük konut kredisi oranı yüzde 2,84. Bu oranla 1 milyon TL'nin 120 aylık taksiti 29.421 TL. Bankaları karşılaştırmak ödemenizi hafifletebilir.",
-  "İstanbul'da konut fiyatları bir yılda yüzde 24,3 arttı. Rakam kasım ayına ait. Aralıkta yenilenen kira sözleşmelerinde üst sınır yüzde 31,13."
+  "Merkez Bankası'nın ilk faiz kararı 21 Ocak'ta. 2027'de toplam sekiz toplantı yapılacak. Kredi kullanmayı düşünenler bu tarihi takvimine ekleyebilir."
  ],
  "kaynaklar": [
+  {
+   "ad": "Halkbank (yeni evlilere konut kredisi)",
+   "url": "https://www.halkbank.com.tr/tr/bireysel/krediler/konut-kredileri/yeni-evlilere-ozel-konut-kredisi"
+  },
+  {
+   "ad": "Emlak Haber Ajansı (yeni evli kredisi)",
+   "url": "https://www.emlakhaberajansi.com/yeni-evlilere-konut-kredisi-halkbankta-faiz-yuzde-260.html"
+  },
+  {
+   "ad": "Banka Dünyası (yeni evli kredisi)",
+   "url": "https://bankadunyasi.com/halkbanktan-yeni-evlilere-ozel-konut-kredisi/"
+  },
+  {
+   "ad": "Kamu1 konut kredisi oranları",
+   "url": "https://www.kamu1.net/kredi-faiz-oranlari/konut-kredisi"
+  },
   {
    "ad": "Endeks24 (emlak vergisi bildirimi)",
    "url": "https://www.endeks24.com/ilk-dokuz-ayda-ev-alanlarin-emlak-vergisi-bildirimi-icin-son-gun-31-aralik"
@@ -16,6 +32,14 @@
   {
    "ad": "Çankaya Belediyesi (emlak vergisi bildirimi)",
    "url": "https://www.cankaya.bel.tr/hizmetler/emlak-vergisi-bildirimi"
+  },
+  {
+   "ad": "24 TV / AA (kentsel dönüşüm)",
+   "url": "https://www.yirmidort.tv/gundem/istanbulda-donusumu-tamamlanan-bagimsiz-bolum-sayisi-1-milyonu-asti-306135"
+  },
+  {
+   "ad": "Emlak Haber Ajansı (kentsel dönüşüm)",
+   "url": "https://www.emlakhaberajansi.com/istanbulda-kentsel-donusumde-1-milyon-esigi-asildi.html"
   },
   {
    "ad": "Emlak Haber Ajansı (TOKİ kurası)",
@@ -32,26 +56,6 @@
   {
    "ad": "Emlak Haber Ajansı (faiz takvimi)",
    "url": "https://www.emlakhaberajansi.com/tcmb-2027-ppk-takvimi-belli-oldu-konut-kredisinde-8-kritik-tarih.html"
-  },
-  {
-   "ad": "Kamu1 konut kredisi oranları",
-   "url": "https://www.kamu1.net/kredi-faiz-oranlari/konut-kredisi"
-  },
-  {
-   "ad": "Hesapkurdu",
-   "url": "https://www.hesapkurdu.com/konut-kredisi"
-  },
-  {
-   "ad": "Endeks24 (konut fiyat endeksi)",
-   "url": "https://www.endeks24.com/konut-fiyatlarinda-reel-kayip-kasimda-yuzde-8-1-e-derinlesti"
-  },
-  {
-   "ad": "Alomaliye (konut fiyat endeksi)",
-   "url": "https://www.alomaliye.com/2026/12/16/kasim-2026-konut-fiyatlari-ve-kira-artis-oranlari-aciklandi/"
-  },
-  {
-   "ad": "Memurlar.net (TÜİK)",
-   "url": "https://www.memurlar.net/haber/1185985/aralik-2026-kira-artis-orani-yuzde-31-13-oldu.html"
   }
  ]
 }
