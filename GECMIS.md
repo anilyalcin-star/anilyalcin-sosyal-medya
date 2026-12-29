@@ -214,3 +214,6 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Yalnız "Şimdi Ara" düğmeli üç yeni reklam Anıl'ın onayıyla 11:33'te açıldı, site kartlı eski üç reklam kapatıldı. Karar günü 30 Aralık akşamı.
 - Günlük içerik "Altın mı, ev mi? Fark kapanıyor" (TCMB Hanehalkı Beklenti Anketi, aralık 2026: birikimini altına yatırmak isteyenler ocak %52,8 → aralık %39,8; ev, dükkân, arsa %31,2 → %36,7). Krem-kiremit, DM Serif Display + Albert Sans, birbirine yaklaşan iki çizgi, Pexels salon fotoğrafı (6908500). Onaylandı ve paylaşıldı: IG https://www.instagram.com/p/DhfGnRKkW0M/ + story; FB facebook.com/1486993944488331_122127723165542280 + story; TikTok https://tiktok.com/@anilyalcinnn/video/7724273424742436148 (Buffer, 8 sn sabit video).
 - Akşam Anıl reklamları durdurdu ("Daha para ödemek istemiyorum"): ikinci kampanya 1.608 TL harcadı, arama ve mesaj gelmedi. Planlı reklam kontrolleri kaldırıldı.
+
+## 29 Aralık 2026
+- 30 Aralık Çarşamba içeriği HAZIR VE PLANLI, yeni içerik hazırlanmasın: Altıntepe ilanı "Hafta sonu kahvaltısı bu balkonda." (gorseller/2026-12-30/altintepe-post.jpg, -story.jpg, -tiktok.mp4). Mercan zemin, Gabarito, basılmış fotoğraf kolajı (ilanın kendi fotoğrafları). Anıl üç tasarımdan B'yi seçti; Buffer'da 30 Aralık 12:00-12:02'ye kuruldu (Instagram ve Facebook gönderi + hikâye, TikTok).
