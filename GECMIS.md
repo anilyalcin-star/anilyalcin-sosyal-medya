@@ -217,3 +217,7 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 
 ## 29 Aralık 2026
 - Altıntepe ilanı "Hafta sonu kahvaltısı bu balkonda." (gorseller/2026-12-30/altintepe-post.jpg, -story.jpg, -tiktok.mp4). Mercan zemin, Gabarito, basılmış fotoğraf kolajı (ilanın kendi fotoğrafları). Anıl üç tasarımdan B'yi seçti ve 29 Aralık'ta paylaşılmasını istedi (Buffer ile): IG https://www.instagram.com/p/DhhtmiTFdy0/ + story; FB https://www.facebook.com/122124347997542280/posts/122127970305542280 + story; TikTok https://tiktok.com/@anilyalcinnn/video/7724649326173080839. 30 Aralık Çarşamba için ayrı haber içeriği hazırlanır (normal düzen).
+
+## 30 Aralık 2026
+- Site günlük güncellemesi: değer haritası yönetmeliği, yılın son tapu günü (31 Aralık), emlak vergisi bildirimi, yeni evli kredisi, TOKİ kurası. Banka oranları ve ilan aynı.
+- Günlük içerik "Evlerin değer haritası hazırlanıyor." (Resmî Gazete 30 Aralık 2026, sayı 33476: bankaların istediği ekspertiz raporlarının verisi en geç 7 günde tapu idaresine gider; haritanın çıkış tarihi ve herkese açılıp açılmayacağı yönetmelikte belli değil). Koyu mor, turuncu ve sarı; Red Hat Display + Red Hat Text; gün batımında çatılar (Pexels 33305958), evin üstünde "Sizin eviniz?" etiketi. Onaylandı ve paylaşıldı: IG https://www.instagram.com/p/DhkQSk5CC7t/ + story; FB facebook.com/1486993944488331_122128209387542280 + story; TikTok https://tiktok.com/@anilyalcinnn/video/7725019952041692436 (Buffer, 8 sn sabit video). Sabah görevinin yeni evli kredisi taslağı kullanılmadı.
