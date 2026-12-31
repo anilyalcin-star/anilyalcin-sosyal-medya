@@ -1,25 +1,25 @@
 {
- "tarih": "2026-12-30",
- "tarihYazi": "30 Aralık 2026",
+ "tarih": "2026-12-31",
+ "tarihYazi": "31 Aralık 2026",
  "paragraflar": [
-  "Türkiye'nin ev değer haritası hazırlanıyor. Bugün çıkan yönetmeliğe göre bankaların istediği ekspertiz raporlarının verisi yedi gün içinde tapu idaresine gidecek. Ev sahibinin yapması gereken bir işlem yok; bölgedeki değerler daha açık izlenecek.",
-  "Tapu işlemi için bu yılın son iş günü yarın. Perşembe tam gün mesai var; yılbaşı ve hafta sonu nedeniyle tapu müdürlükleri ve banka şubeleri 4 Ocak Pazartesi yeniden açılıyor.",
-  "Ev alanların emlak vergisi bildiriminde yarın son gün. Ocak-eylül arasında ev alanlar bildirimi belediyeye verir. Ekimden sonra alanların tapu tarihinden itibaren üç ayı var.",
-  "Yeni evlilere özel konut kredisinde aylık faiz yüzde 2,60. Halkbank'ta 1 milyon TL'nin 120 ay vadeli taksiti 27.252 TL; genel listedeki en düşük oran ise yüzde 2,84. Eşlerden en az birinin 35 yaşını doldurmamış, nikâhın üç yılı geçmemiş olması ve çiftin üzerine kayıtlı taşınmaz bulunmaması gerekiyor.",
-  "İstanbul'da 1.071 kiralık daire için kura bekleniyor. Bakanlık, TOKİ kurasının yıl bitmeden çekileceğini açıklamıştı; kesin gün henüz duyurulmadı."
+  "Krediyle ev alırken ikinci ekspertiz sınırı 30 milyon TL oluyor. Değeri 10 ile 30 milyon TL arasındaki evlerde bankanın ikinci bir rapor alması yarından itibaren zorunlu olmayacak. Kullanılabilecek kredi tutarı değişmiyor.",
+  "Bugün, tapu işlemi için yılın son iş günü. Yılbaşı ve hafta sonu nedeniyle tapu müdürlükleri ve banka şubeleri 4 Ocak Pazartesi yeniden açılıyor.",
+  "Ev alanların emlak vergisi bildiriminde bugün son gün. Ocak-eylül arasında ev alanlar bildirimi belediyeye verir. Ekimden sonra alanların tapu tarihinden itibaren üç ayı var.",
+  "Türkiye'nin ev değer haritası hazırlanıyor. Dün çıkan yönetmeliğe göre bankaların istediği ekspertiz raporlarının verisi yedi gün içinde tapu idaresine gidecek. Ev sahibinin yapması gereken bir işlem yok; bölgedeki değerler daha açık izlenecek.",
+  "Yeni evlilere özel konut kredisinde aylık faiz yüzde 2,60. Halkbank'ta 1 milyon TL'nin 120 ay vadeli taksiti 27.252 TL; genel listedeki en düşük oran ise yüzde 2,84. Eşlerden en az birinin 35 yaşını doldurmamış, nikâhın üç yılı geçmemiş olması ve çiftin üzerine kayıtlı taşınmaz bulunmaması gerekiyor."
  ],
  "kaynaklar": [
   {
-   "ad": "Alomaliye (yönetmelik metni)",
-   "url": "https://www.alomaliye.com/2026/12/30/tasinmaz-degerleme-raporu-verilerinin-tkgmye-elektronik-iletimi-hakkinda-yonetmelik/"
+   "ad": "NTV (ekspertiz sınırı)",
+   "url": "https://www.ntv.com.tr/ntvpara/bddkdan-konut-alacaklari-ilgilendiren-karar-ekspertiz-siniri-uc-katina-cikti-1758034"
   },
   {
-   "ad": "Emlak Haber Ajansı (ekspertiz verileri)",
-   "url": "https://www.emlakhaberajansi.com/ekspertiz-raporu-verileri-7-gun-icinde-tkgmye-gonderilecek.html"
+   "ad": "Endeks24 (ekspertiz sınırı)",
+   "url": "https://www.endeks24.com/gayrimenkulde-cift-ekspertiz-siniri-uc-katina-30-milyon-liraya-cikti"
   },
   {
-   "ad": "BirGün (ekspertiz verileri)",
-   "url": "https://www.birgun.net/haber/gayrimenkul-degerleri-takibe-alinacak-bankalara-7-gun-icinde-bildirim-zorunlulugu-754788"
+   "ad": "Emlak Haber Ajansı (ekspertiz sınırı)",
+   "url": "https://www.emlakhaberajansi.com/bddk-cift-ekspertiz-sinirini-30-milyon-liraya-yukseltti.html"
   },
   {
    "ad": "Emlak Haber Ajansı (yıl sonu tapu takvimi)",
@@ -38,6 +38,18 @@
    "url": "https://www.cankaya.bel.tr/hizmetler/emlak-vergisi-bildirimi"
   },
   {
+   "ad": "Alomaliye (yönetmelik metni)",
+   "url": "https://www.alomaliye.com/2026/12/30/tasinmaz-degerleme-raporu-verilerinin-tkgmye-elektronik-iletimi-hakkinda-yonetmelik/"
+  },
+  {
+   "ad": "Emlak Haber Ajansı (ekspertiz verileri)",
+   "url": "https://www.emlakhaberajansi.com/ekspertiz-raporu-verileri-7-gun-icinde-tkgmye-gonderilecek.html"
+  },
+  {
+   "ad": "BirGün (ekspertiz verileri)",
+   "url": "https://www.birgun.net/haber/gayrimenkul-degerleri-takibe-alinacak-bankalara-7-gun-icinde-bildirim-zorunlulugu-754788"
+  },
+  {
    "ad": "Halkbank (yeni evlilere konut kredisi)",
    "url": "https://www.halkbank.com.tr/tr/bireysel/krediler/konut-kredileri/yeni-evlilere-ozel-konut-kredisi"
   },
@@ -48,14 +60,6 @@
   {
    "ad": "Kamu1 konut kredisi oranları",
    "url": "https://www.kamu1.net/kredi-faiz-oranlari/konut-kredisi"
-  },
-  {
-   "ad": "Emlak Haber Ajansı (TOKİ kurası)",
-   "url": "https://www.emlakhaberajansi.com/istanbulda-toki-kiralik-konut-kurasinda-geri-sayim-1-071-daire.html"
-  },
-  {
-   "ad": "Endeks24 (TOKİ kurası)",
-   "url": "https://www.endeks24.com/toki-nin-istanbul-daki-15-bin-kiralik-konutuna-kimler-basvurabilecek"
   }
  ]
 }
