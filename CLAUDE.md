@@ -39,6 +39,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 6. İçerik gündemle ilgili doğru bilgi verir (rakamlar doğrulanır, uydurma yok).
 7. Görsellerde ve metinlerde semt/ilçe sayıp bölgeyi daraltma (Bostancı, Kadıköy, Maltepe, Ataşehir YAZILMAZ; Anıl 17 Aralık). Hizmet alanı "İstanbul'un her yerinde" olarak yazılır.
 8. Konu DOĞRUDAN ev almak ya da satmakla ilgili olur (Anıl 24 Aralık, cam balkon gönderisi için: "ne alaka peki"; vazgeçildi). Gündem haberi yalnız alım satım kararını etkiliyorsa kullanılır (kredi, faiz, fiyat, maaş, tapu, vergi, satış rakamları gibi) ve bağ görselin kendisinde açıkça yazar. Tadilat, imar ayrıntısı gibi yan konular önerilmez.
+9. KUTLAMA GÖRSELİ (yılbaşı, bayram vb.; Anıl 31 Aralık 2026: "Evle alakalı bir şey yazma iyi dileklerini dile"): yalnız kutlama ve iyi dilek yazılır; ev, satış sözü, %20 rozeti ve meslek yazısı konmaz. Fotoğrafı, adı, telefonu ve ofis logosu kalır.
 
 ## Metin tonu (kayıtlı ilke)
 - Kısa ve net. HASHTAG YOK, EMOJİ YOK, KAYNAK SATIRI YOK.
