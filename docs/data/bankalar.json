@@ -1,6 +1,6 @@
 {
-  "tarih": "2026-12-31",
-  "tarihYazi": "31 Aralık 2026",
+  "tarih": "2027-01-01",
+  "tarihYazi": "1 Ocak 2027",
   "kaynaklar": [
     {"ad": "Kamu1", "url": "https://www.kamu1.net/kredi-faiz-oranlari/konut-kredisi"},
     {"ad": "Emlak Haber Ajansı", "url": "https://www.emlakhaberajansi.com/2-milyon-tl-konut-kredisi-27-aralik-2026-banka-taksit-tablosu.html"},
@@ -10,7 +10,7 @@
     {"ad": "Vakıfbank", "tel": "0850 222 0 724", "oran": 2.84},
     {"ad": "Ziraat Bankası", "tel": "0850 220 00 00", "oran": 2.89, "not": "10 milyon TL'ye kadar"},
     {"ad": "Ziraat Katılım", "tel": "0850 220 50 00", "oran": 2.89, "kar": true},
-    {"ad": "Kuveyt Türk", "tel": "444 0 123", "oran": 2.98, "kar": true},
+    {"ad": "Kuveyt Türk", "tel": "444 0 123", "oran": 2.98, "kar": true, "not": "Oran 31 Aralık tarihli, bankadan teyit edin"},
     {"ad": "Halkbank", "tel": "0850 222 0 400", "oran": 2.99, "not": "Hesaplı Evim: 8 milyon TL'ye kadar, en az 3 ek ürün şartı"},
     {"ad": "QNB", "tel": "0850 222 0 900", "oran": 2.99, "not": "En fazla 3 milyon TL"},
     {"ad": "Türkiye Finans", "tel": "0850 222 22 44", "oran": 2.99, "kar": true},
