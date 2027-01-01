@@ -24,8 +24,10 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - Instagram kurallarına aykırı otomasyon yok (başka hesapları otomatik beğenme/takip etme yapılmaz).
 - Telifli müzik videoya gömülmez. İşletme hesabı olduğu için Instagram'ın popüler şarkıları kullanılamıyor.
 
-## PAYLAŞIM GÜNLERİ (Anıl 25 Aralık 2026, SON KARAR; "her gün paylaşım" düzeninin yerine geçer)
-- Sosyal medya içeriği YALNIZ PAZARTESİ, ÇARŞAMBA ve CUMARTESİ hazırlanır ve paylaşılır: gönderi + hikâye; Instagram, Facebook ve TikTok'un üçünde de (WhatsApp Durum görseli de aynı günler).
+## PAYLAŞIM GÜNLERİ (Anıl 1 Ocak 2027, SON KARAR: "pazartesi ve cumartesi post olarak çarşamba ise reels olarak")
+- PAZARTESİ ve CUMARTESİ: POST (sabit gönderi 4:5; yanında sabit hikâye 9:16).
+- ÇARŞAMBA: REELS (dikey video 9:16; sabit gönderi hazırlanmaz). Tarz: Müzik bölümündeki "BEĞENİLEN REELS TARZI" (gerçek çekim, gerçek ve ticari kullanıma izinli müzik, sakin sahneler); renk, yazı tipi ve yerleşim her hafta değişir. Paylaşım standardı (gündem, doğrulanmış rakam, %20 yazısı, tek cümle açıklama) Reels için de geçerli.
+- Üçü de Instagram, Facebook ve TikTok'ta paylaşılır. WhatsApp Durum için pazartesi ve cumartesi hikâye görseli, çarşamba Reels videosu Anıl'a gönderilir.
 - Salı, perşembe, cuma ve pazar içerik HAZIRLANMAZ, onay istenmez; yalnız Anıl o gün açıkça isterse yapılır. Bu dosyada, skill'lerde ya da görev metinlerinde geçen "her gün / günlük içerik" sözü bu üç gün olarak okunur; "bir önceki gün" sözü "bir önceki paylaşım" demektir.
 - Onay kuralı değişmedi: içerik sabah hazırlanır, Anıl "paylaş" deyince yayınlanır.
 - Haber bülteni ve haftalık raporlar kendi günlerinde sürer (bülten her gün, trend raporu pazartesi, ilan analizi perşembe).
@@ -67,7 +69,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - Şablonu tekrarlama: her yeni görselde yerleşim de değişsin (tam ekran fotoğraf + koyu geçiş, kolaj, çerçeve vb.), sadece renk/font değiştirmek yetmez.
 - İçerik GÜNDEM HABERLERİNE bağlı olmalı. Ayrıca Anıl'ı tanıtan bir bölüm olsun.
 - Gönderi 1080x1350 (4:5), story 1080x1920.
-- HAREKETLİ VİDEO YAPMA (Anıl 14-15 Aralık: "Hareketli video olarak paylaşma", "Bunları video olarak yapmıyorsun değil mi?"). Günlük içerik yalnızca sabit gönderi (4:5) + sabit story (9:16). Video sadece Anıl açıkça isterse hazırlanır.
+- VİDEO GÜNÜ YALNIZ ÇARŞAMBA (Anıl 1 Ocak 2027; 14-15 Aralık'taki "hareketli video yapma" kuralını çarşamba için değiştirir): çarşamba Reels hazırlanır. Pazartesi ve cumartesi içerik sabittir; gönderi ve hikâye hareketlendirilmez. Başka gün video yalnız Anıl açıkça isterse.
 - HAVADAN GÖRÜNÜM / DRONE (Anıl 24 Aralık: "Neden bunu oyun gibi gösteriyorsun gerçek görselleri kullan"): üç boyutlu canlandırma, çizilmiş bina ve sokak YAPILMAZ; yalnız gerçek drone çekimi, kaynak yazılan uydu görüntüsü ya da gerçek fotoğraf. Seçenekler ve izin durumu .claude/skills/drone/SKILL.md. Altıntepe videosundan Anıl vazgeçti (24 Aralık); kendisi istemeden tekrar önerme.
 - Harita/uydu videolarında GERÇEK görüntü kullan; çizgi film/oyun (neon HUD, tarama çizgisi) havası yok (Anıl 10 Aralık). Kaynaklar: NASA GIBS Blue Marble (gibs.earthdata.nasa.gov) ve Sentinel-2 cloudless 2016 (tiles.maps.eox.at, CC BY 4.0, videoda küçük atıf yaz). Seçim efekti sade beyaz köşe çizgileriyle.
 
@@ -91,7 +93,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
   Buffer da bağlı (org 6b0e95a5acbf6aacdf5b11ea, ücretsiz: 3 kanal, 10 planlı gönderi) ama 11 Aralık itibarıyla kanal bağlanmamıştı.
   Alternatif: Windsor'a facebook_organic ve tiktok_organic_v2 bağlanırsa doğrudan paylaşılır.
 - Zamanlanmış görevler:
-  - "Anıl Yalçın Ofisi – Sabah bülteni ve sosyal medya" (07:47, trig_01KScS1GrRBVyPDiCALEDHgd): Bülteni her gün, içeriği yalnız pazartesi, çarşamba ve cumartesi hazırlar. Bağlantıları yok; görselleri kendi oturumunda üretir.
+  - "Anıl Yalçın Ofisi – Sabah bülteni ve sosyal medya" (07:47, trig_01KScS1GrRBVyPDiCALEDHgd): Bülteni her gün hazırlar; içerik pazartesi ve cumartesi post, çarşamba Reels. Bağlantıları yok; görselleri kendi oturumunda üretir.
   - "Borsa Takipçisi – Piyasa Bülteni" (hafta içi 10:17/13:17/18:17, trig_01NaYthom6Lq2oQPqMLomsiy).
   - "Anıl Yalçın Ofisi – İstanbul hava durumu" (her gün 06:13–23:13 saatlik, trig_01WgXqCxRhbwYEmS2khZL2jy, bildirim yok).
 
