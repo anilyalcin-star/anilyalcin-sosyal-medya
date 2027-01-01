@@ -229,3 +229,4 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 ## 1 Ocak 2027
 - Emlak CRM sayfası Anıl'ın isteğiyle "2027 Gelir Gider" oldu: gelirde maaş ve prim, giderler aynı biçimde; ay ay liste, yıllık gider/gelir oranı ve grafik. Eski sayfada kayıtlı işlem ya da gider yoktu.
 - Paylaşım düzeni değişti (Anıl): pazartesi ve cumartesi post, çarşamba Reels. İlk Reels 6 Ocak Çarşamba. CLAUDE.md, gunluk-icerik becerisi ve sabah görevinin adı güncellendi.
+- 2027 Gelir Gider sayfası sadeleştirildi (Anıl): solda gelir, sağda gider, 13 gider türü 7'ye indi, "Yemek" → "Yiyecek/İçecek". Kayıtlar korundu.
