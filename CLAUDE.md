@@ -3,7 +3,7 @@
 Bu dosya, Anıl Yalçın ile yapılan konuşmalardan çıkan kalıcı kuralları, tercihleri ve iş akışlarını tutar.
 Bu depoda açılan her oturum bu dosyayı okur. Yeni bir kalıcı tercih öğrenildiğinde bu dosyaya eklenir.
 Önceki konuşmaların tarih sıralı özeti: GECMIS.md (önemli her yeni konuşmadan sonra güncelle).
-HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 işi, Emlak CRM ve m² hesaplayıcı ile ilgili bilgiler yazılır. Kişisel konular, günlük sorular ve bunların dışındaki her şey hafızaya yazılmaz.
+HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 işi, 2027 Gelir Gider sayfası (yalnız yapısı, tutarlar değil) ve m² hesaplayıcı ile ilgili bilgiler yazılır. Kişisel konular, günlük sorular ve bunların dışındaki her şey hafızaya yazılmaz.
 
 ## Kim
 - Anıl Yalçın, Century 21 Nokta Gayrimenkul, gayrimenkul danışmanı, İstanbul Anadolu yakası.
@@ -128,10 +128,10 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - Tazeleme: araclar/emsal/OKU.md; ayın 5'i ve 25'indeki m² görevinin 7. adımı. Kodlar araclar/emsal/, sokak haritası OpenStreetMap (ODbL, atıf sayfada). Ham ilan verisi depoya konmaz, yalnız gizli sayfanın ham.json dosyasında durur.
 - Kendi Altıntepe ilanı bu sayfada: fiyat 10,10, aralık 9,83-11,02 milyon TL (asansör işaretlenince 11,12, aralık 10,62-12,41); ilan fiyatı 11,55 milyon TL.
 
-## Emlak CRM (artifact)
-- https://claude.ai/artifact/HKW6zy5wX2bZH1ZouiEMj5 : işlemler (satış/kiralama, aşama, müşteri), komisyon kazancı, giderler, aylık net. Yalnız Anıl okur/yazar (db rules admin).
-- Oranlar (Anıl 12 Aralık): Century 21 isim hakkı %9 (brüt komisyondan önce düşülür), kalanın %55 danışman (Anıl), %45 ofis. Satış taraf başı %2, kira taraf başı 1 aylık, KDV %20.
-- db: ayarlar/oranlar {satisAlici, satisSatici, kiraAy, kdv, isim, pay, vergi}, islemler/<id>, giderler/<id>. Anıl oran verince ayarlar/oranlar'a yaz.
+## 2027 Gelir Gider (artifact, sabitlenmiş; eski "Emlak CRM" sayfasının yerine geçti)
+- https://claude.ai/artifact/HKW6zy5wX2bZH1ZouiEMj5 (Anıl 1 Ocak 2027: "2027 Gelir Gider olarak değiştir, emlakçı olarak düşünme"): ay seçilir, gelir (Maaş, Prim) ve gider aynı biçimde girilir; 12 ayın listesi, altta yıllık gider/gelir oranı, aylık sütun grafik ve giderlerin dağılımı. Komisyon, işlem ve müşteri takibi KALDIRILDI; Anıl istemeden geri koyma. Yalnız Anıl okur/yazar (db rules admin).
+- db: kayitlar/<id> {tip:"gelir"|"gider", kat, tutar, tarih "2027-AA-GG", not}. Kayıtlı tutarlar hafızaya ve depoya yazılmaz. Sayfayı yenilerken bu alan adları korunur.
+- Oranlar (Anıl 12 Aralık; %20 kazanç paylaşımı hesabında kullanılır, eski ayarlar/oranlar belgesi duruyor): Century 21 isim hakkı %9 (brüt komisyondan önce düşülür), kalanın %55 danışman (Anıl), %45 ofis. Satış taraf başı %2, kira taraf başı 1 aylık, KDV %20.
 
 ## Günlük iş planı (artifact, sabitlenmiş)
 - https://claude.ai/artifact/GdcybkDa7MXFN5mztRtPWn (Anıl 14 Aralık: "günlük yapmam gerekenler, başarıya ulaştıracak şeyler"). Yalnız Anıl okur/yazar.
