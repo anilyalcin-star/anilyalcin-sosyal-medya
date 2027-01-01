@@ -1,14 +1,26 @@
 {
- "tarih": "2026-12-31",
- "tarihYazi": "31 Aralık 2026",
+ "tarih": "2027-01-01",
+ "tarihYazi": "1 Ocak 2027",
  "paragraflar": [
-  "Krediyle ev alırken ikinci ekspertiz sınırı 30 milyon TL oluyor. Değeri 10 ile 30 milyon TL arasındaki evlerde bankanın ikinci bir rapor alması yarından itibaren zorunlu olmayacak. Kullanılabilecek kredi tutarı değişmiyor.",
-  "Bugün, tapu işlemi için yılın son iş günü. Yılbaşı ve hafta sonu nedeniyle tapu müdürlükleri ve banka şubeleri 4 Ocak Pazartesi yeniden açılıyor.",
-  "Ev alanların emlak vergisi bildiriminde bugün son gün. Ocak-eylül arasında ev alanlar bildirimi belediyeye verir. Ekimden sonra alanların tapu tarihinden itibaren üç ayı var.",
-  "Türkiye'nin ev değer haritası hazırlanıyor. Dün çıkan yönetmeliğe göre bankaların istediği ekspertiz raporlarının verisi yedi gün içinde tapu idaresine gidecek. Ev sahibinin yapması gereken bir işlem yok; bölgedeki değerler daha açık izlenecek.",
-  "Yeni evlilere özel konut kredisinde aylık faiz yüzde 2,60. Halkbank'ta 1 milyon TL'nin 120 ay vadeli taksiti 27.252 TL; genel listedeki en düşük oran ise yüzde 2,84. Eşlerden en az birinin 35 yaşını doldurmamış, nikâhın üç yılı geçmemiş olması ve çiftin üzerine kayıtlı taşınmaz bulunmaması gerekiyor."
+  "Ev satışında güvenli ödeme bugün zorunlu oldu. Bedelin nakit, havale ya da EFT ile ödenen kısmı bankada bekliyor, tapu devri tamamlanınca satıcının hesabına geçiyor. İşlem bedeli 600 TL; satıcıya aktarılan tutardan kesiliyor.",
+  "Krediyle ev alırken ikinci ekspertiz sınırı 30 milyon TL oldu. Değeri 10 ile 30 milyon TL arasındaki evlerde bankanın ikinci bir rapor alması artık zorunlu değil. Kullanılabilecek kredi tutarı değişmedi.",
+  "Konut kira gelirinde vergi istisnası 74.000 TL'ye çıktı. Bu tutar 2027 kiraları için geçerli. Mart ayında bildirilecek 2026 kiralarında istisna 58.000 TL.",
+  "Emlak vergisi değerleri bu yıl yüzde 27,83 arttı. Vergi iki taksitte ödenir: ilki mart-mayıs arasında, ikincisi kasımda.",
+  "Tapu müdürlükleri ve bankalar pazartesi açılıyor. Yılbaşı tatili hafta sonuyla birleşti; satış ve kredi işlemleri 4 Ocak'ta yeniden başlıyor."
  ],
  "kaynaklar": [
+  {
+   "ad": "Sözcü / AA (güvenli ödeme)",
+   "url": "https://www.sozcu.com.tr/ticaret-bakanligi-duyuru-guvenli-odeme-sistemi-1-ocak-2027-de-zorunlu-olacak-p395102"
+  },
+  {
+   "ad": "Cumhuriyet / DHA (güvenli ödeme)",
+   "url": "https://www.cumhuriyet.com.tr/ekonomi/ev-ve-arsa-satislarinda-yeni-donem-guvenli-odeme-sistemi-nasil-isleyecek-2569472"
+  },
+  {
+   "ad": "Endeks24 (güvenli ödeme)",
+   "url": "https://www.endeks24.com/tapuda-guvenli-odeme-1-ocak-ta-zorunlu-oluyor-islem-bedeli-600-lira"
+  },
   {
    "ad": "NTV (ekspertiz sınırı)",
    "url": "https://www.ntv.com.tr/ntvpara/bddkdan-konut-alacaklari-ilgilendiren-karar-ekspertiz-siniri-uc-katina-cikti-1758034"
@@ -18,8 +30,20 @@
    "url": "https://www.endeks24.com/gayrimenkulde-cift-ekspertiz-siniri-uc-katina-30-milyon-liraya-cikti"
   },
   {
-   "ad": "Emlak Haber Ajansı (ekspertiz sınırı)",
-   "url": "https://www.emlakhaberajansi.com/bddk-cift-ekspertiz-sinirini-30-milyon-liraya-yukseltti.html"
+   "ad": "Resmî Gazete (kira geliri istisnası)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-20.pdf"
+  },
+  {
+   "ad": "Emlak Haber Ajansı (kira geliri istisnası)",
+   "url": "https://www.emlakhaberajansi.com/2027-kira-geliri-istisnasi-74-bin-tlye-yukseldi.html"
+  },
+  {
+   "ad": "Resmî Gazete (emlak vergisi)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-17.pdf"
+  },
+  {
+   "ad": "Emlak Haber Ajansı (emlak vergisi)",
+   "url": "https://www.emlakhaberajansi.com/2027-emlak-vergisi-degerleri-yuzde-2783-artti.html"
   },
   {
    "ad": "Emlak Haber Ajansı (yıl sonu tapu takvimi)",
@@ -28,38 +52,6 @@
   {
    "ad": "Sanayi Gazetesi (31 Aralık mesaisi)",
    "url": "https://sanayigazetesi.com.tr/yasam/1-ocak-2027-resmi-tatil-mi-31-aralik-yarim-gun-mu-kamu-ve-ozel-sektorde-mesai-var-mi-274535"
-  },
-  {
-   "ad": "Endeks24 (emlak vergisi bildirimi)",
-   "url": "https://www.endeks24.com/ilk-dokuz-ayda-ev-alanlarin-emlak-vergisi-bildirimi-icin-son-gun-31-aralik"
-  },
-  {
-   "ad": "Çankaya Belediyesi (emlak vergisi bildirimi)",
-   "url": "https://www.cankaya.bel.tr/hizmetler/emlak-vergisi-bildirimi"
-  },
-  {
-   "ad": "Alomaliye (yönetmelik metni)",
-   "url": "https://www.alomaliye.com/2026/12/30/tasinmaz-degerleme-raporu-verilerinin-tkgmye-elektronik-iletimi-hakkinda-yonetmelik/"
-  },
-  {
-   "ad": "Emlak Haber Ajansı (ekspertiz verileri)",
-   "url": "https://www.emlakhaberajansi.com/ekspertiz-raporu-verileri-7-gun-icinde-tkgmye-gonderilecek.html"
-  },
-  {
-   "ad": "BirGün (ekspertiz verileri)",
-   "url": "https://www.birgun.net/haber/gayrimenkul-degerleri-takibe-alinacak-bankalara-7-gun-icinde-bildirim-zorunlulugu-754788"
-  },
-  {
-   "ad": "Halkbank (yeni evlilere konut kredisi)",
-   "url": "https://www.halkbank.com.tr/tr/bireysel/krediler/konut-kredileri/yeni-evlilere-ozel-konut-kredisi"
-  },
-  {
-   "ad": "Emlak Haber Ajansı (yeni evli kredisi)",
-   "url": "https://www.emlakhaberajansi.com/yeni-evlilere-konut-kredisi-halkbankta-faiz-yuzde-260.html"
-  },
-  {
-   "ad": "Kamu1 konut kredisi oranları",
-   "url": "https://www.kamu1.net/kredi-faiz-oranlari/konut-kredisi"
   }
  ]
 }
