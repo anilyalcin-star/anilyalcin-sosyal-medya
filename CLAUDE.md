@@ -57,7 +57,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 - Siyah zemin istemiyor; renkli olsun. Century 21 renkleri: altın #beaf87, antrasit #252526, beyaz.
 - Gerçek Century 21 logosu: araclar/varlik/c21.svg (altın), c21-koyu.svg, c21-beyaz.svg.
 - RESMÎ OFİS LOGOSU (C21 amblemi + CENTURY 21 + Nokta Gayrimenkul; century21.com.tr/ofisler/nokta): araclar/varlik/nokta-altin.svg, nokta-koyu.svg, nokta-beyaz.svg. Basılı işlerde (branda, tabela, kartvizit) bu logo ve yalnız altın #beaf87, antrasit #252526, beyaz kullanılır (Anıl 22 Aralık). Mahalle tanıtımında mesaj KOMŞU ve GÜVEN üzerine kurulur (Anıl: "güven dedim komşu dedim"); iki kelimelik düz sloganlar ("Karar sizin, gerisi bende.", "Komşunuza güvenin.") beğenilmedi. Reklam metni yazarken önce araştır, birbirinden farklı YAPILARDA seçenek sun (atasözü, ev sahibinin sorusu, küçük sahne vb.), büyük söz + ne yapacağını anlatan somut iki satır yaz. Kaynak araclar/branda/.
-- Fotoğrafı her görselde: araclar/varlik/anil.jpg
+- Fotoğrafı her görselde: araclar/varlik/anil.jpg (arka planı silinmiş, kenarı temiz sürüm: anil_kesik_temiz.png; yeni görsellerde bu kullanılır)
 - Her gün farklı stil; aynı tarzı tekrar etme. Stiller: araclar/stiller/{kapak,gundem,renkli,blok,manset,klasik}.
 - ÇEŞİTLİLİK KURALI (Anıl 9 Aralık'ta "hep aynı renk, aynı yazı, aynı stil" diye haklı olarak uyardı):
   - Son 7 günde kullanılan renk paleti, yazı tipi ikilisi ve yerleşim tekrar edilmez.
@@ -84,6 +84,7 @@ HAFIZA KAPSAMI (Anıl 14 Aralık): Yalnızca Anıl Yalçın Ofisi, Century 21 i�
 ## Paylaşım altyapısı
 - Görselleri herkese açık yapmak için: bu depo (public) gorseller/YYYY-AA-GG/ → raw.githubusercontent.com bağlantısı. Commit: user.name "Anıl Yalçın", email noreply@users.noreply.github.com; push: `git -c push.negotiate=true push origin main`.
 - Instagram: Windsor.ai (connector instagram, hesap 17841455464696629): create_image_post, create_story (görsel ya da video), create_video_post (Reels, share_to_feed true).
+- WINDSOR DENEMESİ BİTTİ (2 Ocak 2027'de görüldü): ücretsiz plan 1 hesap, bağlı 6 hesap var; veri OKUMA durdu (get_data hata veriyor), paylaşım o gün hâlâ çalıştı. Paylaşım da durursa üç platform da Buffer'dan yapılır: Instagram 6b2271d8b77058c040e43ed2, Facebook 6b22720eb77058c040e441cc, TikTok 6b2271eeb77058c040e44017 (gönderi, hikâye ve Reels; ücretsiz). Yayını kontrol: instagram.com/anilyalcin_c21/embed/ ve facebook.com/plugins/post.php?href=... Anıl istemeden ücretli plan alma.
 - HER ONAYLI İÇERİK HER ZAMAN ÜÇ PLATFORMDA: Instagram + Facebook + TikTok (Anıl 11 Aralık). Birinde paylaşılamazsa nedenini hemen bildir.
 - WHATSAPP DURUMU (Anıl 19 Aralık "anlaştık"): Windsor/Buffer ve WhatsApp işletme API'si durum paylaşımını desteklemiyor. Her onaylı paylaşımdan sonra Anıl'a story görselini (9:16) SendUserFile ile ve altına yazılacak kısa durum cümlesini kod bloğunda gönder; Anıl WhatsApp Business'ta Durum'dan kendisi paylaşır.
 - Facebook (16 Aralık'tan itibaren): Windsor facebook_organic, sayfa 1486993944488331 "Anıl Yalçın Century 21": create_photo_post (caption), create_photo_story, create_reel. Gönderi linki: facebook.com/<post_id>.

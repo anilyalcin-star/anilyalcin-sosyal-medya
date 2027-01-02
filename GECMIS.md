@@ -230,3 +230,7 @@ Kalıcı kurallar ve tercihler için CLAUDE.md dosyasına bakın.
 - Emlak CRM sayfası Anıl'ın isteğiyle "2027 Gelir Gider" oldu: gelirde maaş ve prim, giderler aynı biçimde; ay ay liste, yıllık gider/gelir oranı ve grafik. Eski sayfada kayıtlı işlem ya da gider yoktu.
 - Paylaşım düzeni değişti (Anıl): pazartesi ve cumartesi post, çarşamba Reels. İlk Reels 6 Ocak Çarşamba. CLAUDE.md, gunluk-icerik becerisi ve sabah görevinin adı güncellendi.
 - 2027 Gelir Gider sayfası sadeleştirildi (Anıl): solda gelir, sağda gider, 13 gider türü 7'ye indi, "Yemek" → "Yiyecek/İçecek". Kayıtlar korundu.
+
+## 2 Ocak 2027
+- Site günlük güncellemesi (tapu harcı oranı, kiralık sosyal konut, ekspertiz ücreti, güvenli ödeme, kira istisnası). Hazır test araclar/site/kontrol.js olarak eklendi.
+- Cumartesi postu "Tapu geçene kadar paranız bankada." (Anıl: "biraz değiştir formatı" → mesajlaşma düzeni: beyaz balonda soru, sarı balonda Anıl'ın cevabı). Mavi-turkuaz-sarı, Sora + Onest, arka planda bulanık aydınlık salon (Pexels 1571460). Kural: nakit, havale, EFT ile ödenen kısım tapu devrine kadar bankada bekler, kredi sistem dışında, bedel 600 TL. Onaylandı ve paylaşıldı: IG https://www.instagram.com/p/Dhr8pZliBLI/ + story; FB facebook.com/1486993944488331_122128965645542280 + story; TikTok Buffer 6b38b5545871fb99d5e1616a. Sabah görevinin "ikinci ekspertiz kalktı" taslağı kullanılmadı.
