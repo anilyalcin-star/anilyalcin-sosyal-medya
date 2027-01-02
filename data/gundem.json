@@ -1,33 +1,49 @@
 {
- "tarih": "2027-01-01",
- "tarihYazi": "1 Ocak 2027",
+ "tarih": "2027-01-02",
+ "tarihYazi": "2 Ocak 2027",
  "paragraflar": [
-  "Ev satışında güvenli ödeme bugün zorunlu oldu. Bedelin nakit, havale ya da EFT ile ödenen kısmı bankada bekliyor, tapu devri tamamlanınca satıcının hesabına geçiyor. İşlem bedeli 600 TL; satıcıya aktarılan tutardan kesiliyor.",
-  "Krediyle ev alırken ikinci ekspertiz sınırı 30 milyon TL oldu. Değeri 10 ile 30 milyon TL arasındaki evlerde bankanın ikinci bir rapor alması artık zorunlu değil. Kullanılabilecek kredi tutarı değişmedi.",
-  "Konut kira gelirinde vergi istisnası 74.000 TL'ye çıktı. Bu tutar 2027 kiraları için geçerli. Mart ayında bildirilecek 2026 kiralarında istisna 58.000 TL.",
-  "Emlak vergisi değerleri bu yıl yüzde 27,83 arttı. Vergi iki taksitte ödenir: ilki mart-mayıs arasında, ikincisi kasımda.",
-  "Tapu müdürlükleri ve bankalar pazartesi açılıyor. Yılbaşı tatili hafta sonuyla birleşti; satış ve kredi işlemleri 4 Ocak'ta yeniden başlıyor."
+  "Tapu harcı oranı 2027'de değişmedi. Alıcı ve satıcı yine yüzde 2'şer ödüyor. Satışta alınan döner sermaye ücreti, İstanbul'da katsayısı 3 olan tapu müdürlüklerinde 8.541 TL oldu.",
+  "Kiralık sosyal konut bu yıl yaygınlaşacak. Hazine ve Maliye Bakanı Mehmet Şimşek, İstanbul'da başlayan uygulamanın genişletileceğini açıkladı. Yeni iller ve daire sayısı henüz duyurulmadı.",
+  "Konut ekspertizinde en düşük ücret 21.450 TL oldu. Bu tutar 150 metrekareden küçük evler için geçerli; KDV ve ulaşım masrafı ayrıca ekleniyor. Değeri 10 ile 30 milyon TL arasındaki evlerde bankanın ikinci rapor alma zorunluluğu kalktı.",
+  "Güvenli ödemeyle ilk tapu işlemleri pazartesi başlıyor. Bedelin nakit, havale ya da EFT ile ödenen kısmı bankada bekliyor, tapu devri tamamlanınca satıcının hesabına geçiyor. Banka kredisi bu sistemin dışında kalıyor.",
+  "Konut kira gelirinde vergi istisnası 74.000 TL'ye çıktı. Bu tutar 2027 kiraları için geçerli. Mart ayında bildirilecek 2026 kiralarında istisna 58.000 TL."
  ],
  "kaynaklar": [
   {
-   "ad": "Sözcü / AA (güvenli ödeme)",
-   "url": "https://www.sozcu.com.tr/ticaret-bakanligi-duyuru-guvenli-odeme-sistemi-1-ocak-2027-de-zorunlu-olacak-p395102"
+   "ad": "Emlak Haber Ajansı (tapu harcı ve döner sermaye)",
+   "url": "https://www.emlakhaberajansi.com/2027de-tapu-emlak-vergisi-ve-emlakci-harclari-artti.html"
   },
   {
-   "ad": "Cumhuriyet / DHA (güvenli ödeme)",
-   "url": "https://www.cumhuriyet.com.tr/ekonomi/ev-ve-arsa-satislarinda-yeni-donem-guvenli-odeme-sistemi-nasil-isleyecek-2569472"
+   "ad": "Emlak Dream (tapu ücretleri)",
+   "url": "https://www.emlakdream.com/2027de-gayrimenkul-islemlerine-zam-geldi-tapu-emlak-vergisi-ve-yetki-belgesi-ucretleri-artti/"
   },
   {
-   "ad": "Endeks24 (güvenli ödeme)",
-   "url": "https://www.endeks24.com/tapuda-guvenli-odeme-1-ocak-ta-zorunlu-oluyor-islem-bedeli-600-lira"
+   "ad": "Sabah (kiralık sosyal konut)",
+   "url": "https://www.sabah.com.tr/ekonomi/emeklilere-cifte-zam-sonrasi-yeni-adim-bakan-simsek-refahi-artiracak-2027-yol-haritasini-acikladi-7734291"
+  },
+  {
+   "ad": "Emlak Haber Ajansı (kiralık sosyal konut)",
+   "url": "https://www.emlakhaberajansi.com/simsek-2027de-kiralik-sosyal-konut-yayginlastirilacak.html"
+  },
+  {
+   "ad": "Memurlar.net (ekspertiz ücretleri)",
+   "url": "https://www.memurlar.net/haber/1189095/spk-gayrimenkul-degerleme-hizmetlerine-iliskin-tarifeyi-guncelledi.html"
+  },
+  {
+   "ad": "Emlak Haber Ajansı (ekspertiz ücretleri)",
+   "url": "https://www.emlakhaberajansi.com/2027-ekspertiz-ucretleri-belli-oldu-konutta-21-450-tl.html"
   },
   {
    "ad": "NTV (ekspertiz sınırı)",
    "url": "https://www.ntv.com.tr/ntvpara/bddkdan-konut-alacaklari-ilgilendiren-karar-ekspertiz-siniri-uc-katina-cikti-1758034"
   },
   {
-   "ad": "Endeks24 (ekspertiz sınırı)",
-   "url": "https://www.endeks24.com/gayrimenkulde-cift-ekspertiz-siniri-uc-katina-30-milyon-liraya-cikti"
+   "ad": "Sözcü / AA (güvenli ödeme)",
+   "url": "https://www.sozcu.com.tr/ticaret-bakanligi-duyuru-guvenli-odeme-sistemi-1-ocak-2027-de-zorunlu-olacak-p395102"
+  },
+  {
+   "ad": "Emlak Haber Ajansı (kredili alımda güvenli ödeme)",
+   "url": "https://www.emlakhaberajansi.com/kredili-ev-aliminda-guvenli-odeme-bugun-zorunlu-oldu.html"
   },
   {
    "ad": "Resmî Gazete (kira geliri istisnası)",
@@ -36,22 +52,6 @@
   {
    "ad": "Emlak Haber Ajansı (kira geliri istisnası)",
    "url": "https://www.emlakhaberajansi.com/2027-kira-geliri-istisnasi-74-bin-tlye-yukseldi.html"
-  },
-  {
-   "ad": "Resmî Gazete (emlak vergisi)",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-17.pdf"
-  },
-  {
-   "ad": "Emlak Haber Ajansı (emlak vergisi)",
-   "url": "https://www.emlakhaberajansi.com/2027-emlak-vergisi-degerleri-yuzde-2783-artti.html"
-  },
-  {
-   "ad": "Emlak Haber Ajansı (yıl sonu tapu takvimi)",
-   "url": "https://www.emlakhaberajansi.com/ev-pesinati-2027de-eft-ve-havale-ucretleri-artiyor.html"
-  },
-  {
-   "ad": "Sanayi Gazetesi (31 Aralık mesaisi)",
-   "url": "https://sanayigazetesi.com.tr/yasam/1-ocak-2027-resmi-tatil-mi-31-aralik-yarim-gun-mu-kamu-ve-ozel-sektorde-mesai-var-mi-274535"
   }
  ]
 }
