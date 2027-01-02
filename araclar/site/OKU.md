@@ -45,6 +45,7 @@ Commit: user.name "Anıl Yalçın", email noreply@users.noreply.github.com.
 - **Başarılar** (basarilar/index.html): yeni başarı bilgisi Anıl'dan gelmeden ekleme.
 
 ## Kontrol ve rapor
+- Hazır test: `node araclar/site/kontrol.js <adres/> <ekran görüntüsü öneki> "2 Ocak 2027" Cumartesi` (ana sayfa haberi, Haberler, kredi, kur şeridi, taşma ve hata; önce yerelde `python3 -m http.server`, sonra canlı adreste).
 - Playwright ile sayfayı aç: hata yok, yatay taşma yok, gundem bölümü dolu, en alttaki döviz şeridinde sayı ve bugünün saati var.
 - Yayından 1-2 dk sonra canlı adresi curl ile kontrol et (200).
 - Sonunda kısa Türkçe özet: bugünün gündem başlıkları, değişen rakamlar, kontrol sonucu. Bir şey başarısızsa yayınlama, nedenini yaz.
